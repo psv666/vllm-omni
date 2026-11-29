@@ -1,0 +1,219 @@
+{
+  "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "precision": "BF16",
+  "hardware": {
+    "gpu": "NVIDIA L20X",
+    "count": 2,
+    "memory_mib_per_gpu": 143771,
+    "physical_gpu_indices": [
+      0,
+      5
+    ],
+    "driver": "570.133.20"
+  },
+  "replicas": 1,
+  "workload": {
+    "dataset": "SeedTTS English",
+    "requests": 1088,
+    "warmups": 64,
+    "max_concurrency": 64,
+    "request_rate": "inf",
+    "shuffle": false,
+    "oversample": false,
+    "seed": 42,
+    "prefix_cache_isolated": true
+  },
+  "baseline_description": "Previous optimized 4-to-10-frame deployment; 32 codec state slots, text projection cache, Thinker+Code2Wav on GPU0, Talker on GPU5, MPS disabled. This is not stock main.",
+  "profile_description": "Same frame windows and state slots; Code2Wav moves beside Talker on GPU5, global private MPS enabled, fused exact seeded RNG enabled.",
+  "aggregation": "Arithmetic mean of two independent server starts per configuration; min/max denote observed run range, not confidence intervals.",
+  "measured_upstream_base": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
+  "measured_codec_state_commit": "e0cd7b5e1dfc549a433c71596bb07ba6b8b1082c",
+  "submitted_commit": "2f273d360a8301c09fcb65525a26fc10b4c9211c",
+  "software": {
+    "python": "3.12.13",
+    "torch": "2.14.0",
+    "vllm": "0.34.0",
+    "vllm-omni": "0.34.0rc2.dev266+g43bb649b6",
+    "transformers": "5.22.2",
+    "triton": "3.8.0",
+    "flashinfer-python": "0.7.3",
+    "numpy": "2.3.5",
+    "cuda": "13.0"
+  },
+  "measured_runtime_sha256_lf_normalized": {
+    "vllm_omni/worker_v2/model_states/seeded_mtp_uniforms.py": "a5892372ab9aab8834b0306683a37a3b925c96f48f2e15ee95092f04c26362a5",
+    "vllm_omni/worker_v2/model_states/mtp_model_state.py": "dfd97c18b86a9a43fdedbdf55114400d3a33016ba792b9a194150555da2bd6b4",
+    "vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py": "d886052591433e1074ac506515a68830bee9accfa739de753812964d02d69299",
+    "vllm_omni/benchmarks/patch/patch.py": "b5d0c81acd687618b1c524604b8488b6f998ff48712f7ecbcd74aad6280237a6",
+    "vllm_omni/data_entry_keys.py": "071dc893f96d2c662c8218136b5b055f328b4f489a04aa84eba2c3a88f4d1ce3",
+    "vllm_omni/model_executor/stage_input_processors/qwen3_omni.py": "b4c050f911a946b30d903accadf6ec395c0a5cd30382a51d9c5041cc369534a9",
+    "vllm_omni/worker_v2/omni_data_plane.py": "c4c76df615ffee332342ecb422426c03680d66bee2307e8d3b3a89731d149368",
+    "vllm_omni/model_executor/models/qwen3_omni/codec_stream.py": "16a2407b30a1f6a547bf2b71635538af54a0369504082e1cea1b6e387079a001"
+  },
+  "submitted_runtime_sha256_lf_normalized": {
+    "vllm_omni/worker_v2/model_states/seeded_mtp_uniforms.py": "a5892372ab9aab8834b0306683a37a3b925c96f48f2e15ee95092f04c26362a5",
+    "vllm_omni/worker_v2/model_states/mtp_model_state.py": "dfd97c18b86a9a43fdedbdf55114400d3a33016ba792b9a194150555da2bd6b4",
+    "vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py": "d886052591433e1074ac506515a68830bee9accfa739de753812964d02d69299",
+    "vllm_omni/benchmarks/patch/patch.py": "44ff12825df70ea06cc6b66cd6f2cc7a8e1b7b3f023641912bfabf3a713581be",
+    "vllm_omni/data_entry_keys.py": "071dc893f96d2c662c8218136b5b055f328b4f489a04aa84eba2c3a88f4d1ce3",
+    "vllm_omni/model_executor/stage_input_processors/qwen3_omni.py": "b4c050f911a946b30d903accadf6ec395c0a5cd30382a51d9c5041cc369534a9",
+    "vllm_omni/worker_v2/omni_data_plane.py": "c4c76df615ffee332342ecb422426c03680d66bee2307e8d3b3a89731d149368",
+    "vllm_omni/model_executor/models/qwen3_omni/codec_stream.py": "16a2407b30a1f6a547bf2b71635538af54a0369504082e1cea1b6e387079a001"
+  },
+  "runs": [
+    {
+      "run": "ten-a",
+      "configuration": "baseline",
+      "result_sha256": "a8c7b0896938cf07b9cb0ed2d95f7426826f3854b8666c6e09cb3b33aace0d5a",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 32.78882265732541,
+      "audio_rtf": 0.5453149880027073,
+      "first_audio_ms": 470.22671682712183,
+      "text_ttft_ms": 179.76625289370799,
+      "text_tpot_ms": 29.999850368245536,
+      "wer_percent": 2.7313852311006745,
+      "speaker_similarity": 0.8207986245808356
+    },
+    {
+      "run": "ten-b",
+      "configuration": "baseline",
+      "result_sha256": "3b8eedbe0b7060971c25112c57ab5f917337428bfdd142c610ace6c21a099d3f",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 35.22087819487214,
+      "audio_rtf": 0.5020267120261009,
+      "first_audio_ms": 406.1990139375934,
+      "text_ttft_ms": 146.55426907805068,
+      "text_tpot_ms": 25.287588621996022,
+      "wer_percent": 2.787302557238589,
+      "speaker_similarity": 0.8209040752776405
+    },
+    {
+      "run": "balanced-mps-a",
+      "configuration": "throughput_profile",
+      "result_sha256": "a7bee89f5e514d90b9d71c4ca6f52597b7b2f3f65a0edbc55932f47693d861dd",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 42.54129227566356,
+      "audio_rtf": 0.4186237500229854,
+      "first_audio_ms": 445.4148107204888,
+      "text_ttft_ms": 194.34140002361826,
+      "text_tpot_ms": 28.650952526336173,
+      "wer_percent": 2.8290969556506345,
+      "speaker_similarity": 0.8208834616576924
+    },
+    {
+      "run": "balanced-mps-b",
+      "configuration": "throughput_profile",
+      "result_sha256": "424263d83bb88d5c5af044e0acfa3c548e12a4be147beb3fda5f914d1a88b85f",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 42.34257712567234,
+      "audio_rtf": 0.4188320526626904,
+      "first_audio_ms": 421.35525783284237,
+      "text_ttft_ms": 177.31127132976647,
+      "text_tpot_ms": 28.673037202711598,
+      "wer_percent": 2.8084741960572863,
+      "speaker_similarity": 0.8208987720529822
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "throughput_req_s": {
+        "mean": 34.00485042609878,
+        "min": 32.78882265732541,
+        "max": 35.22087819487214
+      },
+      "audio_rtf": {
+        "mean": 0.523670850014404,
+        "min": 0.5020267120261009,
+        "max": 0.5453149880027073
+      },
+      "first_audio_ms": {
+        "mean": 438.2128653823576,
+        "min": 406.1990139375934,
+        "max": 470.22671682712183
+      },
+      "text_ttft_ms": {
+        "mean": 163.16026098587935,
+        "min": 146.55426907805068,
+        "max": 179.76625289370799
+      },
+      "text_tpot_ms": {
+        "mean": 27.643719495120777,
+        "min": 25.287588621996022,
+        "max": 29.999850368245536
+      },
+      "wer_percent": {
+        "mean": 2.759343894169632,
+        "min": 2.7313852311006745,
+        "max": 2.787302557238589
+      },
+      "speaker_similarity": {
+        "mean": 0.820851349929238,
+        "min": 0.8207986245808356,
+        "max": 0.8209040752776405
+      }
+    },
+    "throughput_profile": {
+      "throughput_req_s": {
+        "mean": 42.44193470066795,
+        "min": 42.34257712567234,
+        "max": 42.54129227566356
+      },
+      "audio_rtf": {
+        "mean": 0.4187279013428379,
+        "min": 0.4186237500229854,
+        "max": 0.4188320526626904
+      },
+      "first_audio_ms": {
+        "mean": 433.3850342766656,
+        "min": 421.35525783284237,
+        "max": 445.4148107204888
+      },
+      "text_ttft_ms": {
+        "mean": 185.82633567669237,
+        "min": 177.31127132976647,
+        "max": 194.34140002361826
+      },
+      "text_tpot_ms": {
+        "mean": 28.661994864523884,
+        "min": 28.650952526336173,
+        "max": 28.673037202711598
+      },
+      "wer_percent": {
+        "mean": 2.81878557585396,
+        "min": 2.8084741960572863,
+        "max": 2.8290969556506345
+      },
+      "speaker_similarity": {
+        "mean": 0.8208911168553373,
+        "min": 0.8208834616576924,
+        "max": 0.8208987720529822
+      }
+    }
+  },
+  "relative_change_percent": {
+    "throughput_req_s": 24.811414162532806,
+    "audio_rtf": -20.039868300608987,
+    "first_audio_ms": -1.1017091206301233,
+    "text_ttft_ms": 13.891908822562282,
+    "text_tpot_ms": 3.683568593520259,
+    "wer_percent": 2.154196213452253,
+    "speaker_similarity": 0.004844595322017753
+  }
+}
