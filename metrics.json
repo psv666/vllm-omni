@@ -29,7 +29,7 @@
   "aggregation": "Arithmetic mean of two independent server starts per configuration; min/max denote observed run range, not confidence intervals.",
   "measured_upstream_base": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
   "measured_codec_state_commit": "e0cd7b5e1dfc549a433c71596bb07ba6b8b1082c",
-  "submitted_commit": "2f273d360a8301c09fcb65525a26fc10b4c9211c",
+  "submitted_commit": "57bdb3f6b328917ada0c671d37c42a04c638c113",
   "software": {
     "python": "3.12.13",
     "torch": "2.14.0",
@@ -59,7 +59,7 @@
     "vllm_omni/data_entry_keys.py": "071dc893f96d2c662c8218136b5b055f328b4f489a04aa84eba2c3a88f4d1ce3",
     "vllm_omni/model_executor/stage_input_processors/qwen3_omni.py": "b4c050f911a946b30d903accadf6ec395c0a5cd30382a51d9c5041cc369534a9",
     "vllm_omni/worker_v2/omni_data_plane.py": "c4c76df615ffee332342ecb422426c03680d66bee2307e8d3b3a89731d149368",
-    "vllm_omni/model_executor/models/qwen3_omni/codec_stream.py": "16a2407b30a1f6a547bf2b71635538af54a0369504082e1cea1b6e387079a001"
+    "vllm_omni/model_executor/models/qwen3_omni/codec_stream.py": "2de6d49a3a9b75cd541589ffda19e65d68e0e891945cd6111ac4114159cf5212"
   },
   "runs": [
     {
