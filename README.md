@@ -6,8 +6,15 @@ One BF16 replica on the same two NVIDIA L20X GPUs (143771 MiB each), physical GP
 
 - Throughput: **34.00 → 42.44 req/s (+24.8%)**.
 - Audio RTF: **0.524 → 0.419 (−20.0%)**.
-- First audio: 438 → 433 ms. Text TTFT/TPOT: 163/27.64 → 186/28.66 ms. This profile prioritizes audio throughput; MPS and stage placement change resource contention between stages.
+- Text TTFT: **163.16 → 185.83 ms (+13.9%)**.
+- Text TPOT: **27.64 → 28.66 ms/token (+3.7%)**.
+- Audio TTFP (first packet): **438.21 → 433.39 ms (−1.1%)**.
+- Request E2E: **1860.23 → 1478.23 ms (−20.5%)**.
 - WER: 2.76% → 2.82%; speaker similarity: 0.82085 → 0.82089. All 1088 requests in each run completed and received WER/SIM scores.
+
+![TTFT, TPOT, audio TTFP and request E2E](latency.png)
+
+All latency values are lower-is-better. This profile trades some text latency for higher speech throughput and lower E2E latency.
 
 The baseline is the **previous optimized 4-to-10-frame deployment**, including 32 codec state slots and text-projection caching. It places Thinker and Code2Wav on the first GPU and Talker on the second, without MPS. The retained throughput profile moves Code2Wav beside Talker, enables private global MPS, and enables fused exact seeded uniforms. These are aggregate deployment gains, not isolated gains for every code change in the PR or a measurement against stock main.
 
