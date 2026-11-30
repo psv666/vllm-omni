@@ -1,4 +1,6 @@
-# Qwen3-Omni SeedTTS C64 evidence
+# Historical Qwen3-Omni deployment comparison
+
+The [final profile at d2db075a46](final-d2db075a/README.md) includes the 16-token Thinker KV-block optimization and its newer measurements. The results below describe the earlier deployment comparison.
 
 One BF16 replica on the same two NVIDIA L20X GPUs (143771 MiB each), physical GPUs 0 and 5. Each configuration has two independent server starts, 64 warmup requests, then the same ordered 1088 English SeedTTS requests at concurrency 64.
 

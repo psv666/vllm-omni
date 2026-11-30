@@ -1,0 +1,143 @@
+{
+  "source": "Contributor-reported experiment values in PR description",
+  "source_pr": "https://github.com/vllm-project/vllm-omni/pull/11347",
+  "source_description_updated_at": "2026-11-30T07:27:20Z",
+  "final_commit": "d2db075a46eefe072e0eccd7ebe8c928b5a50730",
+  "baseline_commit": "57bdb3f6b328917ada0c671d37c42a04c638c113",
+  "ref_source_evidence_commit": "b4a2e6def460bb4b951cbbd7bc625ce03e9ffe89",
+  "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "hardware": {
+    "gpu": "NVIDIA L20X",
+    "count": 2,
+    "memory_mib_per_gpu": 143771
+  },
+  "replicas": 1,
+  "protocol": {
+    "requests_per_start": 1088,
+    "warmups": 64,
+    "max_concurrency": 64,
+    "locale": "en",
+    "starts_per_revision": 2,
+    "scored_starts_per_new_revision": 1,
+    "final_configuration": "One equivalent 16-token deployment overlay start and one independent committed-profile rerun",
+    "ref": "Two previously recorded starts; not rerun in the KV block comparison",
+    "aggregation": "Arithmetic means across starts, including the per-start percentiles"
+  },
+  "aggregate": {
+    "baseline": {
+      "text_ttft_ms": 173.56,
+      "text_tpot_ms": 27.78,
+      "audio_rtf": 0.41142,
+      "audio_rtf_p95": 0.55463,
+      "first_audio_ms": 415.65,
+      "e2e_ms": 1452.84,
+      "throughput_req_s": 43.21,
+      "text_ttft_p99_ms": 427.32,
+      "wer_percent": 2.805,
+      "speaker_similarity": 0.820933
+    },
+    "throughput_profile": {
+      "text_ttft_ms": 87.06,
+      "text_tpot_ms": 11.67,
+      "audio_rtf": 0.3838,
+      "audio_rtf_p95": 0.49657,
+      "first_audio_ms": 315.58,
+      "e2e_ms": 1371.45,
+      "throughput_req_s": 45.75,
+      "text_ttft_p99_ms": 436.61,
+      "wer_percent": 2.767,
+      "speaker_similarity": 0.820924
+    },
+    "ref": {
+      "throughput_req_s": 42.009234496415644,
+      "audio_rtf": 0.41655027591507676,
+      "first_audio_ms": 899.2134074651403,
+      "text_ttft_ms": 48.95007640708868,
+      "text_tpot_ms": 17.6872592831106,
+      "e2e_ms": 1490.0736466019332,
+      "wer_percent": 4.355217010318113,
+      "speaker_similarity": 0.8216241370503079,
+      "text_ttft_p99_ms": 222.72127614356572
+    }
+  },
+  "relative_change_percent": {
+    "text_ttft_ms": -49.8,
+    "text_tpot_ms": -58,
+    "audio_rtf": -6.7,
+    "audio_rtf_p95": -10.5,
+    "first_audio_ms": -24.1,
+    "e2e_ms": -5.6,
+    "throughput_req_s": 5.9,
+    "text_ttft_p99_ms": 2.2
+  },
+  "baseline_software": {
+    "python": "3.12.13",
+    "torch": "2.14.0",
+    "vllm": "0.34.0",
+    "vllm-omni": "0.34.0rc2.dev266+g43bb649b6",
+    "transformers": "5.22.2",
+    "triton": "3.8.0",
+    "flashinfer-python": "0.7.3",
+    "numpy": "2.3.5",
+    "cuda": "13.0"
+  },
+  "ref_snapshot": {
+    "revision": "6da0589b3e34c757db3344963f96280c56cc70e1",
+    "local_patch_sha256": "c633a0692c9f7503874b804d36c746d843536e133e3812537c36b6bec6445d4c",
+    "source_manifest_sha256": "9080e6893e55574df2df0613fc8c36e43bfa8ffcdd666aadbb6e044fccf3e1f8",
+    "software": {
+      "python": "3.12.13",
+      "runtime": "0.5.23",
+      "server": "0.2.0",
+      "torch": "2.14.1",
+      "transformers": "5.19.0",
+      "triton": "3.8.0",
+      "flashinfer-python": "0.7.2"
+    },
+    "replicas": 1,
+    "codec_state_slots": 32,
+    "codec_chunk_frames": 10
+  },
+  "reported_per_start": [
+    {
+      "label": "baseline, full scoring",
+      "text_ttft_ms": 163.4,
+      "text_tpot_ms": 26.87,
+      "audio_rtf": 0.40748,
+      "text_ttft_p99_ms": 413.06
+    },
+    {
+      "label": "baseline, timing",
+      "text_ttft_ms": 183.73,
+      "text_tpot_ms": 28.68,
+      "audio_rtf": 0.41536,
+      "text_ttft_p99_ms": 441.58
+    },
+    {
+      "label": "16-token overlay, screening",
+      "text_ttft_ms": 85.43,
+      "text_tpot_ms": 11.65,
+      "audio_rtf": 0.38925,
+      "text_ttft_p99_ms": 421.31
+    },
+    {
+      "label": "final commit, independent full scoring",
+      "text_ttft_ms": 88.69,
+      "text_tpot_ms": 11.7,
+      "audio_rtf": 0.37836,
+      "text_ttft_p99_ms": 451.91
+    }
+  ],
+  "mechanism": {
+    "cached_prefix_tokens": {
+      "baseline": 64,
+      "optimized": 112,
+      "affected_requests": 1073
+    },
+    "mean_thinker_prefill_ms": {
+      "baseline": 106.85,
+      "optimized": 41.68
+    }
+  }
+}
