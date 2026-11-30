@@ -1,4 +1,6 @@
-# Final Qwen3-Omni throughput profile
+# Last-commit ablation: Thinker KV blocks
+
+This compares two PR revisions to isolate the final 64→16-token KV-block change. For the complete PR against its upstream baseline, use the [whole-PR report](../whole-pr-d2db075a/README.md).
 
 Final source: `d2db075a46eefe072e0eccd7ebe8c928b5a50730`.
 

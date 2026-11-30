@@ -1,6 +1,6 @@
 # Historical Qwen3-Omni deployment comparison
 
-The [final profile at d2db075a46](final-d2db075a/README.md) includes the 16-token Thinker KV-block optimization and its newer measurements. The results below describe the earlier deployment comparison.
+The [whole-PR comparison against upstream](whole-pr-d2db075a/README.md) is the primary report for head `d2db075a46`. The [64→16-token KV-block comparison](final-d2db075a/README.md) is a last-commit ablation. The results below describe an earlier deployment comparison.
 
 One BF16 replica on the same two NVIDIA L20X GPUs (143771 MiB each), physical GPUs 0 and 5. Each configuration has two independent server starts, 64 warmup requests, then the same ordered 1088 English SeedTTS requests at concurrency 64.
 

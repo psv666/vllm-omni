@@ -1,0 +1,230 @@
+{
+  "source_pr": "https://github.com/vllm-project/vllm-omni/pull/11347",
+  "merge_base_commit": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
+  "head_commit": "d2db075a46eefe072e0eccd7ebe8c928b5a50730",
+  "baseline_deployment": "upstream qwen3_omni_moe.yaml",
+  "head_deployment": "qwen3_omni_moe_mrv2_throughput.yaml",
+  "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "hardware": {
+    "gpu": "NVIDIA L20X",
+    "count": 2,
+    "memory_mib_per_gpu": 143771
+  },
+  "replicas": 1,
+  "protocol": {
+    "max_concurrency": 64,
+    "warmups": 64,
+    "requests_per_start": 1088,
+    "locale": "en",
+    "baseline_starts": 3,
+    "head_starts": 2,
+    "ref_starts": 2,
+    "baseline_scored_starts": 3,
+    "head_scored_starts": 1,
+    "ref_scored_starts": 2,
+    "aggregation": "Arithmetic means across starts, including per-start percentile values.",
+    "campaigns": "Historical upstream starts and later head/ref starts; not a contemporaneous same-pair A/B."
+  },
+  "baseline_source_verification": {
+    "upstream_default_config_match": true,
+    "upstream_default_config_sha256": "c572d4cd491358f1a1cab1a4fd81f858bcc0b9150f2d52b177c3ba4517fdbbb1",
+    "benchmark_client_only_patch_sha256": "b02c10f273a5d179ae7fe36825bd5254a6da9dc42c031e967cdb9fc951976bc7"
+  },
+  "baseline_runs": [
+    {
+      "run": "upstream-1",
+      "source_commit": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
+      "result_sha256": "ab2de8631301f3f469aee879fa1cd20d2adc5910c742e4104b78a657137809b7",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "num_ttft_samples": 1088,
+      "num_tpot_samples": 1088,
+      "throughput_req_s": 25.496452482220555,
+      "audio_rtf": 0.6947313322114992,
+      "text_ttft_ms": 143.1705765426159,
+      "text_tpot_ms": 9.843125643212595,
+      "first_audio_ms": 803.0090439629823,
+      "e2e_ms": 2465.13112466303,
+      "text_ttft_p99_ms": 460.6291554681952,
+      "speaker_similarity": 0.8207523713217062,
+      "wer_percent": 2.504927835404695,
+      "server_records": [
+        {
+          "physical_gpus": "0,2"
+        }
+      ]
+    },
+    {
+      "run": "upstream-2",
+      "source_commit": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
+      "result_sha256": "aa8386484425ac1c047fea281a9e67f781460c7b6c069eca988332ac3884ad22",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "num_ttft_samples": 1088,
+      "num_tpot_samples": 1088,
+      "throughput_req_s": 25.413733521195265,
+      "audio_rtf": 0.6981485914395965,
+      "text_ttft_ms": 138.28161159386477,
+      "text_tpot_ms": 9.524797190814168,
+      "first_audio_ms": 839.9502539404613,
+      "e2e_ms": 2478.720086291158,
+      "text_ttft_p99_ms": 398.9336950331924,
+      "speaker_similarity": 0.820790174362414,
+      "wer_percent": 2.4896821537987197,
+      "server_records": [
+        {
+          "physical_gpus": "0,2"
+        }
+      ]
+    },
+    {
+      "run": "upstream-3",
+      "source_commit": "43bb649b6b1f51e10118d15d9cdfe21375efe095",
+      "result_sha256": "0355edb92a4e56681d87823c2ec2e994f7864b17f9dedb06475ebd7304240ccd",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "num_ttft_samples": 1088,
+      "num_tpot_samples": 1088,
+      "throughput_req_s": 25.008972630494377,
+      "audio_rtf": 0.7104050341229575,
+      "text_ttft_ms": 137.80232885277226,
+      "text_tpot_ms": 9.32167840626516,
+      "first_audio_ms": 910.4400910197429,
+      "e2e_ms": 2517.7353112479013,
+      "text_ttft_p99_ms": 420.26882125064714,
+      "speaker_similarity": 0.820783843012417,
+      "wer_percent": 2.5002924585266713,
+      "server_records": [
+        {
+          "physical_gpus": "0,2"
+        }
+      ]
+    }
+  ],
+  "head_measurement_source": "Contributor-reported experiment values in PR description",
+  "head_measurement_source_updated_at": "2026-11-30T07:27:20Z",
+  "ref_source_evidence_commit": "b4a2e6def460bb4b951cbbd7bc625ce03e9ffe89",
+  "aggregate": {
+    "baseline": {
+      "throughput_req_s": 25.306386211303398,
+      "audio_rtf": 0.7010949859246844,
+      "text_ttft_ms": 139.75150566308432,
+      "text_tpot_ms": 9.563200413430641,
+      "first_audio_ms": 851.1331296410622,
+      "e2e_ms": 2487.1955074006964,
+      "text_ttft_p99_ms": 426.61055725067826,
+      "speaker_similarity": 0.8207754628988457,
+      "wer_percent": 2.498300815910029
+    },
+    "throughput_profile": {
+      "text_ttft_ms": 87.06,
+      "text_tpot_ms": 11.67,
+      "audio_rtf": 0.3838,
+      "audio_rtf_p95": 0.49657,
+      "first_audio_ms": 315.58,
+      "e2e_ms": 1371.45,
+      "throughput_req_s": 45.75,
+      "text_ttft_p99_ms": 436.61,
+      "wer_percent": 2.767,
+      "speaker_similarity": 0.820924
+    },
+    "ref": {
+      "throughput_req_s": 42.009234496415644,
+      "audio_rtf": 0.41655027591507676,
+      "first_audio_ms": 899.2134074651403,
+      "text_ttft_ms": 48.95007640708868,
+      "text_tpot_ms": 17.6872592831106,
+      "e2e_ms": 1490.0736466019332,
+      "wer_percent": 4.355217010318113,
+      "speaker_similarity": 0.8216241370503079,
+      "text_ttft_p99_ms": 222.72127614356572
+    }
+  },
+  "relative_change_percent": {
+    "throughput_req_s": 80.78440603093784,
+    "audio_rtf": -45.25706106800913,
+    "text_ttft_ms": -37.70371232358243,
+    "text_tpot_ms": 22.030277475002524,
+    "first_audio_ms": -62.922369132419306,
+    "e2e_ms": -44.8595819701658,
+    "text_ttft_p99_ms": 2.3439276359600303
+  },
+  "kv_block_ablation": {
+    "before_commit": "57bdb3f6b328917ada0c671d37c42a04c638c113",
+    "head_commit": "d2db075a46eefe072e0eccd7ebe8c928b5a50730",
+    "before": {
+      "text_ttft_ms": 173.56,
+      "text_tpot_ms": 27.78,
+      "audio_rtf": 0.41142,
+      "audio_rtf_p95": 0.55463,
+      "first_audio_ms": 415.65,
+      "e2e_ms": 1452.84,
+      "throughput_req_s": 43.21,
+      "text_ttft_p99_ms": 427.32,
+      "wer_percent": 2.805,
+      "speaker_similarity": 0.820933
+    },
+    "after": {
+      "text_ttft_ms": 87.06,
+      "text_tpot_ms": 11.67,
+      "audio_rtf": 0.3838,
+      "audio_rtf_p95": 0.49657,
+      "first_audio_ms": 315.58,
+      "e2e_ms": 1371.45,
+      "throughput_req_s": 45.75,
+      "text_ttft_p99_ms": 436.61,
+      "wer_percent": 2.767,
+      "speaker_similarity": 0.820924
+    },
+    "relative_change_percent": {
+      "text_ttft_ms": -49.8,
+      "text_tpot_ms": -58,
+      "audio_rtf": -6.7,
+      "audio_rtf_p95": -10.5,
+      "first_audio_ms": -24.1,
+      "e2e_ms": -5.6,
+      "throughput_req_s": 5.9,
+      "text_ttft_p99_ms": 2.2
+    },
+    "reported_per_start": [
+      {
+        "label": "baseline, full scoring",
+        "text_ttft_ms": 163.4,
+        "text_tpot_ms": 26.87,
+        "audio_rtf": 0.40748,
+        "text_ttft_p99_ms": 413.06
+      },
+      {
+        "label": "baseline, timing",
+        "text_ttft_ms": 183.73,
+        "text_tpot_ms": 28.68,
+        "audio_rtf": 0.41536,
+        "text_ttft_p99_ms": 441.58
+      },
+      {
+        "label": "16-token overlay, screening",
+        "text_ttft_ms": 85.43,
+        "text_tpot_ms": 11.65,
+        "audio_rtf": 0.38925,
+        "text_ttft_p99_ms": 421.31
+      },
+      {
+        "label": "final commit, independent full scoring",
+        "text_ttft_ms": 88.69,
+        "text_tpot_ms": 11.7,
+        "audio_rtf": 0.37836,
+        "text_ttft_p99_ms": 451.91
+      }
+    ]
+  }
+}
