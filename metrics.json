@@ -41,6 +41,24 @@
     "numpy": "2.3.5",
     "cuda": "13.0"
   },
+  "software_scope": "baseline and throughput_profile",
+  "ref_snapshot": {
+    "revision": "6da0589b3e34c757db3344963f96280c56cc70e1",
+    "local_patch_sha256": "c633a0692c9f7503874b804d36c746d843536e133e3812537c36b6bec6445d4c",
+    "source_manifest_sha256": "9080e6893e55574df2df0613fc8c36e43bfa8ffcdd666aadbb6e044fccf3e1f8",
+    "software": {
+      "python": "3.12.13",
+      "runtime": "0.5.23",
+      "server": "0.2.0",
+      "torch": "2.14.1",
+      "transformers": "5.19.0",
+      "triton": "3.8.0",
+      "flashinfer-python": "0.7.2"
+    },
+    "replicas": 1,
+    "codec_state_slots": 32,
+    "codec_chunk_frames": 10
+  },
   "measured_runtime_sha256_lf_normalized": {
     "vllm_omni/worker_v2/model_states/seeded_mtp_uniforms.py": "a5892372ab9aab8834b0306683a37a3b925c96f48f2e15ee95092f04c26362a5",
     "vllm_omni/worker_v2/model_states/mtp_model_state.py": "dfd97c18b86a9a43fdedbdf55114400d3a33016ba792b9a194150555da2bd6b4",
@@ -133,6 +151,42 @@
       "e2e_ms": 1479.6271345129592,
       "wer_percent": 2.8084741960572863,
       "speaker_similarity": 0.8208987720529822
+    },
+    {
+      "run": "ref-1",
+      "configuration": "ref",
+      "result_sha256": "c6ea8528c12d6b7af1fbcf07c2be7130fe971db1a3b0bbcd52d997af67f3fb6f",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 40.75057422942255,
+      "audio_rtf": 0.4299264899364581,
+      "first_audio_ms": 927.365816785502,
+      "text_ttft_ms": 50.217542044051434,
+      "text_tpot_ms": 17.928691604573924,
+      "e2e_ms": 1535.6722148460583,
+      "wer_percent": 4.346990708433723,
+      "speaker_similarity": 0.8216093769297004
+    },
+    {
+      "run": "ref-2",
+      "configuration": "ref",
+      "result_sha256": "9e7f4c176694b3c530b633bae65c054ed3924b672e3486521a82282f480c7593",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed",
+      "completed": 1088,
+      "failed": 0,
+      "wer_evaluated": 1088,
+      "sim_evaluated": 1088,
+      "throughput_req_s": 43.26789476340874,
+      "audio_rtf": 0.4031740618936955,
+      "first_audio_ms": 871.0609981447786,
+      "text_ttft_ms": 47.682610770125926,
+      "text_tpot_ms": 17.445826961647278,
+      "e2e_ms": 1444.4750783578081,
+      "wer_percent": 4.363443312202503,
+      "speaker_similarity": 0.8216388971709153
     }
   ],
   "aggregate": {
@@ -218,6 +272,48 @@
         "mean": 0.8208911168553373,
         "min": 0.8208834616576924,
         "max": 0.8208987720529822
+      }
+    },
+    "ref": {
+      "throughput_req_s": {
+        "mean": 42.009234496415644,
+        "min": 40.75057422942255,
+        "max": 43.26789476340874
+      },
+      "audio_rtf": {
+        "mean": 0.41655027591507676,
+        "min": 0.4031740618936955,
+        "max": 0.4299264899364581
+      },
+      "first_audio_ms": {
+        "mean": 899.2134074651403,
+        "min": 871.0609981447786,
+        "max": 927.365816785502
+      },
+      "text_ttft_ms": {
+        "mean": 48.95007640708868,
+        "min": 47.682610770125926,
+        "max": 50.217542044051434
+      },
+      "text_tpot_ms": {
+        "mean": 17.6872592831106,
+        "min": 17.445826961647278,
+        "max": 17.928691604573924
+      },
+      "e2e_ms": {
+        "mean": 1490.0736466019332,
+        "min": 1444.4750783578081,
+        "max": 1535.6722148460583
+      },
+      "wer_percent": {
+        "mean": 4.355217010318113,
+        "min": 4.346990708433723,
+        "max": 4.363443312202503
+      },
+      "speaker_similarity": {
+        "mean": 0.8216241370503079,
+        "min": 0.8216093769297004,
+        "max": 0.8216388971709153
       }
     }
   },
