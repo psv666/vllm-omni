@@ -1,0 +1,195 @@
+{
+  "head": "8c2ae509b82dd5bcaf2083bb668e18a918a101ea",
+  "status": "passed",
+  "hardware": "3 x Ascend 910B1, 64 GiB per card",
+  "model": "Qwen3-Omni-30B-A3B-Instruct",
+  "precision": "BF16",
+  "default_deploy_config": "vllm_omni/deploy/qwen3_omni_moe.yaml",
+  "default_config_sha256": "e559f78ee6b1f58102c3b96880e04a779da9218022783dbf1f448a262b5706a6",
+  "configuration": "Standard serve CLI with automatic deployment selection and default single API worker. No deploy-config, per-stage or worker-count override. Local checkpoint, loopback binding, startup timeouts and cached-token usage details.",
+  "runtime_environment": {
+    "OMP_NUM_THREADS": "8",
+    "PYTORCH_NPU_ALLOC_CONF": "expandable_segments:True",
+    "VLLM_WORKER_MULTIPROC_METHOD": "spawn",
+    "VLLM_LOGGING_LEVEL": "DEBUG",
+    "HF_HUB_OFFLINE": "1"
+  },
+  "topology": "Thinker TP2; Talker and Code2Wav share the third card",
+  "api_workers": 1,
+  "single_api_process_owns_listener": true,
+  "runtime_thinker_scheduler": "OmniARAsyncScheduler",
+  "dependencies": {
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  },
+  "dependency_sources_clean": {
+    "vllm": true,
+    "ascend": true
+  },
+  "source_tree_clean_before_and_after": true,
+  "startup": {
+    "fresh_server_and_backend_processes": true,
+    "seconds_to_health_ready": 270.80020487,
+    "readiness_poll_interval_seconds": 3,
+    "existing_vllm_disk_cache_reused": true,
+    "device_graphs_newly_captured": true,
+    "temporary_directory": "Task-local short temporary directory; shared tmpfs inode pool exhausted"
+  },
+  "memory_after_capture": [
+    {
+      "reservation_index": 0,
+      "role": "Thinker TP",
+      "used_mib": 41652,
+      "free_mib": 23884,
+      "total_mib": 65536
+    },
+    {
+      "reservation_index": 1,
+      "role": "Thinker TP",
+      "used_mib": 41605,
+      "free_mib": 23931,
+      "total_mib": 65536
+    },
+    {
+      "reservation_index": 2,
+      "role": "Talker + Code2Wav",
+      "used_mib": 46107,
+      "free_mib": 19429,
+      "total_mib": 65536
+    }
+  ],
+  "memory_after_requests": [
+    {
+      "reservation_index": 0,
+      "role": "Thinker TP",
+      "used_mib": 41750,
+      "free_mib": 23786,
+      "total_mib": 65536
+    },
+    {
+      "reservation_index": 1,
+      "role": "Thinker TP",
+      "used_mib": 41707,
+      "free_mib": 23829,
+      "total_mib": 65536
+    },
+    {
+      "reservation_index": 2,
+      "role": "Talker + Code2Wav",
+      "used_mib": 46669,
+      "free_mib": 18867,
+      "total_mib": 65536
+    }
+  ],
+  "memory_scope": "Per-card HBM snapshots after health readiness and after six requests; not a peak-memory measurement or a concurrency-limit qualification.",
+  "observer": "Return-preserving Python wrappers around native graph capture/replay and NPU input preparation. Records host metadata after native calls return; no added tensor operations or device synchronization. Correctness only.",
+  "graph_verification": {
+    "thinker_tp_workers_with_capture_and_serving_replay": 2,
+    "full_decode_capture_graphs_per_worker": 11,
+    "serving_full_decode_replay_count": 176,
+    "all_serving_replays_use_full_mode_and_one_token_per_request": true,
+    "observed_in_all_three_phases": true,
+    "actual_unpadded_batch_max_per_tp_worker_during_overlap": [
+      4,
+      4
+    ],
+    "multi_request_full_replays_during_overlap": 58,
+    "overlap_actual_batch_size_histogram": {
+      "1": 2,
+      "3": 4,
+      "4": 54
+    },
+    "actual_batch_metadata_linked_to_same_replay_descriptor": true,
+    "native_graph_types": [
+      "vllm_ascend.compilation.updatable_graph.UpdatableGraph"
+    ],
+    "per_phase_replay_counts": {
+      "prime": 58,
+      "overlap_c4": 60,
+      "post_overlap": 58
+    }
+  },
+  "client_overlap": {
+    "requested_concurrency": 4,
+    "peak_in_flight_requests": 4,
+    "four_request_intervals_share_common_overlap": true,
+    "common_overlap_seconds": 5.459692517
+  },
+  "requests": [
+    {
+      "label": "prime",
+      "cached_tokens": 0,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    },
+    {
+      "label": "overlap_0",
+      "cached_tokens": 128,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    },
+    {
+      "label": "overlap_1",
+      "cached_tokens": 128,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    },
+    {
+      "label": "overlap_2",
+      "cached_tokens": 128,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    },
+    {
+      "label": "overlap_3",
+      "cached_tokens": 128,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    },
+    {
+      "label": "post_overlap",
+      "cached_tokens": 128,
+      "text_matches_frozen_reference": true,
+      "complete_text_and_audio": true
+    }
+  ],
+  "all_six_audio_outputs_decodable_and_nonzero": true,
+  "audio_comparison_with_prime": [
+    {
+      "label": "overlap_0",
+      "same_frame_count_as_prime": true,
+      "pcm_equal_to_prime": true,
+      "max_abs_pcm16_difference": 0,
+      "rms_pcm16_difference": 0.0
+    },
+    {
+      "label": "overlap_1",
+      "same_frame_count_as_prime": true,
+      "pcm_equal_to_prime": false,
+      "max_abs_pcm16_difference": 96,
+      "rms_pcm16_difference": 2.678021471970241
+    },
+    {
+      "label": "overlap_2",
+      "same_frame_count_as_prime": true,
+      "pcm_equal_to_prime": false,
+      "max_abs_pcm16_difference": 96,
+      "rms_pcm16_difference": 5.797154947018962
+    },
+    {
+      "label": "overlap_3",
+      "same_frame_count_as_prime": true,
+      "pcm_equal_to_prime": false,
+      "max_abs_pcm16_difference": 96,
+      "rms_pcm16_difference": 5.141517915500517
+    },
+    {
+      "label": "post_overlap",
+      "same_frame_count_as_prime": true,
+      "pcm_equal_to_prime": true,
+      "max_abs_pcm16_difference": 0,
+      "rms_pcm16_difference": 0.0
+    }
+  ],
+  "scope": "One fresh-process default-launch correctness smoke: salted cold miss, four concurrent shared-prefix hits, then one post-overlap hit. Output completeness and frozen-reference text checks do not establish full audio-quality equivalence. No new performance or quality-matrix result is claimed."
+}
