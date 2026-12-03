@@ -1,0 +1,13 @@
+{
+  "source": "56449d63758191bdf54b022a8d69f9a628a8b64f",
+  "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "physical_gpus": "4,5",
+  "requested_concurrency": 2,
+  "seed": 42,
+  "temperature": 0,
+  "samples": {
+    "common_voice_en_29890305-common_voice_en_29890301": "head-samples/common_voice_en_29890305-common_voice_en_29890301/response.json",
+    "common_voice_en_682528-common_voice_en_682530": "head-samples/common_voice_en_682528-common_voice_en_682530/response.json"
+  }
+}

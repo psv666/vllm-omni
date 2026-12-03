@@ -1,0 +1,27 @@
+{
+  "utterance_id": "common_voice_en_682528-common_voice_en_682530",
+  "synthesis_text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war.",
+  "generated_text": "Before guns were invented, armies had to throw bullets at each other and if a bullet touched you, you had to sit out until the next war.",
+  "wer": 0.0,
+  "speaker_similarity": 0.834999144077301,
+  "packets": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "chunk_arrival_times_s": [
+      0.1549784280359745,
+      0.34092115238308907,
+      0.5129636768251657,
+      0.6899632755666971,
+      0.7934269327670336
+    ],
+    "chunk_sizes_bytes": [
+      14250,
+      96000,
+      96000,
+      96000,
+      49920
+    ],
+    "response_end_s": 0.7941489722579718
+  }
+}

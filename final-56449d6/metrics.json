@@ -6,7 +6,7 @@
   "ref_evidence_commit": "89cf6e0c099af2ad8bc37c653fd808f92c003d6a",
   "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
   "protocol": "One BF16 replica on 2 × NVIDIA L20X, English SeedTTS C64, 64 warmups and 1,088 timed requests per start.",
-  "source_verification": "All 2,730 runtime files match the measured source except the final deployment YAML, which is byte-identical to both measured 4→25 configurations.",
+  "source_verification": "The committed deployment YAML is byte-identical to both measured 4→25 configurations. Across 2,730 tracked runtime paths, the remaining files match after normalizing line endings in eight files.",
   "base_runs": [
     {
       "run": "base-a",
@@ -20,7 +20,9 @@
       "audio_rtf_p99": 1.0319912811783984,
       "text_ttft_p99_ms": 484.1703733615577,
       "wer_percent": 2.475020038952781,
-      "speaker_similarity": 0.8207979358403998
+      "speaker_similarity": 0.8207979358403998,
+      "audio_underrun_p99_ms": 955.6796158291397,
+      "continuity_100ms_percent": 3.2169117647058822
     },
     {
       "run": "base-b",
@@ -34,7 +36,9 @@
       "audio_rtf_p99": 1.0507060633875451,
       "text_ttft_p99_ms": 508.295803964138,
       "wer_percent": 2.4843846530968072,
-      "speaker_similarity": 0.8207333662601954
+      "speaker_similarity": 0.8207333662601954,
+      "audio_underrun_p99_ms": 1005.4748900793476,
+      "continuity_100ms_percent": 3.0330882352941178
     }
   ],
   "head_runs": [
@@ -50,7 +54,9 @@
       "audio_rtf_p99": 0.6083017112128993,
       "text_ttft_p99_ms": 482.4494897946714,
       "wer_percent": 2.679613830524127,
-      "speaker_similarity": 0.8205977556131342
+      "speaker_similarity": 0.8205977556131342,
+      "audio_underrun_p99_ms": 551.7754822224368,
+      "continuity_100ms_percent": 2.4816176470588234
     },
     {
       "run": "r5-fixed25",
@@ -64,7 +70,9 @@
       "audio_rtf_p99": 0.7468309445057739,
       "text_ttft_p99_ms": 562.8101018257438,
       "wer_percent": 2.6725589981016475,
-      "speaker_similarity": 0.8207960590610609
+      "speaker_similarity": 0.8207960590610609,
+      "audio_underrun_p99_ms": 695.4900536872445,
+      "continuity_100ms_percent": 2.4816176470588234
     }
   ],
   "aggregate": {
@@ -78,7 +86,9 @@
       "audio_rtf_p99": 1.0413486722829717,
       "text_ttft_p99_ms": 496.2330886628479,
       "wer_percent": 2.4797023460247942,
-      "speaker_similarity": 0.8207656510502976
+      "speaker_similarity": 0.8207656510502976,
+      "audio_underrun_p99_ms": 980.5772529542437,
+      "continuity_100ms_percent": 3.125
     },
     "throughput_profile": {
       "throughput_req_s": 41.379413233169146,
@@ -90,7 +100,9 @@
       "audio_rtf_p99": 0.6775663278593367,
       "text_ttft_p99_ms": 522.6297958102076,
       "wer_percent": 2.6760864143128873,
-      "speaker_similarity": 0.8206969073370975
+      "speaker_similarity": 0.8206969073370975,
+      "audio_underrun_p99_ms": 623.6327679548407,
+      "continuity_100ms_percent": 2.4816176470588234
     },
     "ref": {
       "throughput_req_s": 42.009234496415644,
