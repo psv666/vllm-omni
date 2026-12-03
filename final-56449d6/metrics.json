@@ -1,0 +1,119 @@
+{
+  "base_commit": "60210628e2e9d76467db68e53381d69bddff37a1",
+  "head_commit": "56449d63758191bdf54b022a8d69f9a628a8b64f",
+  "measured_head_source": "d8ea4d393c5804aa7a80c44a8cc861b4723a69f5",
+  "base_client_commit": "9b4f65b2cb561b76f1ee530ba6fa123313b002fc",
+  "ref_evidence_commit": "89cf6e0c099af2ad8bc37c653fd808f92c003d6a",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "protocol": "One BF16 replica on 2 × NVIDIA L20X, English SeedTTS C64, 64 warmups and 1,088 timed requests per start.",
+  "source_verification": "All 2,730 runtime files match the measured source except the final deployment YAML, which is byte-identical to both measured 4→25 configurations.",
+  "base_runs": [
+    {
+      "run": "base-a",
+      "result_sha256": "0785fbcfedf3e18fe9a4a4d2bba736e8cdee51d55f46e6cd9460325e796ba80f",
+      "throughput_req_s": 25.1849072905891,
+      "audio_rtf": 0.7053070786737323,
+      "text_ttft_ms": 141.52875604957123,
+      "text_tpot_ms": 9.676400529090255,
+      "first_audio_ms": 866.6549777725081,
+      "e2e_ms": 2498.343411660137,
+      "audio_rtf_p99": 1.0319912811783984,
+      "text_ttft_p99_ms": 484.1703733615577,
+      "wer_percent": 2.475020038952781,
+      "speaker_similarity": 0.8207979358403998
+    },
+    {
+      "run": "base-b",
+      "result_sha256": "39f298ba9c8b828126f7a96fd5e2c70da90de2611b9e82e2e65abaa670e0a555",
+      "throughput_req_s": 25.030338596146162,
+      "audio_rtf": 0.7095456713879401,
+      "text_ttft_ms": 141.07635678545407,
+      "text_tpot_ms": 9.585947550121306,
+      "first_audio_ms": 897.550009405035,
+      "e2e_ms": 2517.3391653772665,
+      "audio_rtf_p99": 1.0507060633875451,
+      "text_ttft_p99_ms": 508.295803964138,
+      "wer_percent": 2.4843846530968072,
+      "speaker_similarity": 0.8207333662601954
+    }
+  ],
+  "head_runs": [
+    {
+      "run": "r1-fixed25",
+      "result_sha256": "f50129f7577dba9e54ca1d95a930b65ef2a00c926f118c4331641f030f30f4c4",
+      "throughput_req_s": 45.27472354342382,
+      "audio_rtf": 0.38846482710270475,
+      "text_ttft_ms": 92.63747424120083,
+      "text_tpot_ms": 12.307379623729524,
+      "first_audio_ms": 320.495471233324,
+      "e2e_ms": 1385.228128353928,
+      "audio_rtf_p99": 0.6083017112128993,
+      "text_ttft_p99_ms": 482.4494897946714,
+      "wer_percent": 2.679613830524127,
+      "speaker_similarity": 0.8205977556131342
+    },
+    {
+      "run": "r5-fixed25",
+      "result_sha256": "9119f251a6e544d816754d632366cbac10c52483c70ab37e81691acd7cde3af2",
+      "throughput_req_s": 37.48410292291447,
+      "audio_rtf": 0.47099752242243975,
+      "text_ttft_ms": 137.5083735294859,
+      "text_tpot_ms": 15.358478704747561,
+      "first_audio_ms": 414.39678424263974,
+      "e2e_ms": 1678.9187471560367,
+      "audio_rtf_p99": 0.7468309445057739,
+      "text_ttft_p99_ms": 562.8101018257438,
+      "wer_percent": 2.6725589981016475,
+      "speaker_similarity": 0.8207960590610609
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "throughput_req_s": 25.10762294336763,
+      "audio_rtf": 0.7074263750308363,
+      "text_ttft_ms": 141.30255641751265,
+      "text_tpot_ms": 9.631174039605781,
+      "first_audio_ms": 882.1024935887715,
+      "e2e_ms": 2507.8412885187017,
+      "audio_rtf_p99": 1.0413486722829717,
+      "text_ttft_p99_ms": 496.2330886628479,
+      "wer_percent": 2.4797023460247942,
+      "speaker_similarity": 0.8207656510502976
+    },
+    "throughput_profile": {
+      "throughput_req_s": 41.379413233169146,
+      "audio_rtf": 0.4297311747625723,
+      "text_ttft_ms": 115.07292388534337,
+      "text_tpot_ms": 13.832929164238543,
+      "first_audio_ms": 367.4461277379819,
+      "e2e_ms": 1532.0734377549825,
+      "audio_rtf_p99": 0.6775663278593367,
+      "text_ttft_p99_ms": 522.6297958102076,
+      "wer_percent": 2.6760864143128873,
+      "speaker_similarity": 0.8206969073370975
+    },
+    "ref": {
+      "throughput_req_s": 42.009234496415644,
+      "audio_rtf": 0.41655027591507676,
+      "first_audio_ms": 899.2134074651403,
+      "text_ttft_ms": 48.95007640708868,
+      "text_tpot_ms": 17.6872592831106,
+      "e2e_ms": 1490.0736466019332,
+      "wer_percent": 4.355217010318113,
+      "speaker_similarity": 0.8216241370503079,
+      "text_ttft_p99_ms": 222.72127614356572
+    }
+  },
+  "relative_change_percent": {
+    "throughput_req_s": 64.80816733031205,
+    "audio_rtf": -39.25428992609435,
+    "text_ttft_ms": -18.562744508788263,
+    "text_tpot_ms": 43.626614028093556,
+    "first_audio_ms": -58.34428193904618,
+    "e2e_ms": -38.908676367637,
+    "audio_rtf_p99": -34.933769457458176,
+    "text_ttft_p99_ms": 5.319416973682345,
+    "wer_percent": 7.919662962892149,
+    "speaker_similarity": -0.008375559224749196
+  }
+}
