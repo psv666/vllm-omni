@@ -1,0 +1,421 @@
+{
+  "base": "2e4d25fb7ed24d9f9e1779351bbc548fcc4683ad",
+  "head": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+  "hardware": "same held 3x Ascend 910B1 64GiB across both inference servers; BF16; one API worker",
+  "api_workers": 1,
+  "server_starts_per_revision": 1,
+  "dependencies": {
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  },
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "numpy": "1.26.4",
+    "transformers": "5.19.0",
+    "janus": "2.0.0",
+    "aiohttp": "3.14.5",
+    "psutil": "6.0.0"
+  },
+  "performance": [
+    {
+      "concurrency": 1,
+      "requests_per_revision": 20,
+      "input_sha256": "4b16507e80b09cb432957948b7641eae251159ffb54f3587298132a6db496db7",
+      "base": {
+        "ttft_mean_ms": 179.82647825265303,
+        "ttft_p95_ms": 199.18588600121439,
+        "ttfp_mean_ms": 443.4690969064832,
+        "ttfp_p95_ms": 467.37618254264817,
+        "client_rtf_mean": 0.8530096797975606,
+        "throughput_rps": 0.36149019652476033,
+        "audio_throughput": 1.1903420308814703,
+        "wall_seconds": 55.32653497182764,
+        "cached_tokens": {
+          "sum": 0,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "request_cache_hit_fraction": 0.0,
+        "requests_with_cache_hits": 0,
+        "prompt_tokens_total": 2664,
+        "successful": 20,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.0,
+        "audio_seconds_mean": 3.292875,
+        "response_seconds_mean": 2.766022424621042
+      },
+      "head": {
+        "ttft_mean_ms": 65.86791983572766,
+        "ttft_p95_ms": 69.52667522709818,
+        "ttfp_mean_ms": 329.9497520667501,
+        "ttfp_p95_ms": 350.5491897813045,
+        "client_rtf_mean": 0.7803589672354054,
+        "throughput_rps": 0.3929804539045004,
+        "audio_throughput": 1.2940355121507818,
+        "wall_seconds": 50.89311644202098,
+        "cached_tokens": {
+          "sum": 0,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "request_cache_hit_fraction": 0.0,
+        "requests_with_cache_hits": 0,
+        "prompt_tokens_total": 2664,
+        "successful": 20,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.0,
+        "audio_seconds_mean": 3.292875,
+        "response_seconds_mean": 2.5444023360149
+      },
+      "head_minus_base_percent": {
+        "ttft_mean_ms": -63.37140087724769,
+        "ttft_p95_ms": -65.09457742067413,
+        "ttfp_mean_ms": -25.59802828012423,
+        "ttfp_p95_ms": -24.996351360006063,
+        "client_rtf_mean": -8.516985713385683,
+        "throughput_rps": 8.711234130960221,
+        "audio_throughput": 8.7112341309602
+      },
+      "mean_first_text_to_first_audio_ms": {
+        "base": 263.64261865383014,
+        "head": 264.0818322310224
+      }
+    },
+    {
+      "concurrency": 16,
+      "requests_per_revision": 320,
+      "input_sha256": "180f062bbf484f59b2ce6964940bcf48455f1729311db9f949643ed7615c4c08",
+      "base": {
+        "ttft_mean_ms": 316.2934226413199,
+        "ttft_p95_ms": 465.42078407946974,
+        "ttfp_mean_ms": 951.1265587098023,
+        "ttfp_p95_ms": 1184.3039137311282,
+        "client_rtf_mean": 1.5257678617263195,
+        "throughput_rps": 2.9286777352799946,
+        "audio_throughput": 10.412547603071111,
+        "wall_seconds": 109.26432640408166,
+        "cached_tokens": {
+          "sum": 0,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "request_cache_hit_fraction": 0.0,
+        "requests_with_cache_hits": 0,
+        "prompt_tokens_total": 42557,
+        "successful": 320,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.0,
+        "audio_seconds_mean": 3.555375,
+        "response_seconds_mean": 5.312272907362058
+      },
+      "head": {
+        "ttft_mean_ms": 118.48465459406725,
+        "ttft_p95_ms": 299.41901969723403,
+        "ttfp_mean_ms": 666.5557218519098,
+        "ttfp_p95_ms": 1045.1471028733067,
+        "client_rtf_mean": 1.362088239553501,
+        "throughput_rps": 3.2665508380818027,
+        "audio_throughput": 11.625246113878374,
+        "wall_seconds": 97.96265720692463,
+        "cached_tokens": {
+          "sum": 768,
+          "mean": 2.4,
+          "min": 0,
+          "max": 128
+        },
+        "request_cache_hit_fraction": 0.01875,
+        "requests_with_cache_hits": 6,
+        "prompt_tokens_total": 42557,
+        "successful": 320,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.018046384848556054,
+        "audio_seconds_mean": 3.558875,
+        "response_seconds_mean": 4.759205009527795
+      },
+      "head_minus_base_percent": {
+        "ttft_mean_ms": -62.53964005807667,
+        "ttft_p95_ms": -35.66702864603726,
+        "ttfp_mean_ms": -29.919345038993683,
+        "ttfp_p95_ms": -11.750092965530312,
+        "client_rtf_mean": -10.727688417006265,
+        "throughput_rps": 11.536711558655188,
+        "audio_throughput": 11.646511084852907
+      },
+      "mean_first_text_to_first_audio_ms": {
+        "base": 634.8331360684824,
+        "head": 548.0710672578425
+      }
+    },
+    {
+      "concurrency": 32,
+      "requests_per_revision": 1088,
+      "input_sha256": "f2dcd6388882d5a5d61235bda81bd31d268354817f9e909936a50e4c0ab5dae2",
+      "base": {
+        "ttft_mean_ms": 319.95290653888816,
+        "ttft_p95_ms": 482.50472557265283,
+        "ttfp_mean_ms": 1160.3125565054463,
+        "ttfp_p95_ms": 1445.723388798069,
+        "client_rtf_mean": 2.120164260225794,
+        "throughput_rps": 4.103352039689302,
+        "audio_throughput": 15.095658891599632,
+        "wall_seconds": 265.14907555491664,
+        "cached_tokens": {
+          "sum": 0,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "request_cache_hit_fraction": 0.0,
+        "requests_with_cache_hits": 0,
+        "prompt_tokens_total": 144946,
+        "successful": 1088,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.0,
+        "audio_seconds_mean": 3.678860294117647,
+        "response_seconds_mean": 7.680235284576852
+      },
+      "head": {
+        "ttft_mean_ms": 210.98625251932603,
+        "ttft_p95_ms": 653.1541820499099,
+        "ttfp_mean_ms": 1359.8129422870818,
+        "ttfp_p95_ms": 3235.0667960941773,
+        "client_rtf_mean": 2.2066499994824627,
+        "throughput_rps": 4.020783654527841,
+        "audio_throughput": 14.63225257512641,
+        "wall_seconds": 270.59401685907505,
+        "cached_tokens": {
+          "sum": 1536,
+          "mean": 1.411764705882353,
+          "min": 0,
+          "max": 128
+        },
+        "request_cache_hit_fraction": 0.011029411764705883,
+        "requests_with_cache_hits": 12,
+        "prompt_tokens_total": 144946,
+        "successful": 1088,
+        "failed": 0,
+        "token_cache_hit_fraction": 0.010597049935838175,
+        "audio_seconds_mean": 3.639154411764706,
+        "response_seconds_mean": 7.858961662086906
+      },
+      "head_minus_base_percent": {
+        "ttft_mean_ms": -34.057091463339454,
+        "ttft_p95_ms": 35.367416614360515,
+        "ttfp_mean_ms": 17.19367636445113,
+        "ttfp_p95_ms": 123.76803343990406,
+        "client_rtf_mean": 4.079199941209177,
+        "throughput_rps": -2.01221792239189,
+        "audio_throughput": -3.0697985414276707
+      },
+      "mean_first_text_to_first_audio_ms": {
+        "base": 840.3596499665582,
+        "head": 1148.8266897677559
+      }
+    }
+  ],
+  "quality": {
+    "outputs": 2176,
+    "outputs_per_revision": 1088,
+    "unique_fresh_scores": 2168,
+    "old_scores_reused": 0,
+    "oracle": {
+      "source_sha256": "55f291ef5aa2b989c4443d05c09073b32c6404c7dd9fa697af34bfab9c98b9b5",
+      "models": {
+        "openai/whisper-large-v3": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+        "microsoft/wavlm-base-plus": "4c66d4806a428f2e922ccfa1a962776e232d487b"
+      },
+      "normalization": "official English WER; fp32 mono; scipy FFT resample16k; normalized mean WavLM cosine; seed42",
+      "versions": {
+        "torch": "2.10.0+cpu",
+        "torch-npu": "2.10.0.post7",
+        "transformers": "5.19.0",
+        "numpy": "1.26.4",
+        "scipy": "1.13.1",
+        "jiwer": "4.0.0",
+        "zhon": "2.1.1"
+      }
+    },
+    "base": {
+      "completed": 1088,
+      "wer_scored": 1088,
+      "sim_scored": 1088,
+      "wer": 0.036962850677835994,
+      "sim": 0.8224327675724292,
+      "absolute_gates_passed": true
+    },
+    "head": {
+      "completed": 1088,
+      "wer_scored": 1088,
+      "sim_scored": 1088,
+      "wer": 0.03417150267738873,
+      "sim": 0.8221749976167784,
+      "absolute_gates_passed": true
+    },
+    "paired_head_minus_base": {
+      "wer": {
+        "mean": -0.002791348000447265,
+        "paired_bootstrap_95_percent_interval": [
+          -0.009209217750692935,
+          0.0023931457189154794
+        ],
+        "replicates": 20000,
+        "seed": 42
+      },
+      "sim": {
+        "mean": -0.0002577699556508485,
+        "paired_bootstrap_95_percent_interval": [
+          -0.001119086181964068,
+          0.0006083772675243792
+        ],
+        "replicates": 20000,
+        "seed": 42
+      }
+    },
+    "relative_interpretation": "Paired corpus intervals only; no predefined noninferiority margin and no statistical equivalence or bitwise-output-equivalence claim.",
+    "paired_identical_pcm_outputs": 8,
+    "head_cache_hit_subset": {
+      "paired_inputs": 12,
+      "scope": "Descriptive quality on the same input IDs selected by actual head cache hits; part of the full1088-item corpus, not an extra performance or equivalence experiment.",
+      "base": {
+        "wer": 0.015151515151515152,
+        "sim": 0.8254566440979639
+      },
+      "head": {
+        "wer": 0.020359848484848484,
+        "sim": 0.8219306419293085
+      }
+    }
+  },
+  "backend": {
+    "cache": {
+      "head": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+      "dtype": "bfloat16",
+      "device": "Ascend910B1",
+      "copy_stream": "torch_npu.npu.streams.Stream",
+      "checks": {
+        "miss_after_buffer_overwrite_hidden_matches_eager": true,
+        "miss_after_buffer_overwrite_multimodal_matches_eager": true,
+        "shared_prefix_hit_after_buffer_reuse_hidden_matches_eager": true,
+        "shared_prefix_hit_after_buffer_reuse_multimodal_matches_eager": true,
+        "staging_reuse_1_hidden_matches_eager": true,
+        "staging_reuse_1_multimodal_matches_eager": true,
+        "staging_reuse_2_hidden_matches_eager": true,
+        "staging_reuse_2_multimodal_matches_eager": true,
+        "staging_reuse_4_hidden_matches_eager": true,
+        "staging_reuse_4_multimodal_matches_eager": true,
+        "staging_reuse_5_hidden_matches_eager": true,
+        "staging_reuse_5_multimodal_matches_eager": true,
+        "staging_reuse_7_hidden_matches_eager": true,
+        "staging_reuse_7_multimodal_matches_eager": true,
+        "staging_reuse_8_hidden_matches_eager": true,
+        "staging_reuse_8_multimodal_matches_eager": true,
+        "staging_reuse_10_hidden_matches_eager": true,
+        "staging_reuse_10_multimodal_matches_eager": true,
+        "staging_reuse_11_hidden_matches_eager": true,
+        "staging_reuse_11_multimodal_matches_eager": true,
+        "twelve_staging_reuses_including_four_discards": true,
+        "clean_shutdown": true
+      },
+      "source_hashes": {
+        "vllm_omni/core/prefix_cache/manager.py": "7ea00f565f73214baed28c89b5fe222dbbb666c2cd379d89547b829ad0fb7247",
+        "vllm_omni/core/prefix_cache/controller.py": "f73f697d9723af15f77b97078b3cea04f71ed754ca625b36d1fc7a31f8279705"
+      }
+    },
+    "device_copy_pytest": {
+      "module": "tests/platforms/npu/test_npu_device_copy.py",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.035,
+      "hardware": "Ascend 910B1; generic cases only, not A3 hardware coverage"
+    }
+  },
+  "scope": "One fresh-process pair, each revision's own unmodified shipped default; observed performance, not a restart-stability estimate. Existing disk compilation cache reused. English SeedTTS only.",
+  "default_yaml_sha256": {
+    "base": "a39f9ed8194acd83c24a1970feebdc8055e91830a0d7ad33db55784805c91f17",
+    "head": "e559f78ee6b1f58102c3b96880e04a779da9218022783dbf1f448a262b5706a6"
+  },
+  "test_only_followup": {
+    "measured_head": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+    "test_fix_head": "6c92457be880f33ff6c5f9f5341d436de4969764",
+    "changed_files": [
+      "tests/benchmarks/test_qwen3_dataset_contract.py"
+    ],
+    "production_and_deploy_config_tree_identical": true,
+    "fix": "NPU benchmark contract expects FULL_AND_PIECEWISE for Thinker; downstream stages retain PIECEWISE. Full stage asdict comparison continues to guard all other settings.",
+    "module": "tests/benchmarks/test_qwen3_dataset_contract.py",
+    "post_fix_outcomes": {
+      "passed": 15
+    },
+    "applicable_static_hooks_passed": 11,
+    "full_sweep_rerun_after_test_only_commit": false,
+    "npu_matrix_rerun_after_test_only_commit": false
+  },
+  "prior_aborted_pairs": [
+    {
+      "base_server_starts": 1,
+      "base_completed_timed_requests": 1428,
+      "head_server_starts": 0,
+      "cause": "Client-side availability probe lacked SO_REUSEADDR and rejected TIME_WAIT after base shutdown.",
+      "included_in_final_comparison": false
+    },
+    {
+      "base_server_starts": 1,
+      "base_completed_timed_requests": 1428,
+      "head_server_starts": 1,
+      "head_completed_timed_requests": 20,
+      "cause": "Client incorrectly required positive natural cache hits; zero actual reuse is a valid workload result.",
+      "included_in_final_comparison": false
+    }
+  ],
+  "aborted_attempts_retained_locally": true,
+  "acceptance_interpretation": {
+    "mean_ttft_improves_all_tested_concurrencies": true,
+    "broad_performance_acceptance": "not met: C32 TTFT p95, mean/p95 TTFP, mean client RTF and throughput regress in this pair",
+    "c32_localization": "The mean first-text-to-first-audio interval rises from 840.36 to 1148.83 ms. These client timings do not split remaining Thinker work, stage transfer, Talker/Code2Wav computation or scheduling; no causal attribution is established.",
+    "stability": "One complete fresh-process pair only; no restart-stability claim."
+  },
+  "prefix_eligibility": {
+    "status": "matched",
+    "cache_block_tokens": 128,
+    "common_prefix_tokens_C1": 115,
+    "common_prefix_cacheable_full_blocks": 0
+  },
+  "startup_seconds": {
+    "base": 237.26534734014422,
+    "head": 273.30066241906025
+  },
+  "directed_cache_smoke": {
+    "base": {
+      "requests": 2,
+      "successful": 2,
+      "failed": 0,
+      "cached_tokens": {
+        "sum": 0,
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "request_cache_hit_fraction": 0.0,
+      "all_complete_text_audio": true
+    },
+    "head": {
+      "requests": 2,
+      "successful": 2,
+      "failed": 0,
+      "cached_tokens": {
+        "sum": 128,
+        "mean": 64,
+        "min": 0,
+        "max": 128
+      },
+      "request_cache_hit_fraction": 0.5,
+      "all_complete_text_audio": true
+    }
+  }
+}
