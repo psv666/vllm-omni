@@ -1,0 +1,172 @@
+{
+  "base_commit": "60210628e2e9d76467db68e53381d69bddff37a1",
+  "head_commit": "56449d63758191bdf54b022a8d69f9a628a8b64f",
+  "measured_head_source": "56449d63758191bdf54b022a8d69f9a628a8b64f",
+  "base_client_commit": "9b4f65b2cb561b76f1ee530ba6fa123313b002fc",
+  "ref_evidence_commit": "89cf6e0c099af2ad8bc37c653fd808f92c003d6a",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "protocol": "One BF16 replica on 2 × NVIDIA L20X, English SeedTTS C64, 64 warmups and 1,088 timed requests per start.",
+  "source_verification": "Final runtime source and committed 4→25 deployment.",
+  "base_runs": [
+    {
+      "run": "base-a",
+      "result_sha256": "0785fbcfedf3e18fe9a4a4d2bba736e8cdee51d55f46e6cd9460325e796ba80f",
+      "throughput_req_s": 25.1849072905891,
+      "audio_rtf": 0.7053070786737323,
+      "text_ttft_ms": 141.52875604957123,
+      "text_tpot_ms": 9.676400529090255,
+      "first_audio_ms": 866.6549777725081,
+      "e2e_ms": 2498.343411660137,
+      "audio_rtf_p99": 1.0319912811783984,
+      "text_ttft_p99_ms": 484.1703733615577,
+      "wer_percent": 2.475020038952781,
+      "speaker_similarity": 0.8207979358403998,
+      "audio_underrun_p99_ms": 955.6796158291397,
+      "continuity_100ms_percent": 3.2169117647058822
+    },
+    {
+      "run": "base-b",
+      "result_sha256": "39f298ba9c8b828126f7a96fd5e2c70da90de2611b9e82e2e65abaa670e0a555",
+      "throughput_req_s": 25.030338596146162,
+      "audio_rtf": 0.7095456713879401,
+      "text_ttft_ms": 141.07635678545407,
+      "text_tpot_ms": 9.585947550121306,
+      "first_audio_ms": 897.550009405035,
+      "e2e_ms": 2517.3391653772665,
+      "audio_rtf_p99": 1.0507060633875451,
+      "text_ttft_p99_ms": 508.295803964138,
+      "wer_percent": 2.4843846530968072,
+      "speaker_similarity": 0.8207333662601954,
+      "audio_underrun_p99_ms": 1005.4748900793476,
+      "continuity_100ms_percent": 3.0330882352941178
+    }
+  ],
+  "head_runs": [
+    {
+      "run": "r1-quiet25",
+      "result_sha256": "fee25b8528f7793533f5d5bec32a145a72d5a7625642352581c7dcecfecbbef6",
+      "timed_start_cst": "2026-12-03T19:03:30.712526",
+      "timed_end_cst": "2026-12-03T19:03:54.925446",
+      "duration_s": 24.212919518351555,
+      "throughput_req_s": 44.934688655590605,
+      "audio_rtf": 0.39155818703033163,
+      "text_ttft_ms": 99.73122652188655,
+      "text_tpot_ms": 12.514189368473152,
+      "first_audio_ms": 333.79751809030387,
+      "e2e_ms": 1393.7250764283817,
+      "audio_rtf_p99": 0.6081246755882366,
+      "text_ttft_p99_ms": 450.44437330216147,
+      "wer_percent": 2.6338900485871095,
+      "speaker_similarity": 0.8206527969416451,
+      "audio_underrun_p99_ms": 557.1141847036777,
+      "continuity_100ms_percent": 3.6764705882352944,
+      "host_window": {
+        "host_samples": 12,
+        "cpu_idle_median_percent": 91.0,
+        "cpu_idle_min_percent": 88,
+        "iowait_max_percent": 0,
+        "load_avg_1m_median": 20.17,
+        "cgroup_cpu_throttled_periods": 0,
+        "gpu_clocks_sm_median_mhz": {
+          "2": 1980.0,
+          "3": 1980.0
+        },
+        "other_gpus_observed_at_half_utilization": []
+      }
+    },
+    {
+      "run": "r2-quiet25",
+      "result_sha256": "23713320f41edaacab1bd82ac5162ca3f38739c955b17874fd349ed44f0899c8",
+      "timed_start_cst": "2026-12-03T19:13:31.568658",
+      "timed_end_cst": "2026-12-03T19:13:56.120549",
+      "duration_s": 24.551891405135393,
+      "throughput_req_s": 44.31430483487837,
+      "audio_rtf": 0.3966663908687094,
+      "text_ttft_ms": 97.5056066064794,
+      "text_tpot_ms": 12.56784142468004,
+      "first_audio_ms": 333.34850017597677,
+      "e2e_ms": 1414.7832319551312,
+      "audio_rtf_p99": 0.628997196432652,
+      "text_ttft_p99_ms": 424.3872893415388,
+      "wer_percent": 2.658969226185751,
+      "speaker_similarity": 0.8206574172877213,
+      "audio_underrun_p99_ms": 547.0694585889566,
+      "continuity_100ms_percent": 2.2058823529411766,
+      "host_window": {
+        "host_samples": 12,
+        "cpu_idle_median_percent": 89.0,
+        "cpu_idle_min_percent": 87,
+        "iowait_max_percent": 0,
+        "load_avg_1m_median": 22.71,
+        "cgroup_cpu_throttled_periods": 0,
+        "gpu_clocks_sm_median_mhz": {
+          "2": 1980.0,
+          "3": 1980.0
+        },
+        "other_gpus_observed_at_half_utilization": [
+          "0",
+          "4",
+          "6"
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "throughput_req_s": 25.10762294336763,
+      "audio_rtf": 0.7074263750308363,
+      "text_ttft_ms": 141.30255641751265,
+      "text_tpot_ms": 9.631174039605781,
+      "first_audio_ms": 882.1024935887715,
+      "e2e_ms": 2507.8412885187017,
+      "audio_rtf_p99": 1.0413486722829717,
+      "text_ttft_p99_ms": 496.2330886628479,
+      "wer_percent": 2.4797023460247942,
+      "speaker_similarity": 0.8207656510502976,
+      "audio_underrun_p99_ms": 980.5772529542437,
+      "continuity_100ms_percent": 3.125
+    },
+    "throughput_profile": {
+      "throughput_req_s": 44.62449674523449,
+      "audio_rtf": 0.39411228894952055,
+      "text_ttft_ms": 98.61841656418298,
+      "text_tpot_ms": 12.541015396576597,
+      "first_audio_ms": 333.5730091331403,
+      "e2e_ms": 1404.2541541917565,
+      "audio_rtf_p99": 0.6185609360104443,
+      "text_ttft_p99_ms": 437.41583132185013,
+      "wer_percent": 2.6464296373864302,
+      "speaker_similarity": 0.8206551071146833,
+      "audio_underrun_p99_ms": 552.0918216463172,
+      "continuity_100ms_percent": 2.9411764705882355
+    },
+    "ref": {
+      "throughput_req_s": 42.009234496415644,
+      "audio_rtf": 0.41655027591507676,
+      "first_audio_ms": 899.2134074651403,
+      "text_ttft_ms": 48.95007640708868,
+      "text_tpot_ms": 17.6872592831106,
+      "e2e_ms": 1490.0736466019332,
+      "wer_percent": 4.355217010318113,
+      "speaker_similarity": 0.8216241370503079,
+      "text_ttft_p99_ms": 222.72127614356572
+    }
+  },
+  "relative_change_percent": {
+    "throughput_req_s": 77.73286163285478,
+    "audio_rtf": -44.28928537865987,
+    "text_ttft_ms": -30.2076203966254,
+    "text_tpot_ms": 30.21273777220539,
+    "first_audio_ms": -62.18432534114917,
+    "e2e_ms": -44.00546156486631,
+    "audio_rtf_p99": -40.60001683640125,
+    "text_ttft_p99_ms": -11.852747969605781,
+    "wer_percent": 6.723681639811163,
+    "speaker_similarity": -0.013468392040150157
+  },
+  "head_physical_gpus": [
+    2,
+    3
+  ],
+  "head_selection": "Head averages both starts from the dedicated retest."
+}

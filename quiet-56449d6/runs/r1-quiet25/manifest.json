@@ -1,0 +1,5 @@
+{
+  "original_sha256": "fee25b8528f7793533f5d5bec32a145a72d5a7625642352581c7dcecfecbbef6",
+  "published_sha256": "8c606bbb4e0e118829d774a5f02fe850319e8fecdd98a537db5ab3d1e5b1839a",
+  "redaction": "Normalized host-local model and tokenizer paths and omitted audio paths."
+}
