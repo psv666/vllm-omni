@@ -14,6 +14,10 @@ One BF16 Qwen3-Omni-30B-A3B-Instruct replica on the same two NVIDIA L20X GPUs, e
 
 The model revision is `26291f793822fb6be9555850f06dfe95f2d7e695`. The runtime used vLLM 0.34.0, PyTorch 2.14.0, Transformers 5.22.2, Triton 3.8.0 and FlashInfer 0.7.3.
 
+![Throughput and audio RTF by deployment](performance.png)
+
+![TTFT, TPOT, first audio, and end-to-end latency](latency.png)
+
 | Metric | Upstream 4→25 | Profile 4→25 | Profile 4→10 | 4→10 vs upstream |
 | --- | ---: | ---: | ---: | ---: |
 | Throughput (req/s) | 25.11 | 45.34 | 43.98 | +75.2% |
@@ -28,6 +32,10 @@ The model revision is `26291f793822fb6be9555850f06dfe95f2d7e695`. The runtime us
 | Continuity rate (≤100 ms, %) | 3.13 | 4.18 | 95.27 | +92.14 pp |
 | WER (%) | 2.480 | 2.777 | 2.653 | +0.17 pp |
 | Speaker similarity | 0.82077 | 0.82108 | 0.82092 | — |
+
+![Playback continuity, word error rate, and RTF for each continuation packet size](packet-size.png)
+
+Regenerate the figures from [the run summary](summary.json) with [plot.py](plot.py) and Matplotlib.
 
 Audio continuity uses client read timestamps and simulates playback from the first audio packet with a 100 ms underrun budget. P99 columns average the per-start percentiles. [Run data](runs/) · [Summary and stage data](summary.json) · [Paired quality results](packet-paired-quality.json)
 
