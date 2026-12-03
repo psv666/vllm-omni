@@ -1,0 +1,506 @@
+{
+  "runs": {
+    "base-a": {
+      "req_s": 25.1849072905891,
+      "rtf": 0.7053070786737323,
+      "rtf_p99": 1.0319912811783984,
+      "ttft_ms": 141.52875604957123,
+      "ttft_p99_ms": 484.1703733615577,
+      "tpot_ms": 9.676400529090255,
+      "tpot_p99_ms": 23.939306431195952,
+      "ttfp_ms": 866.6549777725081,
+      "ttfp_p99_ms": 1249.0954731777247,
+      "e2e_ms": 2498.343411660137,
+      "audio_s": 3.6403308823529414,
+      "wer": 0.024750200389527813,
+      "sim": 0.8207979358403998,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 955.6796158291397,
+      "continuity_100ms": 0.03216911764705882,
+      "first_packet_ms": 866.6549777725081,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.09590855402433697,
+          "vllm_prefill_ms": 73.80571137764491,
+          "vllm_decode_ms": 127.21924114499843,
+          "stage_gen_time_ms": 217.22275972784058,
+          "orchestrator_dispatch_wait_ms": 0.8644554900991566,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.224264705882353,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 94.36578051570584,
+          "vllm_prefill_ms": 112.38719603758963,
+          "vllm_decode_ms": 1683.6424429219571,
+          "stage_gen_time_ms": 1908.9117306695484,
+          "orchestrator_dispatch_wait_ms": 5.736657729892827,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.79319852941177,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 329.51169354697305,
+          "vllm_prefill_ms": 254.76339426720241,
+          "vllm_decode_ms": 1635.5336344670777,
+          "stage_gen_time_ms": 2426.864522125791,
+          "orchestrator_dispatch_wait_ms": 0.21180101355318637,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.640330882352941
+        }
+      },
+      "sha256": "0785fbcfedf3e18fe9a4a4d2bba736e8cdee51d55f46e6cd9460325e796ba80f"
+    },
+    "base-b": {
+      "req_s": 25.030338596146162,
+      "rtf": 0.7095456713879401,
+      "rtf_p99": 1.0507060633875451,
+      "ttft_ms": 141.07635678545407,
+      "ttft_p99_ms": 508.295803964138,
+      "tpot_ms": 9.585947550121306,
+      "tpot_p99_ms": 24.953171051262455,
+      "ttfp_ms": 897.550009405035,
+      "ttfp_p99_ms": 1272.8167495876503,
+      "e2e_ms": 2517.3391653772665,
+      "audio_s": 3.6429044117647065,
+      "wer": 0.02484384653096807,
+      "sim": 0.8207333662601954,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 1005.4748900793476,
+      "continuity_100ms": 0.030330882352941176,
+      "first_packet_ms": 897.550009405035,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.09440358639146913,
+          "vllm_prefill_ms": 72.99217471154407,
+          "vllm_decode_ms": 124.08005052437896,
+          "stage_gen_time_ms": 213.21958162897158,
+          "orchestrator_dispatch_wait_ms": 0.8487531432525858,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.224264705882353,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 93.7669654342565,
+          "vllm_prefill_ms": 108.10928023762672,
+          "vllm_decode_ms": 1678.103656074895,
+          "stage_gen_time_ms": 1898.6347072435926,
+          "orchestrator_dispatch_wait_ms": 6.250189838122905,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.825367647058826,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 335.1370467519064,
+          "vllm_prefill_ms": 265.82774458232007,
+          "vllm_decode_ms": 1623.8327116260807,
+          "stage_gen_time_ms": 2444.19313094852,
+          "orchestrator_dispatch_wait_ms": 0.24597220835657216,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.6431859475620976
+        }
+      },
+      "sha256": "39f298ba9c8b828126f7a96fd5e2c70da90de2611b9e82e2e65abaa670e0a555",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    },
+    "diag-final": {
+      "req_s": 44.22217491358648,
+      "rtf": 0.39641140701093425,
+      "rtf_p99": 0.5910958413772911,
+      "ttft_ms": 87.50917777583442,
+      "ttft_p99_ms": 453.89555150642934,
+      "tpot_ms": 11.956148810663224,
+      "tpot_p99_ms": 24.335939710816437,
+      "ttfp_ms": 322.8068978898912,
+      "ttfp_p99_ms": 910.1551719754932,
+      "e2e_ms": 1417.1202666372717,
+      "audio_s": 3.653345588235294,
+      "wer": 0.025967460753218128,
+      "sim": 0.8210311975220547,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 188.7687975727017,
+      "continuity_100ms": 0.9705882352941176,
+      "first_packet_ms": 322.8068978898912,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.09310128927395186,
+          "vllm_prefill_ms": 42.60789664968958,
+          "vllm_decode_ms": 159.66122609953504,
+          "stage_gen_time_ms": 213.67669201058828,
+          "orchestrator_dispatch_wait_ms": 2.8784581227228045,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.223345588235293,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 60.54625760503661,
+          "vllm_prefill_ms": 84.09658964271384,
+          "vllm_decode_ms": 1163.0035974068212,
+          "stage_gen_time_ms": 1327.9531150046216,
+          "orchestrator_dispatch_wait_ms": 12.248083459459902,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.955882352941174,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 254.83768875581555,
+          "vllm_prefill_ms": 18.93445161685981,
+          "vllm_decode_ms": 1094.93292207432,
+          "stage_gen_time_ms": 1380.1650686840253,
+          "orchestrator_dispatch_wait_ms": 1.5670083043150012,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.655396256931608
+        }
+      },
+      "sha256": "fe3c28e535b65538b81b319ccb4106df4113af21db89c17e8ab83e123deeaa40",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    },
+    "p10-a": {
+      "req_s": 43.48148934928564,
+      "rtf": 0.40340756876326694,
+      "rtf_p99": 0.615659422418439,
+      "ttft_ms": 95.49360300640247,
+      "ttft_p99_ms": 435.29757082462305,
+      "tpot_ms": 12.224489064830133,
+      "tpot_p99_ms": 25.245838431838923,
+      "ttfp_ms": 338.3889024279436,
+      "ttfp_p99_ms": 887.822473850101,
+      "e2e_ms": 1442.2464582671903,
+      "audio_s": 3.651433823529412,
+      "wer": 0.02619186869821431,
+      "sim": 0.8209208739811883,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 184.1781178303062,
+      "continuity_100ms": 0.9503676470588235,
+      "first_packet_ms": 338.3889024279436,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.09831586366464548,
+          "vllm_prefill_ms": 45.460419684840254,
+          "vllm_decode_ms": 162.20445863676585,
+          "stage_gen_time_ms": 220.3006977403728,
+          "orchestrator_dispatch_wait_ms": 3.814196869772037,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.224264705882353,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 62.16115178197951,
+          "vllm_prefill_ms": 89.35985658215085,
+          "vllm_decode_ms": 1178.001237620586,
+          "stage_gen_time_ms": 1350.3396098933401,
+          "orchestrator_dispatch_wait_ms": 17.530479372533804,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.931985294117645,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 267.7213147268892,
+          "vllm_prefill_ms": 18.30968228550054,
+          "vllm_decode_ms": 1103.3517794842937,
+          "stage_gen_time_ms": 1400.6620035802375,
+          "orchestrator_dispatch_wait_ms": 1.9373958493414118,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.652900758969641
+        }
+      },
+      "sha256": "ee2beab43570c7acfbdf37efeb41fb2fedc03352c06379eca1ff3d0a8c0d8dc4",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    },
+    "p10-b": {
+      "req_s": 44.47383095753366,
+      "rtf": 0.39397356783391396,
+      "rtf_p99": 0.5797569561444922,
+      "ttft_ms": 94.65832947171293,
+      "ttft_p99_ms": 399.5491300709545,
+      "tpot_ms": 12.460692459815167,
+      "tpot_p99_ms": 26.6928635894631,
+      "ttfp_ms": 335.7518776046002,
+      "ttfp_p99_ms": 845.2158756554127,
+      "e2e_ms": 1411.0834779173326,
+      "audio_s": 3.653933823529412,
+      "wer": 0.02687424392103071,
+      "sim": 0.8209285057862016,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 176.32275376468897,
+      "continuity_100ms": 0.9549632352941176,
+      "first_packet_ms": 335.7518776046002,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.09535404559060492,
+          "vllm_prefill_ms": 46.11808810766567,
+          "vllm_decode_ms": 165.35491628661367,
+          "stage_gen_time_ms": 223.3204384187154,
+          "orchestrator_dispatch_wait_ms": 2.953383549431558,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.223345588235293,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 63.202091475592596,
+          "vllm_prefill_ms": 87.5579546109828,
+          "vllm_decode_ms": 1147.1119325313553,
+          "stage_gen_time_ms": 1318.7392205102642,
+          "orchestrator_dispatch_wait_ms": 14.502918392228072,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.963235294117645,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 265.2574332537102,
+          "vllm_prefill_ms": 18.469491804032312,
+          "vllm_decode_ms": 1074.0787847488023,
+          "stage_gen_time_ms": 1370.0007750919801,
+          "orchestrator_dispatch_wait_ms": 1.7835501571158494,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.6539338235294117
+        }
+      },
+      "sha256": "4b7e3f6639d45db53bfe2498256eacda9cd98e61b80d1cf86bf20c71cfd5a396",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    },
+    "p25-a": {
+      "req_s": 43.96784400837587,
+      "rtf": 0.40078369154567783,
+      "rtf_p99": 0.6353796735317057,
+      "ttft_ms": 117.5042696071186,
+      "ttft_p99_ms": 463.952942509204,
+      "tpot_ms": 13.528373760856367,
+      "tpot_p99_ms": 35.51385089158043,
+      "ttfp_ms": 362.5740533855552,
+      "ttfp_p99_ms": 903.1971919536583,
+      "e2e_ms": 1424.3691364809981,
+      "audio_s": 3.6425367647058824,
+      "wer": 0.027869467549526395,
+      "sim": 0.8210085716975086,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 561.2897954694923,
+      "continuity_100ms": 0.04595588235294118,
+      "first_packet_ms": 362.5740533855552,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.10983253870268955,
+          "vllm_prefill_ms": 57.28866741821334,
+          "vllm_decode_ms": 178.5581118259442,
+          "stage_gen_time_ms": 251.41800474204288,
+          "orchestrator_dispatch_wait_ms": 2.368982691276709,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.222426470588236,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 74.88961105392424,
+          "vllm_prefill_ms": 92.0182326260735,
+          "vllm_decode_ms": 1147.3125818233443,
+          "stage_gen_time_ms": 1334.0209754156497,
+          "orchestrator_dispatch_wait_ms": 14.662593808572959,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.82077205882353,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 292.2039485603406,
+          "vllm_prefill_ms": 14.319461101449985,
+          "vllm_decode_ms": 1059.6971732888433,
+          "stage_gen_time_ms": 1374.9624350233412,
+          "orchestrator_dispatch_wait_ms": 1.0117366361135058,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.6417000460405156
+        }
+      },
+      "sha256": "d31538db932798942dba8b030a41f72e7b7b92a3c9bc05a5c3cba3cbb491b38c",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    },
+    "p25-b": {
+      "req_s": 46.713959414068,
+      "rtf": 0.3783212952387437,
+      "rtf_p99": 0.6217714902321999,
+      "ttft_ms": 112.07980052773458,
+      "ttft_p99_ms": 451.6698345914482,
+      "tpot_ms": 13.237645243188359,
+      "tpot_p99_ms": 32.602726090699434,
+      "ttfp_ms": 347.9111400186358,
+      "ttfp_p99_ms": 856.0840575955808,
+      "e2e_ms": 1341.4642171667176,
+      "audio_s": 3.640845588235294,
+      "wer": 0.02768017653248884,
+      "sim": 0.8211609745288596,
+      "measured": {
+        "completed": 1088,
+        "num_tpot_samples": 1088,
+        "seed_tts_content_evaluated": 1088,
+        "seed_tts_sim_evaluated": 1088
+      },
+      "packet_coverage": 1088,
+      "underrun_p99_ms": 534.6216765977426,
+      "continuity_100ms": 0.03768382352941176,
+      "first_packet_ms": 347.9111400186358,
+      "stage": {
+        "0": {
+          "vllm_queued_ms": 0.10618544183671474,
+          "vllm_prefill_ms": 55.59570089441395,
+          "vllm_decode_ms": 174.2183553698637,
+          "stage_gen_time_ms": 244.71190693165067,
+          "orchestrator_dispatch_wait_ms": 2.7016343802268454,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 14.225183823529411,
+          "audio_duration_s": 0.0
+        },
+        "1": {
+          "vllm_queued_ms": 71.41529320506379,
+          "vllm_prefill_ms": 90.08766226093833,
+          "vllm_decode_ms": 1072.4936737370788,
+          "stage_gen_time_ms": 1253.4877649758366,
+          "orchestrator_dispatch_wait_ms": 20.478903629255537,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 46.799632352941174,
+          "audio_duration_s": 0.0
+        },
+        "2": {
+          "vllm_queued_ms": 279.27310450125816,
+          "vllm_prefill_ms": 15.687568262150949,
+          "vllm_decode_ms": 991.5780549036914,
+          "stage_gen_time_ms": 1295.4637141323046,
+          "orchestrator_dispatch_wait_ms": 1.3006742434192669,
+          "rx_in_flight_time_ms": 0.0,
+          "num_tokens_out": 0,
+          "audio_duration_s": 3.640845588235294
+        }
+      },
+      "sha256": "53009cfe616569ef4db9840bc1c67aaab1f76157a6c60da18d7aabc2106820c6",
+      "request_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+    }
+  },
+  "aggregate": {
+    "base": {
+      "req_s": 25.10762294336763,
+      "rtf": 0.7074263750308363,
+      "rtf_p99": 1.0413486722829717,
+      "ttft_ms": 141.30255641751265,
+      "ttft_p99_ms": 496.2330886628479,
+      "tpot_ms": 9.631174039605781,
+      "tpot_p99_ms": 24.4462387412292,
+      "ttfp_ms": 882.1024935887715,
+      "ttfp_p99_ms": 1260.9561113826876,
+      "e2e_ms": 2507.8412885187017,
+      "audio_s": 3.641617647058824,
+      "wer": 0.024797023460247942,
+      "sim": 0.8207656510502976,
+      "underrun_p99_ms": 980.5772529542437,
+      "continuity_100ms": 0.03125
+    },
+    "diag": {
+      "req_s": 44.22217491358648,
+      "rtf": 0.39641140701093425,
+      "rtf_p99": 0.5910958413772911,
+      "ttft_ms": 87.50917777583442,
+      "ttft_p99_ms": 453.89555150642934,
+      "tpot_ms": 11.956148810663224,
+      "tpot_p99_ms": 24.335939710816437,
+      "ttfp_ms": 322.8068978898912,
+      "ttfp_p99_ms": 910.1551719754932,
+      "e2e_ms": 1417.1202666372717,
+      "audio_s": 3.653345588235294,
+      "wer": 0.025967460753218128,
+      "sim": 0.8210311975220547,
+      "underrun_p99_ms": 188.7687975727017,
+      "continuity_100ms": 0.9705882352941176
+    },
+    "p10": {
+      "req_s": 43.977660153409644,
+      "rtf": 0.39869056829859045,
+      "rtf_p99": 0.5977081892814655,
+      "ttft_ms": 95.07596623905769,
+      "ttft_p99_ms": 417.4233504477888,
+      "tpot_ms": 12.34259076232265,
+      "tpot_p99_ms": 25.96935101065101,
+      "ttfp_ms": 337.0703900162719,
+      "ttfp_p99_ms": 866.5191747527568,
+      "e2e_ms": 1426.6649680922615,
+      "audio_s": 3.6526838235294123,
+      "wer": 0.026533056309622507,
+      "sim": 0.8209246898836949,
+      "underrun_p99_ms": 180.25043579749757,
+      "continuity_100ms": 0.9526654411764706
+    },
+    "p25": {
+      "req_s": 45.34090171122193,
+      "rtf": 0.38955249339221076,
+      "rtf_p99": 0.6285755818819527,
+      "ttft_ms": 114.79203506742658,
+      "ttft_p99_ms": 457.8113885503261,
+      "tpot_ms": 13.383009502022363,
+      "tpot_p99_ms": 34.05828849113993,
+      "ttfp_ms": 355.2425967020955,
+      "ttfp_p99_ms": 879.6406247746195,
+      "e2e_ms": 1382.9166768238579,
+      "audio_s": 3.641691176470588,
+      "wer": 0.02777482204100762,
+      "sim": 0.8210847731131841,
+      "underrun_p99_ms": 547.9557360336175,
+      "continuity_100ms": 0.041819852941176475
+    }
+  },
+  "path_stats": {
+    "diag-final": {
+      "records": 1152,
+      "unmatched_examples": [],
+      "cohorts": {
+        "stateful_only": {
+          "n": 619,
+          "wer": 0.02720874754396564,
+          "sim": 0.819727677039453,
+          "sim_coverage": 619
+        },
+        "fallback_only": {
+          "n": 469,
+          "wer": 0.024329173922785916,
+          "sim": 0.8227516222101793,
+          "sim_coverage": 469
+        }
+      }
+    }
+  }
+}

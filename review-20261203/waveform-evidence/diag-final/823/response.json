@@ -1,0 +1,32 @@
+{
+  "utterance_id": "common_voice_en_29890305-common_voice_en_29890301",
+  "request_index": 823,
+  "synthesis_text": "His father used to play Dholak at Radio Pakistan Hyderabad.",
+  "generated_text": "His father used to play Dholak at Radio Pakistan Hyderabad.",
+  "wer": 0.0,
+  "sim": 0.8377249240875244,
+  "packets": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "chunk_arrival_times_s": [
+      0.20849639177322388,
+      0.4415545929223299,
+      0.7018821351230145,
+      0.8956235535442829,
+      1.1701948083937168,
+      1.5247986931353807,
+      1.6965751722455025
+    ],
+    "chunk_sizes_bytes": [
+      14250,
+      38400,
+      38400,
+      38400,
+      38400,
+      38400,
+      19200
+    ],
+    "response_end_s": 1.6971771027892828
+  }
+}

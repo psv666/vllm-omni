@@ -1,0 +1,97 @@
+[
+  {
+    "checkpoint": "26291f793822fb6be9555850f06dfe95f2d7e695",
+    "attention_window": 72,
+    "dtype": "torch.bfloat16",
+    "codebook_size": 2048,
+    "num_quantizers": 16
+  },
+  {
+    "path": "stateful",
+    "counters_first_cont_fallback": [
+      1,
+      14,
+      0
+    ],
+    "full_decode": {
+      "samples": 275925,
+      "rms": 0.0014072796329855919,
+      "max_abs": 0.03662109375,
+      "boundary_rms": 0.001676939777098596,
+      "boundary_max_abs": 0.03662109375
+    }
+  },
+  {
+    "path": "forced_overflow",
+    "counters_first_cont_fallback": [
+      0,
+      0,
+      15
+    ],
+    "full_decode": {
+      "samples": 275925,
+      "rms": 0.013902567327022552,
+      "max_abs": 0.3896484375,
+      "boundary_rms": 0.018546635285019875,
+      "boundary_max_abs": 0.201416015625
+    }
+  },
+  {
+    "path": "ramp_current",
+    "counters_first_cont_fallback": [
+      1,
+      1,
+      14
+    ],
+    "full_decode": {
+      "samples": 275925,
+      "rms": 0.01296565867960453,
+      "max_abs": 0.3583984375,
+      "boundary_rms": 0.00895342230796814,
+      "boundary_max_abs": 0.06787109375
+    }
+  },
+  {
+    "path": "ramp_all_stateless",
+    "full_decode": {
+      "samples": 275925,
+      "rms": 0.01296557392925024,
+      "max_abs": 0.3583984375,
+      "boundary_rms": 0.008953291922807693,
+      "boundary_max_abs": 0.06787109375
+    },
+    "current_ramp": {
+      "samples": 275925,
+      "rms": 6.48110726615414e-05,
+      "max_abs": 0.00390625,
+      "boundary_rms": 6.800076516810805e-05,
+      "boundary_max_abs": 0.00146484375
+    }
+  },
+  {
+    "staging": "pageable",
+    "events": {
+      "cudaMemcpyAsync": {
+        "count": 180,
+        "cpu_us": 1382.0809999999751
+      },
+      "mixed_first_and_continuation": {
+        "count": 40,
+        "cpu_us": 111564.39099999999
+      }
+    }
+  },
+  {
+    "staging": "pinned",
+    "events": {
+      "cudaMemcpyAsync": {
+        "count": 180,
+        "cpu_us": 1656.727999999964
+      },
+      "mixed_first_and_continuation": {
+        "count": 40,
+        "cpu_us": 111272.008
+      }
+    }
+  }
+]
