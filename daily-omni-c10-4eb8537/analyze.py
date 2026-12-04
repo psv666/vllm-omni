@@ -33,7 +33,8 @@ def main():
     observations=[]
     for i,(row,source_id) in enumerate(zip(rows,population["ordered_indices_zero_based"],strict=True)):
         observations.append({"order":i,"qa_row":source_id,"task_type":row["Type"],"duration":row["video_duration"],
-                             "video_id":row["video_id"],"base_ttft_ms":ms["base"][i],"head_ttft_ms":ms["head"][i]})
+                             "video_id":row["video_id"],"base_ttft_ms":ms["base"][i],"head_ttft_ms":ms["head"][i],
+                             "base_text":data["base"]["generated_texts"][i],"head_text":data["head"]["generated_texts"][i]})
     with (root/"paired-ttft.csv").open("w",newline="",encoding="utf-8") as f:
         w=csv.DictWriter(f,fieldnames=list(observations[0])); w.writeheader();w.writerows(observations)
     result={"base":"1aba81a88615c50122209095910b39dc24412ed1","head":"4eb853730c80f5d0b8e24e6cd323295adc7506b7",

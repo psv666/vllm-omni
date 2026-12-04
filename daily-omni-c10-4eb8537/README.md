@@ -1,6 +1,6 @@
 # Daily-Omni text TTFT at concurrency 10
 
-Two NVIDIA L20X GPUs served the same 100 Daily-Omni questions, in the same order, with video and audio inputs and streamed text output. The sample covers all 12 question-type and video-duration strata in proportion to their frequency. Each deployment had one fresh start and 10 warmup requests. Base uses the upstream default at `1aba81a886` and Head uses the throughput profile at `4eb853730c`. Both runs returned 100 text responses.
+Two NVIDIA L20X GPUs served the same 100 Daily-Omni questions, in the same order, with video and audio inputs and streamed text output. The sample covers all 12 question-type and video-duration strata in proportion to their frequency. Each deployment had one fresh start and 10 warmup requests. Base uses the upstream default at `1aba81a886` and Head uses the throughput profile at `4eb853730c`. Both runs returned 100 text responses. All 100 answer pairs matched exactly. The [paired results](paired-ttft.csv) include both generated answers and their client TTFT for each sampled question.
 
 | Client text TTFT | Base (ms) | Head (ms) | Change |
 | --- | --- | --- | --- |
