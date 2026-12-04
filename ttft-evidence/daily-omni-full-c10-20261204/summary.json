@@ -1,0 +1,360 @@
+{
+  "status": "passed",
+  "base": "2e4d25fb7ed24d9f9e1779351bbc548fcc4683ad",
+  "head": "6c92457be880f33ff6c5f9f5341d436de4969764",
+  "requests_per_arm": 1197,
+  "durations": {
+    "30s": 647,
+    "60s": 550
+  },
+  "api_workers": 1,
+  "concurrency": 10,
+  "started_at": "2026-12-04T16:27:44+0800",
+  "finished_at": "2026-12-04T17:26:09+0800",
+  "physical_devices": [
+    "2",
+    "4",
+    "6"
+  ],
+  "startup_seconds": {
+    "base": 237.23869427805766,
+    "head": 264.2747907671146
+  },
+  "after_capture_hbm": {
+    "base": {
+      "2": {
+        "used_mib": 40621,
+        "total_mib": 65536,
+        "free_mib": 24915
+      },
+      "4": {
+        "used_mib": 40584,
+        "total_mib": 65536,
+        "free_mib": 24952
+      },
+      "6": {
+        "used_mib": 46108,
+        "total_mib": 65536,
+        "free_mib": 19428
+      }
+    },
+    "head": {
+      "2": {
+        "used_mib": 41652,
+        "total_mib": 65536,
+        "free_mib": 23884
+      },
+      "4": {
+        "used_mib": 41612,
+        "total_mib": 65536,
+        "free_mib": 23924
+      },
+      "6": {
+        "used_mib": 46108,
+        "total_mib": 65536,
+        "free_mib": 19428
+      }
+    }
+  },
+  "same_qa_order_gold_and_input_token_counts": true,
+  "metrics": {
+    "mean_ttft_ms": {
+      "base": 11529.802477832201,
+      "head": 9278.987145133833,
+      "head_minus_base": -2250.8153326983684,
+      "head_vs_base_pct": -19.521716326241524
+    },
+    "median_ttft_ms": {
+      "base": 8374.809206929058,
+      "head": 7017.294382676482,
+      "head_minus_base": -1357.5148242525756,
+      "head_vs_base_pct": -16.209501502785393
+    },
+    "p95_ttft_ms": {
+      "base": 18306.15183962509,
+      "head": 17527.835397515446,
+      "head_minus_base": -778.3164421096444,
+      "head_vs_base_pct": -4.251666046082492
+    },
+    "request_throughput": {
+      "base": 0.8029888108033584,
+      "head": 0.9668179876354162,
+      "head_minus_base": 0.16382917683205778,
+      "head_vs_base_pct": 20.402423374760748
+    },
+    "duration": {
+      "base": 1490.680796414148,
+      "head": 1238.082054025028,
+      "head_minus_base": -252.59874238912016,
+      "head_vs_base_pct": -16.945193296697035
+    },
+    "daily_omni_accuracy": {
+      "base": 0.7234753550543024,
+      "head": 0.720969089390142,
+      "head_minus_base": -0.0025062656641603454,
+      "head_vs_base_pct": -0.34642032332562467
+    },
+    "daily_omni_correct": {
+      "base": 866,
+      "head": 863,
+      "head_minus_base": -3,
+      "head_vs_base_pct": -0.34642032332563577
+    },
+    "daily_omni_evaluated": {
+      "base": 1197,
+      "head": 1197,
+      "head_minus_base": 0,
+      "head_vs_base_pct": 0.0
+    },
+    "daily_omni_parse_failed": {
+      "base": 0,
+      "head": 0,
+      "head_minus_base": 0,
+      "head_vs_base_pct": null
+    }
+  },
+  "by_duration": {
+    "30s": {
+      "count": 647,
+      "base": {
+        "correct": 474,
+        "accuracy": 0.732612055641422,
+        "mean_ttft_ms": 6856.479373160992,
+        "p95_ttft_ms": 8584.833923075348
+      },
+      "head": {
+        "correct": 473,
+        "accuracy": 0.7310664605873262,
+        "mean_ttft_ms": 4864.8924332981505,
+        "p95_ttft_ms": 7242.032560333607
+      }
+    },
+    "60s": {
+      "count": 550,
+      "base": {
+        "correct": 392,
+        "accuracy": 0.7127272727272728,
+        "mean_ttft_ms": 17027.329839145426,
+        "p95_ttft_ms": 18580.85736739449
+      },
+      "head": {
+        "correct": 390,
+        "accuracy": 0.7090909090909091,
+        "mean_ttft_ms": 14471.567651602354,
+        "p95_ttft_ms": 18488.50278079044
+      }
+    }
+  },
+  "by_task": {
+    "AV Event Alignment": {
+      "count": 238,
+      "base": {
+        "correct": 153,
+        "accuracy": 0.6428571428571429,
+        "mean_ttft_ms": 11309.909022147101,
+        "p95_ttft_ms": 18251.700443518348
+      },
+      "head": {
+        "correct": 150,
+        "accuracy": 0.6302521008403361,
+        "mean_ttft_ms": 9151.268349076081,
+        "p95_ttft_ms": 17286.51739724446
+      }
+    },
+    "Comparative": {
+      "count": 131,
+      "base": {
+        "correct": 107,
+        "accuracy": 0.816793893129771,
+        "mean_ttft_ms": 11483.139315666274,
+        "p95_ttft_ms": 18314.866815926507
+      },
+      "head": {
+        "correct": 109,
+        "accuracy": 0.8320610687022901,
+        "mean_ttft_ms": 8842.929400915978,
+        "p95_ttft_ms": 16810.143508249894
+      }
+    },
+    "Context understanding": {
+      "count": 193,
+      "base": {
+        "correct": 126,
+        "accuracy": 0.6528497409326425,
+        "mean_ttft_ms": 11392.385593885701,
+        "p95_ttft_ms": 18478.66141293198
+      },
+      "head": {
+        "correct": 127,
+        "accuracy": 0.6580310880829016,
+        "mean_ttft_ms": 9064.771358956405,
+        "p95_ttft_ms": 17511.85526093468
+      }
+    },
+    "Event Sequence": {
+      "count": 306,
+      "base": {
+        "correct": 206,
+        "accuracy": 0.673202614379085,
+        "mean_ttft_ms": 11923.610328635797,
+        "p95_ttft_ms": 18259.262861101888
+      },
+      "head": {
+        "correct": 206,
+        "accuracy": 0.673202614379085,
+        "mean_ttft_ms": 9683.539655464367,
+        "p95_ttft_ms": 17619.12003881298
+      }
+    },
+    "Inference": {
+      "count": 154,
+      "base": {
+        "correct": 129,
+        "accuracy": 0.8376623376623377,
+        "mean_ttft_ms": 11035.758789743648,
+        "p95_ttft_ms": 18333.62825482618
+      },
+      "head": {
+        "correct": 127,
+        "accuracy": 0.8246753246753247,
+        "mean_ttft_ms": 8819.393489751723,
+        "p95_ttft_ms": 17569.133826880716
+      }
+    },
+    "Reasoning": {
+      "count": 175,
+      "base": {
+        "correct": 145,
+        "accuracy": 0.8285714285714286,
+        "mean_ttft_ms": 11761.496768793357,
+        "p95_ttft_ms": 18325.443870015442
+      },
+      "head": {
+        "correct": 144,
+        "accuracy": 0.8228571428571428,
+        "mean_ttft_ms": 9712.407942015147,
+        "p95_ttft_ms": 17634.874457120895
+      }
+    }
+  },
+  "paired_answers": {
+    "both_correct": 855,
+    "base_only_correct": 11,
+    "head_only_correct": 8,
+    "both_incorrect": 323,
+    "answer_changed": 23
+  },
+  "memory": {
+    "sampling_interval_seconds": 2,
+    "samples": 1100,
+    "sampling_errors": 0,
+    "monitor_error": null,
+    "interpretation": "Observed sampled HBM; not an exact allocator high-water mark",
+    "arms": {
+      "base": {
+        "2": {
+          "max_observed_used_mib": 43408,
+          "min_observed_free_mib": 22128,
+          "total_mib": 65536,
+          "samples": 586
+        },
+        "4": {
+          "max_observed_used_mib": 43371,
+          "min_observed_free_mib": 22165,
+          "total_mib": 65536,
+          "samples": 586
+        },
+        "6": {
+          "max_observed_used_mib": 48652,
+          "min_observed_free_mib": 16884,
+          "total_mib": 65536,
+          "samples": 586
+        }
+      },
+      "head": {
+        "2": {
+          "max_observed_used_mib": 45668,
+          "min_observed_free_mib": 19868,
+          "total_mib": 65536,
+          "samples": 513
+        },
+        "4": {
+          "max_observed_used_mib": 45585,
+          "min_observed_free_mib": 19951,
+          "total_mib": 65536,
+          "samples": 513
+        },
+        "6": {
+          "max_observed_used_mib": 47701,
+          "min_observed_free_mib": 17835,
+          "total_mib": 65536,
+          "samples": 513
+        }
+      }
+    },
+    "observed_interval_seconds": {
+      "min": 3.1066206148825586,
+      "median": 3.175302568823099,
+      "p95": 3.2929411758203058,
+      "max": 4.149166481103748
+    }
+  },
+  "accuracy_reference": {
+    "source": "tests/dfx/perf/tests/test_qwen3_omni_non_full_duplex.json",
+    "scenario": "async-prefix-daily-omni-c8",
+    "min_daily_omni_accuracy": 0.69,
+    "scope": "Reference threshold from existing full1197 CUDA C8 case; this experiment is a manual Ascend C10 comparison, not that CI lane",
+    "recorded_at": "2026-12-04T16:20:43+0800"
+  },
+  "limits": [
+    "One fresh server per revision, base then head, same held cards within the pair; no repeated-start stability claim.",
+    "Native per-run prefix salts isolate warmups; natural within-run reuse remains enabled. Multimodal processor cache uses native defaults.",
+    "Accuracy is Daily-Omni multiple-choice scoring; no relative noninferiority margin was predefined.",
+    "OOM conclusion is limited to this full dataset, C10 and shipped defaults; HBM maxima are externally sampled, not exact allocator peaks.",
+    "This is a manual Ascend C10 comparison; the reference 69% threshold comes from the existing full-corpus CUDA C8 case."
+  ],
+  "status_scope": "Transport completion, scoring and measurement validation passed; not a claim of accuracy equivalence.",
+  "model": "Qwen3-Omni-30B-A3B-Instruct",
+  "hardware": "3 x Ascend 910B1 64GiB, Thinker TP2; Talker and Code2Wav on third card",
+  "precision": "BF16",
+  "dependencies": {
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  },
+  "default_yaml_sha256": {
+    "base": "a39f9ed8194acd83c24a1970feebdc8055e91830a0d7ad33db55784805c91f17",
+    "head": "e559f78ee6b1f58102c3b96880e04a779da9218022783dbf1f448a262b5706a6"
+  },
+  "qa_sha256": "3210a45d42424c7d57c1b40a0b9aa2708fc02fab2364bf01fd7d16e1242e146b",
+  "warmups_per_arm": 10,
+  "compatibility_requests_per_arm": 2,
+  "ready_probes_excluded": true,
+  "generation": {
+    "temperature": 0,
+    "seed": 42,
+    "modalities": [
+      "text"
+    ],
+    "output_limit_from_dataset": 256
+  },
+  "packing": "qwen full separate MP4 and WAV, input_mode all, use_audio_in_video false; preserve upstream frame/pixel/audio preprocessing",
+  "prefix_cache_isolation": "native per-run shared fresh cache salt; ready check and each warmup independently salted; natural within-run reuse remains enabled; multimodal processor cache follows native defaults",
+  "cache_hit_counts": "Not recorded by the native benchmark client; no hit-rate inference is made.",
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "transformers": "5.19.0",
+    "janus": "2.0.0",
+    "aiohttp": "3.14.5"
+  },
+  "raw_metrics_sha256": {
+    "base": "2394dfcd8ba307e5fb292c9b71c3da4157ddcdeaabe14385b13298ac4cd17168",
+    "head": "ffc093fdf0f222a04c7f41538ce44a56a9d296bec32a0de7bcaf4480a9c9a4a3"
+  },
+  "oom_diagnostics": {
+    "base": [],
+    "head": []
+  }
+}
