@@ -1,0 +1,29 @@
+{
+  "allocation": "2,5",
+  "starts": 1,
+  "matched": 1088,
+  "warmups": 64,
+  "all": {
+    "n": 1088,
+    "wer_percent": 2.7593877636987956,
+    "sim": 0.8207319064394516,
+    "underrun_p99_ms": 528.8628430292005
+  },
+  "cohorts": {
+    "stateful": {
+      "n": 610,
+      "wer_percent": 2.9224332803165978,
+      "sim": 0.8220554975212597,
+      "underrun_p99_ms": 540.4585274495183
+    },
+    "windowed": {
+      "n": 478,
+      "wer_percent": 2.551317125337165,
+      "sim": 0.8190428048496965,
+      "underrun_p99_ms": 472.8133338689804
+    }
+  },
+  "fallback_share_percent": 43.93382352941177,
+  "result_sha256": "f8ffa0b3304c4b9370c16d9e44d59dd1d2f1a228ff4a6073ba05d9ddde843310",
+  "utterance_order_sha256": "6fc14adbf65ee18507a2679a1f2d5a6d8f1b7edfd0b756f4ff0edc5a47feebed"
+}

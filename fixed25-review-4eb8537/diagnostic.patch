@@ -1,0 +1,56 @@
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' head/vllm_omni/benchmarks/data_modules/seed_tts_eval.py diag/vllm_omni/benchmarks/data_modules/seed_tts_eval.py
+--- head/vllm_omni/benchmarks/data_modules/seed_tts_eval.py	2026-12-04 14:15:28.000000000 +0800
++++ diag/vllm_omni/benchmarks/data_modules/seed_tts_eval.py	2026-12-04 14:20:07.530330847 +0800
+@@ -998,6 +998,7 @@
+                 "wer": wer,
+                 "reference_raw": raw_truth,
+                 "asr_raw": raw_hypo,
++                "request_id": req.request_id,
+             }
+             if audio_path:
+                 row["audio_path"] = audio_path
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' head/vllm_omni/model_executor/models/qwen3_omni/codec_stream.py diag/vllm_omni/model_executor/models/qwen3_omni/codec_stream.py
+--- head/vllm_omni/model_executor/models/qwen3_omni/codec_stream.py	2026-12-04 14:15:28.000000000 +0800
++++ diag/vllm_omni/model_executor/models/qwen3_omni/codec_stream.py	2026-12-04 14:20:07.529330841 +0800
+@@ -39,9 +39,17 @@
+         self.tables: dict[object, torch.Tensor] = {}
+         self.graphs: dict[tuple[bool, int], Replay] = {}
+         self.batches = [1]
++        self._review_paths = {}
+         self.calls = 0
+         self.first_rows = self.continuation_rows = self.fallback_rows = 0
+ 
++    def finish_review_requests(self, request_ids):
++        for rid in request_ids:
++            counts = self._review_paths.pop(rid, None)
++            if counts is not None:
++                logger.info("PR11347_CODEC_PATH %s %s %s", rid, *counts)
++        self.release_requests(request_ids)
++
+     def release_requests(self, request_ids):
+         for rid in request_ids:
+             state = self.owners.pop(rid, None)
+@@ -232,6 +240,11 @@
+             )
+             for i, wave in zip(fallback, values, strict=True):
+                 output[i] = wave
++        for group in groups.values():
++            for row, *_ in group:
++                self._review_paths.setdefault(request_ids[row], [0, 0])[0] += 1
++        for row in fallback:
++            self._review_paths.setdefault(request_ids[row], [0, 0])[1] += 1
+         self.calls += 1
+         self.first_rows += len(groups.get(True, ()))
+         self.continuation_rows += len(groups.get(False, ()))
+diff -ru '--exclude=__pycache__' '--exclude=*.pyc' head/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py diag/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py
+--- head/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py	2026-12-04 14:15:28.000000000 +0800
++++ diag/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni.py	2026-12-04 14:20:07.530330847 +0800
+@@ -502,7 +502,7 @@
+                     slots, int(extra.get("initial_codec_chunk_frames", 0)), int(extra.get("codec_chunk_frames", 25))
+                 )
+                 self.requires_request_ids = True
+-                self.on_requests_finished = self.codec_stream.release_requests
++                self.on_requests_finished = self.codec_stream.finish_review_requests
+             self.requires_raw_input_tokens = True
+             # torch.split below requires sum(counts) == input_ids.numel() (#6712)
+             self.requires_exact_input_shape = True
