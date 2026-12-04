@@ -1,0 +1,431 @@
+{
+  "experiment": "Qwen3-Omni shipped-default performance replay",
+  "started_at": "2026-12-03T17:08:03+0800",
+  "finished_at": "2026-12-03T17:31:49+0800",
+  "hardware": "3 x Ascend 910B1 64 GiB, BF16; Thinker TP2, Talker and Code2Wav share the third card",
+  "source_order": [
+    "base",
+    "head"
+  ],
+  "starts_per_revision": 1,
+  "api_workers": 1,
+  "thinker_async_scheduling": true,
+  "config_sha256": {
+    "base": "a39f9ed8194acd83c24a1970feebdc8055e91830a0d7ad33db55784805c91f17",
+    "head": "e559f78ee6b1f58102c3b96880e04a779da9218022783dbf1f448a262b5706a6"
+  },
+  "dependencies": {
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  },
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "numpy": "1.26.4",
+    "transformers": "5.19.0",
+    "janus": "2.0.0",
+    "aiohttp": "3.14.5",
+    "psutil": "6.0.0"
+  },
+  "inputs": {
+    "1": {
+      "count": 20,
+      "sha256": "4b16507e80b09cb432957948b7641eae251159ffb54f3587298132a6db496db7"
+    },
+    "16": {
+      "count": 320,
+      "sha256": "180f062bbf484f59b2ce6964940bcf48455f1729311db9f949643ed7615c4c08"
+    },
+    "32": {
+      "count": 1088,
+      "sha256": "f2dcd6388882d5a5d61235bda81bd31d268354817f9e909936a50e4c0ab5dae2"
+    }
+  },
+  "runs": {
+    "base": {
+      "sha": "2e4d25fb7ed24d9f9e1779351bbc548fcc4683ad",
+      "startup_seconds": 237.24633570504375,
+      "blocks": {
+        "1": {
+          "requests": 20,
+          "successful": 20,
+          "failed": 0,
+          "concurrency": 1,
+          "wall_seconds": 52.754146279999986,
+          "throughput_rps": 0.37911711989133917,
+          "audio_throughput": 1.2483852861621936,
+          "measurement_salt": "accept-20261203-c1-timed",
+          "input_order_sha256": "0f4b9ca75e6b35a54ea9c55259cfafebc1404a1f6a60bdd323bccc3975feb64a",
+          "cached_tokens": {
+            "sum": 0,
+            "mean": 0,
+            "min": 0,
+            "max": 0
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 0,
+          "request_cache_hit_fraction": 0.0,
+          "prompt_tokens_total": 2664,
+          "ttft_seconds": {
+            "mean": 0.1787001195247285,
+            "p50": 0.17827935644891113,
+            "p95": 0.18422169369878247
+          },
+          "ttfp_seconds": {
+            "mean": 0.4330933068064041,
+            "p50": 0.4299433931009844,
+            "p95": 0.45141262555262074
+          },
+          "client_rtf": {
+            "mean": 0.8128023628194522,
+            "p50": 0.8125140489106846,
+            "p95": 0.8690755317688476
+          },
+          "audio_seconds": {
+            "mean": 3.292875,
+            "p50": 2.856875,
+            "p95": 5.740875000000001
+          },
+          "e2e_seconds": {
+            "mean": 2.6374120068619957,
+            "p50": 2.353761548525654,
+            "p95": 4.29133985680528
+          }
+        },
+        "16": {
+          "requests": 320,
+          "successful": 320,
+          "failed": 0,
+          "concurrency": 16,
+          "wall_seconds": 105.27601587004028,
+          "throughput_rps": 3.0396287070269574,
+          "audio_throughput": 10.81385907883678,
+          "measurement_salt": "accept-20261203-c16-timed",
+          "input_order_sha256": "184268d0c0f4b021747cbf113c942d7bc7b2cfd5132d660282500ffdc01ce8f0",
+          "cached_tokens": {
+            "sum": 0,
+            "mean": 0,
+            "min": 0,
+            "max": 0
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 0,
+          "request_cache_hit_fraction": 0.0,
+          "prompt_tokens_total": 42557,
+          "ttft_seconds": {
+            "mean": 0.3143888485370553,
+            "p50": 0.292113346979022,
+            "p95": 0.4577781808562577
+          },
+          "ttfp_seconds": {
+            "mean": 0.9134271748385799,
+            "p50": 0.8984406663803384,
+            "p95": 1.197139631852042
+          },
+          "client_rtf": {
+            "mean": 1.4730026428012415,
+            "p50": 1.4500642767796026,
+            "p95": 1.7382568271016086
+          },
+          "audio_seconds": {
+            "mean": 3.557625,
+            "p50": 3.496875,
+            "p95": 5.740875000000001
+          },
+          "e2e_seconds": {
+            "mean": 5.113857520141755,
+            "p50": 5.068077242001891,
+            "p95": 7.655646569246892
+          }
+        },
+        "32": {
+          "requests": 1088,
+          "successful": 1088,
+          "failed": 0,
+          "concurrency": 32,
+          "wall_seconds": 260.36689128307626,
+          "throughput_rps": 4.178718709734503,
+          "audio_throughput": 15.273063254715279,
+          "measurement_salt": "accept-20261203-c32-timed",
+          "input_order_sha256": "ed52c02634ceb18f435e7e624e608bfa85c04a0acda059ee7ba99ebf1d33949f",
+          "cached_tokens": {
+            "sum": 0,
+            "mean": 0,
+            "min": 0,
+            "max": 0
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 0,
+          "request_cache_hit_fraction": 0.0,
+          "prompt_tokens_total": 144946,
+          "ttft_seconds": {
+            "mean": 0.32810711765363093,
+            "p50": 0.30583293398376554,
+            "p95": 0.5172713763313367
+          },
+          "ttfp_seconds": {
+            "mean": 1.1529399067315835,
+            "p50": 1.1370957070030272,
+            "p95": 1.4534930483088828
+          },
+          "client_rtf": {
+            "mean": 2.0976313665702575,
+            "p50": 2.0752257433467087,
+            "p95": 2.3273474318861815
+          },
+          "audio_seconds": {
+            "mean": 3.6549632352941175,
+            "p50": 3.576875,
+            "p95": 5.496875
+          },
+          "e2e_seconds": {
+            "mean": 7.556359684897282,
+            "p50": 7.431450697476976,
+            "p95": 10.897634844656567
+          }
+        }
+      },
+      "cache_smoke": {
+        "requests": 2,
+        "successful": 2,
+        "failed": 0,
+        "concurrency": 1,
+        "wall_seconds": 8.645101754926145,
+        "throughput_rps": 0.23134487675178161,
+        "audio_throughput": 1.3457042299555195,
+        "measurement_salt": "accept-20261203-repeat-smoke",
+        "input_order_sha256": "f38d13b93bb1f94d26d75d1eb667bc176d9f9d66beee0ecbc169995b6e3a1087",
+        "cached_tokens": {
+          "sum": 0,
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "all_complete_text_audio": true,
+        "requests_with_cache_hits": 0,
+        "request_cache_hit_fraction": 0.0,
+        "prompt_tokens_total": 296,
+        "ttft_seconds": {
+          "mean": 0.17644323303829879,
+          "p50": 0.17644323303829879,
+          "p95": 0.178178856021259
+        },
+        "ttfp_seconds": {
+          "mean": 0.42519507301039994,
+          "p50": 0.42519507301039994,
+          "p95": 0.4256778637180105
+        },
+        "client_rtf": {
+          "mean": 0.7430264257767973,
+          "p50": 0.7430264257767973,
+          "p95": 0.7505685896317006
+        },
+        "audio_seconds": {
+          "mean": 5.816875,
+          "p50": 5.816875,
+          "p95": 5.816875
+        },
+        "e2e_seconds": {
+          "mean": 4.322091840440407,
+          "p50": 4.322091840440407,
+          "p95": 4.365963664813899
+        }
+      }
+    },
+    "head": {
+      "sha": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+      "startup_seconds": 273.3071297809947,
+      "blocks": {
+        "1": {
+          "requests": 20,
+          "successful": 20,
+          "failed": 0,
+          "concurrency": 1,
+          "wall_seconds": 50.12367330980487,
+          "throughput_rps": 0.3990130546974044,
+          "audio_throughput": 1.3139001124867156,
+          "measurement_salt": "accept-20261203-c1-timed",
+          "input_order_sha256": "0f4b9ca75e6b35a54ea9c55259cfafebc1404a1f6a60bdd323bccc3975feb64a",
+          "cached_tokens": {
+            "sum": 0,
+            "mean": 0,
+            "min": 0,
+            "max": 0
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 0,
+          "request_cache_hit_fraction": 0.0,
+          "prompt_tokens_total": 2664,
+          "ttft_seconds": {
+            "mean": 0.06570253754034638,
+            "p50": 0.06486731243785471,
+            "p95": 0.07106738415313885
+          },
+          "ttfp_seconds": {
+            "mean": 0.3258917466038838,
+            "p50": 0.32506794040091336,
+            "p95": 0.3327711832826026
+          },
+          "client_rtf": {
+            "mean": 0.7685733338517476,
+            "p50": 0.770515642138998,
+            "p95": 0.8108307470065247
+          },
+          "audio_seconds": {
+            "mean": 3.292875,
+            "p50": 2.856875,
+            "p95": 5.740875000000001
+          },
+          "e2e_seconds": {
+            "mean": 2.5059047738206575,
+            "p50": 2.192161028040573,
+            "p95": 4.205393364152405
+          }
+        },
+        "16": {
+          "requests": 320,
+          "successful": 320,
+          "failed": 0,
+          "concurrency": 16,
+          "wall_seconds": 97.48197858594358,
+          "throughput_rps": 3.282658032201066,
+          "audio_throughput": 11.682569604349569,
+          "measurement_salt": "accept-20261203-c16-timed",
+          "input_order_sha256": "184268d0c0f4b021747cbf113c942d7bc7b2cfd5132d660282500ffdc01ce8f0",
+          "cached_tokens": {
+            "sum": 768,
+            "mean": 2.4,
+            "min": 0,
+            "max": 128
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 6,
+          "request_cache_hit_fraction": 0.01875,
+          "prompt_tokens_total": 42557,
+          "ttft_seconds": {
+            "mean": 0.0934628978742694,
+            "p50": 0.08079863805323839,
+            "p95": 0.16341742314398308
+          },
+          "ttfp_seconds": {
+            "mean": 0.6342075912718428,
+            "p50": 0.6182356780627742,
+            "p95": 0.8100085781188683
+          },
+          "client_rtf": {
+            "mean": 1.3546060863922487,
+            "p50": 1.3376366014727281,
+            "p95": 1.499890409412953
+          },
+          "audio_seconds": {
+            "mean": 3.558875,
+            "p50": 3.496875,
+            "p95": 5.816875
+          },
+          "e2e_seconds": {
+            "mean": 4.742131650193914,
+            "p50": 4.64714588446077,
+            "p95": 7.449302387726494
+          }
+        },
+        "32": {
+          "requests": 1088,
+          "successful": 1088,
+          "failed": 0,
+          "concurrency": 32,
+          "wall_seconds": 248.56533014192246,
+          "throughput_rps": 4.377118882101493,
+          "audio_throughput": 15.938666899916997,
+          "measurement_salt": "accept-20261203-c32-timed",
+          "input_order_sha256": "ed52c02634ceb18f435e7e624e608bfa85c04a0acda059ee7ba99ebf1d33949f",
+          "cached_tokens": {
+            "sum": 1536,
+            "mean": 1.411764705882353,
+            "min": 0,
+            "max": 128
+          },
+          "all_complete_text_audio": true,
+          "requests_with_cache_hits": 12,
+          "request_cache_hit_fraction": 0.011029411764705883,
+          "prompt_tokens_total": 144946,
+          "ttft_seconds": {
+            "mean": 0.10199744137913941,
+            "p50": 0.09020121744833887,
+            "p95": 0.1687265624059364
+          },
+          "ttfp_seconds": {
+            "mean": 0.9468061786231855,
+            "p50": 0.9331010159803554,
+            "p95": 1.14467917594593
+          },
+          "client_rtf": {
+            "mean": 2.0043060799531993,
+            "p50": 1.9887657994133756,
+            "p95": 2.2004439865194163
+          },
+          "audio_seconds": {
+            "mean": 3.6413602941176473,
+            "p50": 3.576875,
+            "p95": 5.416875
+          },
+          "e2e_seconds": {
+            "mean": 7.2095564734276305,
+            "p50": 7.129796896013431,
+            "p95": 10.38557606722461
+          }
+        }
+      },
+      "cache_smoke": {
+        "requests": 2,
+        "successful": 2,
+        "failed": 0,
+        "concurrency": 1,
+        "wall_seconds": 8.572747484082356,
+        "throughput_rps": 0.23329743512375065,
+        "audio_throughput": 1.3570620179354669,
+        "measurement_salt": "accept-20261203-repeat-smoke",
+        "input_order_sha256": "f38d13b93bb1f94d26d75d1eb667bc176d9f9d66beee0ecbc169995b6e3a1087",
+        "cached_tokens": {
+          "sum": 128,
+          "mean": 64,
+          "min": 0,
+          "max": 128
+        },
+        "all_complete_text_audio": true,
+        "requests_with_cache_hits": 1,
+        "request_cache_hit_fraction": 0.5,
+        "prompt_tokens_total": 296,
+        "ttft_seconds": {
+          "mean": 0.12043906142935157,
+          "p50": 0.12043906142935157,
+          "p95": 0.1673206719569862
+        },
+        "ttfp_seconds": {
+          "mean": 0.3808197439648211,
+          "p50": 0.3808197439648211,
+          "p95": 0.42399495884310456
+        },
+        "client_rtf": {
+          "mean": 0.7368110867996305,
+          "p50": 0.7368110867996305,
+          "p95": 0.7469137725554887
+        },
+        "audio_seconds": {
+          "mean": 5.816875,
+          "p50": 5.816875,
+          "p95": 5.816875
+        },
+        "e2e_seconds": {
+          "mean": 4.2859379905276,
+          "p50": 4.2859379905276,
+          "p95": 4.344704050733708
+        }
+      }
+    }
+  },
+  "quality": {
+    "rescored_replay_outputs": false,
+    "earlier_same_revision_acceptance": "https://github.com/psv666/vllm-omni/blob/14d7106a2640d806cae32fb3a65d408b116c7c59/ttft-evidence/acceptance-20261203/summary.json"
+  },
+  "limits": "One complete fresh-process pair, not a restart-stability estimate or isolated contribution measurement. An earlier C32 tail/audio regression was not reproduced here; no causal fix is claimed."
+}
