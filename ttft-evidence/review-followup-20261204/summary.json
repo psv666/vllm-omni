@@ -1,0 +1,285 @@
+{
+  "base": "2e4d25fb7ed24d9f9e1779351bbc548fcc4683ad",
+  "head": "6c92457be880f33ff6c5f9f5341d436de4969764",
+  "seed_tts_measured_head": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+  "seed_tts_c32": {
+    "requests_per_arm": 1088,
+    "api_workers": 1,
+    "precision": "BF16",
+    "deploy": "each revision own unmodified shipped defaults",
+    "first_pair": {
+      "base_p95_ttfp_ms": 1445.723388798069,
+      "head_p95_ttfp_ms": 3235.0667960941773
+    },
+    "replay_20261203": {
+      "base_p95_ttfp_ms": 1453.4930483088829,
+      "head_p95_ttfp_ms": 1144.67917594593
+    },
+    "repeat_20261204": {
+      "base_p95_ttfp_ms": 1594.2823011660946,
+      "head_p95_ttfp_ms": 1402.044550748542,
+      "started_at": "2026-12-04T11:59:01+0800",
+      "finished_at": "2026-12-04T12:22:31+0800",
+      "physical_devices": [
+        "0",
+        "1",
+        "6"
+      ]
+    },
+    "limits": [
+      "First-pair p95 TTFP regression did not recur in the next two paired runs; its cause remains unisolated.",
+      "Different physical placements between the Dec 3 replay and Dec 4 repeat; no causal attribution to software or a guarantee of restart stability."
+    ]
+  },
+  "daily_omni": {
+    "hardware": "3 x Ascend 910B1 64GiB; Thinker TP2, Talker and Code2Wav on third card",
+    "physical_devices": [
+      "0",
+      "3",
+      "7"
+    ],
+    "precision": "BF16",
+    "api_workers": 1,
+    "concurrency": 10,
+    "deploy": "each revision own unmodified NPU defaults",
+    "source_order": [
+      "base",
+      "head"
+    ],
+    "starts_per_arm": 1,
+    "started_at": "2026-12-04T15:16:13+0800",
+    "finished_at": "2026-12-04T15:32:59+0800",
+    "dependencies": {
+      "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+      "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+    },
+    "versions": {
+      "torch": "2.10.0+cpu",
+      "torch-npu": "2.10.0.post7",
+      "transformers": "5.19.0",
+      "numpy": "1.26.4",
+      "aiohttp": "3.14.5"
+    },
+    "warmups_per_arm": 10,
+    "compatibility_requests_per_arm": 2,
+    "native_readiness_probes_excluded": true,
+    "dataset": {
+      "name": "Daily-Omni",
+      "source_qa_sha256": "3210a45d42424c7d57c1b40a0b9aa2708fc02fab2364bf01fd7d16e1242e146b",
+      "count": 100,
+      "duration_counts": {
+        "30s": 54,
+        "60s": 46
+      },
+      "unique_videos": 91,
+      "selection_seed": 42,
+      "sampling": "random sample within each duration group, selected source indices sorted ascending",
+      "source_indices": [
+        6,
+        25,
+        27,
+        30,
+        32,
+        44,
+        46,
+        71,
+        80,
+        89,
+        94,
+        95,
+        99,
+        104,
+        114,
+        127,
+        142,
+        159,
+        163,
+        196,
+        203,
+        220,
+        223,
+        225,
+        228,
+        238,
+        250,
+        270,
+        281,
+        284,
+        300,
+        344,
+        348,
+        352,
+        367,
+        370,
+        387,
+        389,
+        429,
+        432,
+        459,
+        470,
+        517,
+        549,
+        558,
+        565,
+        574,
+        591,
+        603,
+        604,
+        616,
+        618,
+        633,
+        643,
+        679,
+        704,
+        714,
+        720,
+        728,
+        750,
+        788,
+        789,
+        793,
+        813,
+        814,
+        822,
+        861,
+        863,
+        864,
+        871,
+        880,
+        881,
+        885,
+        897,
+        899,
+        916,
+        918,
+        920,
+        921,
+        923,
+        931,
+        943,
+        969,
+        970,
+        979,
+        1010,
+        1017,
+        1020,
+        1026,
+        1035,
+        1036,
+        1052,
+        1055,
+        1057,
+        1085,
+        1111,
+        1116,
+        1120,
+        1158,
+        1193
+      ],
+      "selected_qa_sha256": "55287b313bf6b83f249cceb6f32930e4501fd62417ac50fcef79b800e09789c2",
+      "order_identical": true,
+      "input_token_counts_identical": true
+    },
+    "generation": {
+      "temperature": 0,
+      "seed": 42,
+      "modalities": [
+        "text"
+      ],
+      "output_limit_from_dataset": 256
+    },
+    "packing": "qwen full separate MP4 and WAV, input_mode all, use_audio_in_video false; preserve upstream frame/pixel/audio preprocessing",
+    "prefix_cache_isolation": "native per-run shared fresh cache salt; ready check and each warmup independently salted; natural within-run reuse remains enabled; multimodal processor cache follows native defaults",
+    "cached_token_counts": "not recorded by the native benchmark client",
+    "results": {
+      "base": {
+        "completed": 100,
+        "failed": 0,
+        "request_count": 100,
+        "num_ttft_samples": 100,
+        "mean_ttft_ms": 12026.463155150414,
+        "median_ttft_ms": 9321.603182004765,
+        "p95_ttft_ms": 18386.852998868562,
+        "request_throughput": 0.7350497683508727,
+        "daily_omni_correct": 75,
+        "daily_omni_evaluated": 100,
+        "daily_omni_accuracy": 0.75,
+        "daily_omni_parse_failed": 0,
+        "timed_out_requests": 0,
+        "cancelled_after_timeout_requests": 0,
+        "raw_metrics_sha256": "b5ca5d63072e867e34ae40a776f9ad0e1de078225a3eba536a40c26f352cfa1a"
+      },
+      "head": {
+        "completed": 100,
+        "failed": 0,
+        "request_count": 100,
+        "num_ttft_samples": 100,
+        "mean_ttft_ms": 11494.376260023564,
+        "median_ttft_ms": 9565.145296510309,
+        "p95_ttft_ms": 17369.82131358236,
+        "request_throughput": 0.7623270147732456,
+        "daily_omni_correct": 75,
+        "daily_omni_evaluated": 100,
+        "daily_omni_accuracy": 0.75,
+        "daily_omni_parse_failed": 0,
+        "timed_out_requests": 0,
+        "cancelled_after_timeout_requests": 0,
+        "raw_metrics_sha256": "78f0ffe41c64114e0ab522710c1c0b3df5fef0a0b54ffa07186ca91224fa2943"
+      }
+    },
+    "by_duration": {
+      "30s": {
+        "base": {
+          "count": 54,
+          "mean_ttft_s": 8.217344168642605,
+          "p95_ttft_s": 9.603167434129864
+        },
+        "head": {
+          "count": 54,
+          "mean_ttft_s": 8.3197051061714,
+          "p95_ttft_s": 9.952236603293567
+        }
+      },
+      "60s": {
+        "base": {
+          "count": 46,
+          "mean_ttft_s": 16.498037617572624,
+          "p95_ttft_s": 18.88978118635714
+        },
+        "head": {
+          "count": 46,
+          "mean_ttft_s": 15.2211641362848,
+          "p95_ttft_s": 17.79456283536274
+        }
+      }
+    },
+    "limits": [
+      "One paired run of a 100-row subset; does not establish stable improvement or full-corpus quality equivalence.",
+      "Text-only output; no TTFP or audio RTF measurement.",
+      "Unmodified shipped-default comparison includes configuration and runtime changes; not an isolated copy-path ablation.",
+      "Native max_concurrent_requests metric counts request overlaps with one-second buckets; actual client concurrency is limited to 10 by the semaphore and connector."
+    ],
+    "head_vs_base_pct": {
+      "mean_ttft_ms": {
+        "base": 12026.463155150414,
+        "head": 11494.376260023564,
+        "head_vs_base_pct": -4.424300713040308
+      },
+      "median_ttft_ms": {
+        "base": 9321.603182004765,
+        "head": 9565.145296510309,
+        "head_vs_base_pct": 2.6126633986705228
+      },
+      "p95_ttft_ms": {
+        "base": 18386.852998868562,
+        "head": 17369.82131358236,
+        "head_vs_base_pct": -5.531298288776143
+      },
+      "request_throughput": {
+        "base": 0.7350497683508727,
+        "head": 0.7623270147732456,
+        "head_vs_base_pct": 3.710938714200407
+      }
+    }
+  }
+}
