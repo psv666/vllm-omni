@@ -1,0 +1,4 @@
+allocation=2,3
+thinker=2
+audio=3
+evaluator=2

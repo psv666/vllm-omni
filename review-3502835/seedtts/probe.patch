@@ -1,0 +1,47 @@
+--- a/vllm_omni/benchmarks/patch/patch.py
++++ b/vllm_omni/benchmarks/patch/patch.py
+@@ -4290,6 +4290,8 @@
+
+     _prepare_omniinteract_batch(input_requests)
+     benchmark_start_time = time.perf_counter()
++    with open(os.environ["PR11347_WINDOW"], "w") as window:
++        print(benchmark_start_time, file=window)
+     tasks: list[asyncio.Task] = []
+     request_func_inputs: list[RequestFuncInput] = []
+
+@@ -4378,6 +4380,8 @@
+         pbar.close()
+
+     benchmark_duration = time.perf_counter() - benchmark_start_time
++    with open(os.environ["PR11347_WINDOW"], "a") as window:
++        print(benchmark_start_time + benchmark_duration, file=window)
+     # Capture the measurement boundary before metrics and accuracy evaluation.
+     # Upstream's result "date" is populated only after this function returns.
+     benchmark_end_time = datetime.now().isoformat()
+--- a/vllm_omni/worker_v2/omni_ar_model_runner.py
++++ b/vllm_omni/worker_v2/omni_ar_model_runner.py
+@@ -13,6 +13,8 @@
+
+ from __future__ import annotations
+
++import step_probe
++
+ from contextlib import nullcontext
+ from dataclasses import dataclass
+ from functools import partial
+@@ -226,6 +228,7 @@
+     # execute_model: KV transfer pre-hook + delegate to super
+     # ------------------------------------------------------------------
+
++    @step_probe.begin_step
+     def execute_model(
+         self,
+         scheduler_output: SchedulerOutput,
+@@ -296,6 +299,7 @@
+
+     @torch.inference_mode()
+     @step_eplb_after()
++    @step_probe.end_step
+     def sample_tokens(self, grammar_output: GrammarOutput | None) -> ModelRunnerOutput | AsyncModelRunnerOutput | None:
+         kv_extracted = self._kv_extracted_req_ids
+         self._kv_extracted_req_ids = None

@@ -1,0 +1,37 @@
+{
+  "on": {
+    "requests": 1088,
+    "duration_s": 24.757728163152933,
+    "request_throughput": 43.94587390369996,
+    "timed_talker_steps": 993,
+    "talker_step_mean_ms": 24.522793254984894,
+    "talker_step_median_ms": 18.8635521,
+    "max_model_len": 65536,
+    "result_sha256": "85a82f555d65a10a8f13ed123eed8e308fe999dd28a5c56bd7c5421fd57725ba",
+    "seed_tts_content_error_mean": 0.026825449272052236,
+    "seed_tts_sim_mean": 0.8211430512806949,
+    "seed_tts_content_evaluated": 1088,
+    "seed_tts_sim_evaluated": 1088,
+    "mean_ttft_ms": 108.87281675754554,
+    "median_ttft_ms": 70.46845834702253
+  },
+  "off": {
+    "requests": 1088,
+    "duration_s": 31.68526855111122,
+    "request_throughput": 34.337723798835945,
+    "timed_talker_steps": 937,
+    "talker_step_mean_ms": 33.440349386873,
+    "talker_step_median_ms": 28.4891834,
+    "max_model_len": 65536,
+    "result_sha256": "d360f83d9bee5340245046d0fd17b0ed0ccfa3547583a21ecb7f1f9bf1834076",
+    "seed_tts_content_error_mean": 0.02720603784197904,
+    "seed_tts_sim_mean": 0.8208813746185863,
+    "seed_tts_content_evaluated": 1088,
+    "seed_tts_sim_evaluated": 1088,
+    "mean_ttft_ms": 75.18472169827231,
+    "median_ttft_ms": 51.56578775495291
+  },
+  "paired_equal_texts": 1087,
+  "request_throughput_change_percent": 27.98132503235329,
+  "talker_step_mean_ms_change_percent": -26.667054308316207
+}

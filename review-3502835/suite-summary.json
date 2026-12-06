@@ -1,0 +1,45 @@
+{
+  "cpu_without_visible_gpu": {
+    "counts": {
+      "skipped": 329,
+      "error": 163,
+      "passed": 49389,
+      "failure": 478,
+      "xfailed": 2
+    },
+    "also_failed_on_target": 637,
+    "passed_in_candidate_retry": 4,
+    "remaining": [],
+    "collection_failures": {
+      "tests.distributed.weight_sharing.test_hunyuan_image3_adapter_cuda": "see isolated environment dependencies",
+      "tests.e2e.features.rlhf_test.test_verl_omni_ar_e2e": "ModuleNotFoundError: No module named 'ray'",
+      "tests.e2e.features.rlhf_test.test_verl_omni_e2e": "ModuleNotFoundError: No module named 'ray'",
+      "tests.engine.test_tracing": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'",
+      "tests.examples.offline_inference.test_image_to_video": "ModuleNotFoundError: No module named 'mistune'",
+      "tests.examples.offline_inference.test_image_to_video_assets": "ModuleNotFoundError: No module named 'mistune'",
+      "tests.examples.offline_inference.test_text_to_image": "ModuleNotFoundError: No module named 'mistune'",
+      "tests.examples.offline_inference.test_vace_video_generation": "ModuleNotFoundError: No module named 'mistune'",
+      "tests.model_executor.models.chatterbox.test_conditioning": "ModuleNotFoundError: No module named 'pyloudnorm'",
+      "tests.model_executor.models.step_audio2.test_hift_parity": "ModuleNotFoundError: No module named 'hyperpyyaml'",
+      "tests.model_executor.models.step_audio2.test_step_audio2_s3_graph_npu": "ModuleNotFoundError: No module named 'hyperpyyaml'",
+      "tests.model_executor.models.step_audio2.test_step_audio2_s3_quantize_eager": "ModuleNotFoundError: No module named 'hyperpyyaml'"
+    }
+  },
+  "cpu_with_visible_gpu": {
+    "counts": {
+      "skipped": 206,
+      "error": 29,
+      "passed": 49956,
+      "failure": 217,
+      "xfailed": 2
+    },
+    "also_failed_on_target": 246,
+    "passed_in_candidate_retry": 0,
+    "remaining": [],
+    "collection_failures": {
+      "tests.e2e.features.rlhf_test.test_verl_omni_ar_e2e": "ModuleNotFoundError: No module named 'ray'",
+      "tests.e2e.features.rlhf_test.test_verl_omni_e2e": "ModuleNotFoundError: No module named 'ray'",
+      "tests.engine.test_tracing": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    }
+  }
+}
