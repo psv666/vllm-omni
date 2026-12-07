@@ -85,5 +85,48 @@
       "skipped": 2
     },
     "collection_errors": {}
+  },
+  "gpu-L4": {
+    "counts": {
+      "skipped": 31,
+      "passed": 2004,
+      "failure": 4
+    }
+  },
+  "gpu-H100": {
+    "counts": {
+      "skipped": 8,
+      "passed": 163
+    }
+  },
+  "base-L4": {
+    "counts": {
+      "failure": 4
+    }
+  },
+  "npu": {
+    "counts": {
+      "passed": 41
+    }
+  },
+  "cosy-final": {
+    "counts": {
+      "passed": 4
+    }
+  },
+  "cosy-base": {
+    "counts": {
+      "passed": 4
+    }
+  },
+  "tracing-final": {
+    "counts": {
+      "passed": 37
+    }
+  },
+  "tracing-base": {
+    "counts": {
+      "passed": 37
+    }
   }
 }

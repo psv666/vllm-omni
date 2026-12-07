@@ -10,11 +10,19 @@ Candidate `06903663b85e65cadaabd8bb370dca74e8d0e438`, target and merge base `565
 | [Target, CUDA hidden](cpubase.csv.gz) | 49,449 | 423 | 155 | 331 | 2 |
 | [Focused CPU](focused.csv.gz) | 2,443 | 0 | 0 | 2 | 0 |
 | [CUDA RNG](rngfinal.csv.gz) | 21 | 0 | 0 | 0 | 0 |
+| [gpu-L4 unit selection on L20X](gpu-L4.csv.gz) | 2,004 | 4 | 0 | 31 | 0 |
+| [gpu-H100 unit selection on L20X](gpu-H100.csv.gz) | 163 | 0 | 0 | 8 | 0 |
 | [Ascend Qwen CPU subset](npu.csv.gz) | 41 | 0 | 0 | 0 | 0 |
 
 **One L20X visible.** 237 candidate nodes failed or errored. 237 also failed or errored on the target.
 
 **CUDA hidden.** 578 candidate nodes failed or errored. 574 also failed or errored on the target. [2 candidate-only node(s) passed in isolation](cpuretry.csv.gz). Candidate-only results: `tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads[cuda]` (skipped), `tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse[cuda]` (skipped). All four passed on both revisions with one L20X visible. The two isolated skips report CUDA required.
+
+**CUDA L4 selection on L20X.** 4 failures or errors. 4 also failed or errored in the [target rerun](base-L4.csv.gz).
+
+The four L4 failures in MiniCPM-o 4.5 required the optional `cosyvoice2` module. After installing the repository-pinned `step-audio2==1.0.0`, the [supplemental cosy-final run](cosy-final.csv.gz) recorded 4 passed. It used the original marker and the four failing node IDs.
+
+The four L4 failures in MiniCPM-o 4.5 required the optional `cosyvoice2` module. After installing the repository-pinned `step-audio2==1.0.0`, the [supplemental cosy-base run](cosy-base.csv.gz) recorded 4 passed. It used the original marker and the four failing node IDs.
 
 The [supplemental tracing-final run](tracing-final.csv.gz) ran `python -m pytest -q -ra tests/engine/test_tracing.py -m 'core_model and cpu'` with CUDA hidden and the instrumentation dependency installed. Results: 37 passed.
 
