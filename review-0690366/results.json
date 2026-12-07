@@ -1,0 +1,89 @@
+{
+  "fullbase": {
+    "counts": {
+      "skipped": 206,
+      "error": 29,
+      "passed": 49914,
+      "failure": 208,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    }
+  },
+  "fullfinal": {
+    "counts": {
+      "skipped": 206,
+      "error": 29,
+      "passed": 49948,
+      "failure": 208,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    },
+    "also_failed_or_errored_on_target": 237,
+    "candidate_only": []
+  },
+  "focused": {
+    "counts": {
+      "passed": 2443,
+      "skipped": 2
+    },
+    "collection_errors": {}
+  },
+  "rngfinal": {
+    "counts": {
+      "passed": 21
+    },
+    "collection_errors": {}
+  },
+  "cpuhead": {
+    "counts": {
+      "skipped": 329,
+      "error": 155,
+      "passed": 49485,
+      "failure": 423,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/distributed/weight_sharing/test_hunyuan_image3_adapter_cuda.py": "collection failure",
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    },
+    "also_failed_or_errored_on_target": 574,
+    "candidate_only": [
+      "tests/diffusion/models/t5_encoder/test_t5_encoder_tp.py::TestT5EncoderModelWeightLoading::test_embed_input_ids",
+      "tests/model_executor/models/indextts2/test_wavenet_ragged.py::test_ragged_wavenet_is_one_dynamic_fullgraph",
+      "tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_decode_reuses_deferred_samples_without_device_ledger_reads[cuda]",
+      "tests/model_executor/models/minicpmo_4_5/test_minicpmo_duplex_sampling.py::test_thinker_histories_and_rng_follow_requests_across_reorder_and_slot_reuse[cuda]"
+    ]
+  },
+  "cpubase": {
+    "counts": {
+      "skipped": 331,
+      "error": 155,
+      "passed": 49449,
+      "failure": 423,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/distributed/weight_sharing/test_hunyuan_image3_adapter_cuda.py": "collection failure",
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    }
+  },
+  "cpuretry": {
+    "counts": {
+      "passed": 2,
+      "skipped": 2
+    },
+    "collection_errors": {}
+  }
+}
