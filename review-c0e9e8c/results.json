@@ -1,0 +1,63 @@
+{
+  "red": {
+    "counts": {
+      "failure": 4,
+      "passed": 2
+    },
+    "collection_errors": {}
+  },
+  "green": {
+    "counts": {
+      "passed": 6
+    },
+    "collection_errors": {}
+  },
+  "focused": {
+    "counts": {
+      "passed": 2448,
+      "skipped": 2
+    },
+    "collection_errors": {}
+  },
+  "cpubase": {
+    "counts": {
+      "skipped": 331,
+      "error": 155,
+      "passed": 49449,
+      "failure": 423,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/distributed/weight_sharing/test_hunyuan_image3_adapter_cuda.py": "collection failure",
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    }
+  },
+  "fullbase": {
+    "counts": {
+      "skipped": 206,
+      "error": 29,
+      "passed": 49914,
+      "failure": 208,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    }
+  },
+  "rngfinal": {
+    "counts": {
+      "passed": 21
+    },
+    "collection_errors": {}
+  },
+  "npu": {
+    "counts": {
+      "passed": 41
+    },
+    "collection_errors": {}
+  }
+}
