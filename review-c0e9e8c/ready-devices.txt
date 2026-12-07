@@ -1,0 +1,3 @@
+index, name, memory.total [MiB]
+0, NVIDIA L20X, 143771 MiB
+5, NVIDIA L20X, 143771 MiB

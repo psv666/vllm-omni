@@ -7,12 +7,21 @@ Revised commit `c0e9e8ceabf1e1d8be182e9727846c5b1e9dfcc1`. The earlier PR commit
 | [Previous head, regressions](red.csv.gz) | 2 | 4 | 0 | 0 | 0 |
 | [Revised head, regressions](green.csv.gz) | 6 | 0 | 0 | 0 | 0 |
 | [Revised head, affected CPU units](focused.csv.gz) | 2,448 | 0 | 0 | 2 | 0 |
+| [Revised head, full CPU (CUDA hidden)](cpuhead.csv.gz) | 49,491 | 420 | 155 | 331 | 2 |
 | [Target, full CPU (CUDA hidden)](cpubase.csv.gz) | 49,449 | 423 | 155 | 331 | 2 |
+| [Revised head, isolated CPU rerun (CUDA hidden)](cpuretry.csv.gz) | 1 | 0 | 0 | 0 | 0 |
+| [Revised head, full CPU (one L20X visible)](fullfinal.csv.gz) | 49,952 | 209 | 29 | 206 | 2 |
 | [Target, full CPU (one L20X visible)](fullbase.csv.gz) | 49,914 | 208 | 29 | 206 | 2 |
+| [Revised head, isolated CPU rerun (one L20X visible)](retry.csv.gz) | 1 | 0 | 0 | 0 | 0 |
 | [Revised head, CUDA RNG on L20X](rngfinal.csv.gz) | 21 | 0 | 0 | 0 | 0 |
+| [Revised head, L4 marker on L20X](gpu-L4.csv.gz) | 2,025 | 0 | 0 | 13 | 0 |
+| [Revised head, H100 marker on L20X](gpu-H100.csv.gz) | 163 | 0 | 0 | 7 | 0 |
+| [Default-deployment Ready test on two L20X](ready.csv.gz) | 1 | 0 | 0 | 0 | 0 |
 | [Revised head, Ascend Ready Qwen CPU selection](npu.csv.gz) | 41 | 0 | 0 | 0 | 0 |
 
+Revised head, full CPU (CUDA hidden) had 574 failed or errored nodes in common with the target and 1 additional failed or errored nodes. [Isolated rerun](cpuretry.csv.gz): 1 passed.
 
+Revised head, full CPU (one L20X visible) had 237 failed or errored nodes in common with the target and 1 additional failed or errored nodes. [Isolated rerun](retry.csv.gz): 1 passed.
 
 ## Four regressions
 
@@ -52,5 +61,3 @@ python -m pytest -o addopts= -q -ra tests/platforms/npu/test_qwen3_omni_model_st
 ```
 
 The upstream two-H100 80 GB Ready result awaits a maintainer-triggered job. No new end-to-end throughput or TTFT comparison was recorded for these review fixes.
-
-The local two-L20X Ready startup case is pending.

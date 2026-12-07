@@ -19,6 +19,25 @@
     },
     "collection_errors": {}
   },
+  "cpuhead": {
+    "counts": {
+      "skipped": 331,
+      "error": 155,
+      "passed": 49491,
+      "failure": 420,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/distributed/weight_sharing/test_hunyuan_image3_adapter_cuda.py": "collection failure",
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    },
+    "common": 574,
+    "candidate_only": [
+      "tests/diffusion/models/sana_wm/test_cam_prep_compile.py::test_compiled_output_matches_native_on_small_shape"
+    ]
+  },
   "cpubase": {
     "counts": {
       "skipped": 331,
@@ -34,6 +53,30 @@
       "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
     }
   },
+  "cpuretry": {
+    "counts": {
+      "passed": 1
+    },
+    "collection_errors": {}
+  },
+  "fullfinal": {
+    "counts": {
+      "skipped": 206,
+      "error": 29,
+      "passed": 49952,
+      "failure": 209,
+      "xfailed": 2
+    },
+    "collection_errors": {
+      "tests/e2e/features/rlhf_test/test_verl_omni_ar_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/e2e/features/rlhf_test/test_verl_omni_e2e.py": "ModuleNotFoundError: No module named 'ray'",
+      "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
+    },
+    "common": 237,
+    "candidate_only": [
+      "tests/diffusion/distributed/test_comm.py::test_4d_identity[False-4]"
+    ]
+  },
   "fullbase": {
     "counts": {
       "skipped": 206,
@@ -48,9 +91,35 @@
       "tests/engine/test_tracing.py": "ModuleNotFoundError: No module named 'opentelemetry.instrumentation'"
     }
   },
+  "retry": {
+    "counts": {
+      "passed": 1
+    },
+    "collection_errors": {}
+  },
   "rngfinal": {
     "counts": {
       "passed": 21
+    },
+    "collection_errors": {}
+  },
+  "gpu-L4": {
+    "counts": {
+      "skipped": 13,
+      "passed": 2025
+    },
+    "collection_errors": {}
+  },
+  "gpu-H100": {
+    "counts": {
+      "skipped": 7,
+      "passed": 163
+    },
+    "collection_errors": {}
+  },
+  "ready": {
+    "counts": {
+      "passed": 1
     },
     "collection_errors": {}
   },
