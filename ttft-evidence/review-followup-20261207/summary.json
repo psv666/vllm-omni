@@ -1,0 +1,147 @@
+{
+  "candidate": "e2555c27cee88134480d59758f193b662bc5ebe6",
+  "target": "e5383afbf37454bf3122c3096ea46c27c2dfcdfe",
+  "comparison_merge_base": "e5383afbf37454bf3122c3096ea46c27c2dfcdfe",
+  "cpu": {
+    "selected": 777,
+    "passed": 777,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "modules": {
+      "tests.config.test_config_factory.TestStageType": 2,
+      "tests.config.test_config_factory.TestStageConfig": 14,
+      "tests.config.test_config_factory.TestStageConfigFactory": 10,
+      "tests.config.test_config_factory.TestStageResolutionHelpers": 4,
+      "tests.config.test_config_factory.TestPipelineDiscovery": 306,
+      "tests.config.test_config_factory.TestCosmos3PolicyPipeline": 3,
+      "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline": 5,
+      "tests.config.test_config_factory.TestStagePipelineConfig": 2,
+      "tests.config.test_config_factory.TestPipelineConfigNew": 5,
+      "tests.config.test_config_factory.TestPipelineRegistration": 23,
+      "tests.config.test_config_factory.TestResolveScheduler": 5,
+      "tests.config.test_config_factory.TestDeployConfigLoading": 110,
+      "tests.config.test_config_factory.TestQwen3OmniPipeline": 4,
+      "tests.config.test_config_factory.TestQwen2_5OmniPipeline": 4,
+      "tests.config.test_config_factory.TestQwen3TTSPipeline": 5,
+      "tests.config.test_config_factory.TestMingFlashOmniPipeline": 16,
+      "tests.config.test_config_factory.TestBaseConfigInheritance": 11,
+      "tests.config.test_config_factory.TestPlatformOverrides": 139,
+      "tests.config.test_config_factory.TestCLIOverrideFlow": 3,
+      "tests.config.test_config_factory.TestAuraOmniDeploy": 6,
+      "tests.config.test_config_factory.TestDeployCliOverrideFlow": 5,
+      "tests.config.test_config_factory.TestSentinelDefaultPrecedence": 12,
+      "tests.config.test_config_factory.TestSamplingConstraintsPrecedence": 2,
+      "tests.config.test_config_factory.TestPipelineConfigResolvers": 3,
+      "tests.config.test_config_factory.TestObjectStorageConfigResolution": 4,
+      "tests.config.test_config_factory.TestAsyncChunkDefaults": 1,
+      "tests.config.test_config_factory": 3,
+      "tests.platforms.npu.test_npu_prefix_cache_wiring": 4,
+      "tests.platforms.npu.test_qwen3_omni_model_state": 17,
+      "tests.platforms.npu.test_npu_moe_comm_context": 5,
+      "tests.core.test_prefix_cache_runner_mixin": 26,
+      "tests.core.test_prefix_cache_device_copy": 2,
+      "tests.benchmarks.test_qwen3_dataset_contract": 16
+    },
+    "seconds": 28.35,
+    "selection": "-m 'core_model and cpu' --run-level=core_model",
+    "native_guard": "Native NPU initialization denied during this CPU selection.",
+    "guard_calls_blocked": 0
+  },
+  "negative_controls": {
+    "duplex": {
+      "result": "1 failed, 9 passed",
+      "expected": false,
+      "observed": true,
+      "mutation": "Retain the inherited NPU-specific enable_prefix_caching=true flag during merge with canonical V2 duplex profile."
+    },
+    "factory": {
+      "result": "1 failed, 3 deselected",
+      "expected": "Native NPU asynchronous controller with two streams",
+      "observed": "Eager shared CUDA fallback",
+      "mutation": "Delete NPUOmniV2RunnerMixin._new_prefix_cache_manager before invoking the production AR runner test."
+    }
+  },
+  "static_checks": [
+    {
+      "hook": "check-yaml",
+      "code": 0
+    },
+    {
+      "hook": "debug-statements",
+      "code": 0
+    },
+    {
+      "hook": "end-of-file-fixer",
+      "code": 0
+    },
+    {
+      "hook": "mixed-line-ending",
+      "code": 0
+    },
+    {
+      "hook": "trailing-whitespace",
+      "code": 0
+    },
+    {
+      "hook": "ruff-check",
+      "code": 0
+    },
+    {
+      "hook": "ruff-format",
+      "code": 0
+    },
+    {
+      "hook": "typos",
+      "code": 0
+    },
+    {
+      "hook": "check-mark",
+      "code": 0
+    },
+    {
+      "hook": "check-spdx-header",
+      "code": 0
+    },
+    {
+      "hook": "check-forbidden-imports",
+      "code": 0
+    },
+    {
+      "hook": "check-torch-cuda-call",
+      "code": 0
+    },
+    {
+      "hook": "check-tts-adapter-migration",
+      "code": 0
+    },
+    {
+      "hook": "mypy-3.10",
+      "code": 0
+    },
+    {
+      "hook": "markdownlint-cli2@0.23.2 via Node24 direct CLI",
+      "code": 0
+    }
+  ],
+  "limitations": [
+    "Targeted affected CPU selection, not a rerun of the full host CPU sweep.",
+    "Requires optional Ascend Python dependencies for the NPU runner factory test; it skips when vllm_ascend is absent.",
+    "No CUDA, ROCm or Ascend A3 native coverage added.",
+    "Current bucket-density ablations, native profiles and final current-ramp quality acceptance are still in progress."
+  ],
+  "environment": {
+    "python": "3.12.13",
+    "versions": {
+      "torch": "2.10.0+cpu",
+      "torch-npu": "2.10.0.post7",
+      "numpy": "1.26.4",
+      "transformers": "5.19.0",
+      "pytest": "8.4.2",
+      "pydantic": "2.14.3",
+      "janus": "2.0.0"
+    },
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  }
+}
