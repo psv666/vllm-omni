@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "revision": "47555830b38185551bd1abaad1a2fe8048fd103f",
+  "devices": [
+    "0",
+    "2",
+    "7"
+  ],
+  "dependencies": {
+    "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+    "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
+  },
+  "scope": "Separate representative one-frame streaming correctness checks; no timing comparison.",
+  "arms": [
+    {
+      "name": "dense",
+      "status": "passed",
+      "config_sha256": "18cf902ffda324a85557f2efcfcaeaf2b6b2e62c0682b84427f72b5c8da5e085",
+      "packets": 7,
+      "packet_frames": [
+        1365,
+        3840,
+        7680,
+        15360,
+        30720,
+        48000,
+        32640
+      ],
+      "frames": 139605,
+      "done": true,
+      "finish_reasons": [
+        "stop"
+      ],
+      "packet_concat_equals_final": true,
+      "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+      "wire_sha256": "8823aa5caee0c22d0ebb094e54cf209785f37b97cf990ca541f59bc51c07e172",
+      "captures_verified": true,
+      "request_sha256": "6e48cb1d44f76f26dc1088f5edebcf9da9fe60f1da7aec2f76ccc321867a28d2"
+    },
+    {
+      "name": "sparse-prefill",
+      "status": "passed",
+      "config_sha256": "4556cd4c805db3d098f63b289cc7d973b1ef927edab0938d8dd57a3b877288c5",
+      "packets": 7,
+      "packet_frames": [
+        1365,
+        3840,
+        7680,
+        15360,
+        30720,
+        48000,
+        32640
+      ],
+      "frames": 139605,
+      "done": true,
+      "finish_reasons": [
+        "stop"
+      ],
+      "packet_concat_equals_final": true,
+      "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+      "wire_sha256": "20e1bbea1d70b2125f734aee59a2db8f1f42eae69439bf6169e82fde8c92f346",
+      "captures_verified": true,
+      "request_sha256": "6e48cb1d44f76f26dc1088f5edebcf9da9fe60f1da7aec2f76ccc321867a28d2"
+    },
+    {
+      "name": "sparse-decode",
+      "status": "passed",
+      "config_sha256": "dfa0e85f7162e422cb30d102684816ca8245b338268b5a6525139a8c3516e7c8",
+      "packets": 7,
+      "packet_frames": [
+        1365,
+        3840,
+        7680,
+        15360,
+        30720,
+        48000,
+        32640
+      ],
+      "frames": 139605,
+      "done": true,
+      "finish_reasons": [
+        "stop"
+      ],
+      "packet_concat_equals_final": true,
+      "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+      "wire_sha256": "a7a2c812af7babeb4e08803a3d2a8345e994c957cbe677e0ad72a434042eaff4",
+      "captures_verified": true,
+      "request_sha256": "6e48cb1d44f76f26dc1088f5edebcf9da9fe60f1da7aec2f76ccc321867a28d2"
+    }
+  ]
+}

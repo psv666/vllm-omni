@@ -1,0 +1,22 @@
+{
+  "summary.json": "1223437c5ce4680be2c2ff4427bf26137d78aa5b956080c0a045eeb98b997eab",
+  "PROTOCOL.md": "24dd4fbf564441fc08d1128a73f6ebd5c4d3da1040c39e9e4d790b1fc7f7175f",
+  "streaming-correctness.json": "ecc617fb78b9eb7299f458c1c08adeee927df1b31e7f0746bf096059536807a9",
+  "ablation/summary.json": "fcc489b5d4ac92e4624db3be29b802fd77ae0e812d13f76b62a97784658ec202",
+  "ablation/report.html": "081ad54c340a2180ff9b7bed1c49cbe2a8ae9b44223aeabd6f4b22c5a4b3f4a4",
+  "ablation/latency.csv": "9d44fda365f3f084a3ba357ac9651fd390f91ec01ac458c3de44b34936dddbbd",
+  "ablation/paired-deltas.csv": "55f8c91e2e7cba9eb1d72341439d7b022158cb001ac3803e02cc0e83251e1851",
+  "ablation/sparse-prefill.png": "70a859bbe6c0cd6b002b41286dff6968cec652cc6dc0b144e7779463c4a26156",
+  "ablation/sparse-decode.png": "48d09749f03824865077b4c750562384cea60a86363f2b456134c8029bc0f29a",
+  "ablation/paired-changes.png": "b78878e3727d57ad3a99ec188dbe75c7d4f690cffd1db543b5bd2f5b1a1be743",
+  "ablation/startup-memory.png": "c12d8ce0971060212cc63b73ab8e5b2d98ce53ad1e84b0dcb04a1ebe34e0d520",
+  "ablation/prefill-buckets.png": "eb85871abe4a942cd391e4d14284b217b3ee338787268555ece36b8250c4294b",
+  "ablation/padding-decode-time.png": "74133ec39834adf9fb6a113c6110796e309e013142ecf13623a41a9f4852b077",
+  "ablation/decode-buckets.png": "653587e9190fbbb2246224c6dc4ba383d7a8e777925fa4bffa42b46e4664a49e",
+  "ablation/final-default.json": "e57424a28624191fc920288cb272355f0e94d8dfc75bcea74f44a6716d135b0a",
+  "ablation/final-default-performance.png": "e245bab699b586c08369f9e972520232abf9870f0c03e35616356c4fbdd92b97",
+  "ablation/current-grid-streams.json": "f9d2160d6ac8e229047ac116bc36d8354b429580ac90bbadfa5bb262af392e82",
+  "ablation/current-quality.json": "c6672fa859e467e217a255b61d483018e5830e85801e5f878cf838dc859b83d7",
+  "ablation/current-quality.png": "59ba7bc30ac19a961008a0686ba41a1f369964bdaa5a9727f1a9b7589caf4e82",
+  "ablation/PROTOCOL.md": "24c4f006c49a3298d79e07a24e1aecfcb0efeb474a28563dffd53123431e1f71"
+}

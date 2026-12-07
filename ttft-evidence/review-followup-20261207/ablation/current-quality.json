@@ -1,0 +1,82 @@
+{
+  "control": {
+    "completed": 1088,
+    "wer_scored": 1088,
+    "sim_scored": 1088,
+    "wer": 0.0343373996378629,
+    "sim": 0.8223808621439863,
+    "absolute_gates_passed": true
+  },
+  "candidate": {
+    "completed": 1088,
+    "wer_scored": 1088,
+    "sim_scored": 1088,
+    "wer": 0.03377296203298411,
+    "sim": 0.8222279353341198,
+    "absolute_gates_passed": true
+  },
+  "protocol": {
+    "control": "timing-1-dense",
+    "candidate": "final-default",
+    "control_revision": "47555830b38185551bd1abaad1a2fe8048fd103f",
+    "candidate_revision": "d0a0cae809be8c088be4b71f3dda6984da709065",
+    "codec_ramp": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      25
+    ],
+    "oracle_sha256": "55f291ef5aa2b989c4443d05c09073b32c6404c7dd9fa697af34bfab9c98b9b5",
+    "requests_per_arm": 1088,
+    "unique_jobs": 2176,
+    "gates": {
+      "wer_max": 0.05,
+      "sim_min": 0.75
+    },
+    "scope": "Full current-ramp graph-grid comparison; absolute gates, no statistical equivalence claim."
+  },
+  "unique_jobs": 2176,
+  "unscored": 0,
+  "scope": "Absolute acceptance gates on full current-ramp graph-grid cohorts; no equivalence claim.",
+  "paired_input_bootstrap": {
+    "wer": {
+      "candidate_minus_control": -0.05644376048787813,
+      "ci95": [
+        -0.4287151267849797,
+        0.256303075753903
+      ],
+      "unit": "percentage points",
+      "scope": "Conditional on these starts; not restart uncertainty or a noninferiority test."
+    },
+    "sim": {
+      "candidate_minus_control": -0.00015292680986663874,
+      "ci95": [
+        -0.0007989804123473517,
+        0.0004845937097664266
+      ],
+      "unit": "similarity",
+      "scope": "Conditional on these starts; not restart uncertainty or a noninferiority test."
+    }
+  },
+  "evaluation_run": {
+    "status": "passed",
+    "devices": [
+      "1",
+      "3",
+      "4"
+    ],
+    "versions": {
+      "torch": "2.10.0+cpu",
+      "torch-npu": "2.10.0.post7",
+      "transformers": "5.19.0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "zhon": "2.1.1",
+      "jiwer": "4.0.0"
+    },
+    "started": 1796636594.2373,
+    "finished": 1796637567.5825655
+  }
+}

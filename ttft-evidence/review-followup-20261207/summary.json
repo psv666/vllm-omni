@@ -1,6 +1,6 @@
 {
-  "candidate": "38800c247c781adf67ed7930f8f0f56400ca24a4",
-  "target": "2cb5a3901e3aea977239d5c16b6d7c88c5ec57db",
+  "candidate": "d0a0cae809be8c088be4b71f3dda6984da709065",
+  "target": "5d98274eec3b46f88468e5a7a0fba641966f71dc",
   "comparison_merge_base": "e5383afbf37454bf3122c3096ea46c27c2dfcdfe",
   "cpu": {
     "selected": 777,
@@ -43,7 +43,7 @@
       "tests.core.test_prefix_cache_device_copy": 2,
       "tests.benchmarks.test_qwen3_dataset_contract": 16
     },
-    "seconds": 120.021,
+    "seconds": 27.741,
     "selection": "-m 'core_model and cpu' --run-level=core_model",
     "native_guard": "Native NPU initialization denied during this CPU selection.",
     "guard_calls_blocked": 0,
@@ -60,7 +60,9 @@
       "result": "1 failed, 3 deselected",
       "expected": "Native NPU asynchronous controller with two streams",
       "observed": "Eager shared CUDA fallback",
-      "mutation": "Delete NPUOmniV2RunnerMixin._new_prefix_cache_manager before invoking the production AR runner test."
+      "mutation": "Delete NPUOmniV2RunnerMixin._new_prefix_cache_manager before invoking the production AR runner test.",
+      "revision": "38800c247c781adf67ed7930f8f0f56400ca24a4",
+      "final_applicability": "Factory and test Python files unchanged at the final candidate."
     }
   },
   "static_checks": [
@@ -121,7 +123,7 @@
       "code": 0
     },
     {
-      "hook": "markdownlint-cli2@0.23.2 via Node24 direct CLI",
+      "hook": "markdownlint-cli2@0.23.2",
       "code": 0
     }
   ],
@@ -129,7 +131,7 @@
     "Targeted affected CPU selection, not a rerun of the full host CPU sweep.",
     "Requires optional Ascend Python dependencies for the NPU runner factory test; it skips when vllm_ascend is absent.",
     "No CUDA, ROCm or Ascend A3 native coverage added.",
-    "Current bucket-density ablations, native profiles and final current-ramp quality acceptance are still in progress."
+    "Current one-frame ablations, profiles, automatic selected-default inference and full 1088-per-arm quality acceptance completed. No statistical equivalence claim."
   ],
   "environment": {
     "python": "3.12.13",
@@ -145,5 +147,6 @@
     "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
     "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
   },
-  "streaming_correctness": "streaming-correctness.json"
+  "streaming_correctness": "streaming-correctness.json",
+  "static_check_execution": "Exact pinned cached hook entry points; pinned markdownlint CLI run directly. Full pre-commit environment bootstrap is not claimed."
 }
