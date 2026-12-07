@@ -1,0 +1,472 @@
+{
+  "status": "passed",
+  "purpose": "Representative matched production-stream correctness supplement; not a performance comparison.",
+  "devices": [
+    "1",
+    "6"
+  ],
+  "scope": "Two-card representative streaming correctness supplement. Same BF16, TP2, short input, sampling/output budgets and codec4/25 settings. Colocated audio stages, smaller memory budgets and context capacities; not a rerun of the old three-card performance or quality experiment.",
+  "historical_performance_artifacts_replaced": false,
+  "precision": "BF16",
+  "codec_initial_frames": 4,
+  "arms": [
+    {
+      "revision": "2e4d25fb7ed24d9f9e1779351bbc548fcc4683ad",
+      "arm": "base",
+      "overrides": {
+        "stages": [
+          {
+            "stage_id": 0,
+            "gpu_memory_utilization": 0.58,
+            "max_model_len": 8192,
+            "devices": "0,1"
+          },
+          {
+            "stage_id": 1,
+            "gpu_memory_utilization": 0.17,
+            "max_model_len": 8192,
+            "devices": "1"
+          },
+          {
+            "stage_id": 2,
+            "gpu_memory_utilization": 0.12,
+            "devices": "1"
+          }
+        ]
+      },
+      "actual_engine_configs": [
+        {
+          "stage": 0,
+          "prefix_caching": "False",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 8192,
+          "mode": "PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        },
+        {
+          "stage": 1,
+          "prefix_caching": "False",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 8192,
+          "mode": "PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        },
+        {
+          "stage": 2,
+          "prefix_caching": "False",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 65536,
+          "mode": "PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "capture": "cold",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "4355231d53bf9e7dde8eeef0cc2eef919d71e13095affcd39abee941b79480ea",
+          "wire_record_sha256": "79b05140f5912ddc664f070e717b9f6f512d53ff450bd52130368d4dc2e4797c",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-0",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "4355231d53bf9e7dde8eeef0cc2eef919d71e13095affcd39abee941b79480ea",
+          "wire_record_sha256": "8b4d62b77a1618fa11b66ea8121707ec7d619175a026a256df4ceb36c9ba04fa",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-1",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "70676b954dc5adb8973670cc26cc6bab219b185e95ffda0be44658218e1df4fe",
+          "wire_record_sha256": "9eef10d3645b6b5221e9572f9db0d8754be98eecd63eb6ce8420e4b7f73ae330",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-2",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "84bf4a02c3be70a6f93262fcb8a5624c38037c8d5c02e299cb110ab3da85214d",
+          "wire_record_sha256": "bef668efc33cf1a1d281a4d7d4abcf674fe9f8e3b3801359c6e36b6c74b24a54",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-3",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "84bf4a02c3be70a6f93262fcb8a5624c38037c8d5c02e299cb110ab3da85214d",
+          "wire_record_sha256": "e1ccdc0d46c1314d4e08aab05b06bcb5c3d18861f41c6d0d077884646a4f129a",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        }
+      ]
+    },
+    {
+      "revision": "e939cc38aeb89c85880831d9a1cb60b537bc0787",
+      "arm": "head",
+      "overrides": {
+        "stages": [
+          {
+            "stage_id": 0,
+            "gpu_memory_utilization": 0.58,
+            "max_model_len": 8192,
+            "devices": "0,1"
+          },
+          {
+            "stage_id": 1,
+            "gpu_memory_utilization": 0.17,
+            "max_model_len": 8192,
+            "devices": "1"
+          },
+          {
+            "stage_id": 2,
+            "gpu_memory_utilization": 0.12,
+            "devices": "1"
+          }
+        ]
+      },
+      "actual_engine_configs": [
+        {
+          "stage": 0,
+          "prefix_caching": "True",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 8192,
+          "mode": "FULL_AND_PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64,
+            128,
+            144,
+            160,
+            192,
+            256,
+            384,
+            512,
+            640,
+            768,
+            896,
+            1024,
+            1280,
+            1536,
+            1792,
+            2048,
+            2304,
+            2560,
+            2816,
+            3072,
+            3328,
+            3584,
+            3840,
+            4096,
+            4352,
+            4608
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        },
+        {
+          "stage": 1,
+          "prefix_caching": "False",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 8192,
+          "mode": "PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        },
+        {
+          "stage": 2,
+          "prefix_caching": "False",
+          "dtype": "torch.bfloat16",
+          "max_seq_len": 65536,
+          "mode": "PIECEWISE",
+          "prefill": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ],
+          "decode": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            56,
+            64
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "capture": "cold",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "4355231d53bf9e7dde8eeef0cc2eef919d71e13095affcd39abee941b79480ea",
+          "wire_record_sha256": "ed41819bf3c3e9b6eee11979cccd671da4efaff5b97be73562c665abc048e3e9",
+          "cached_tokens": 0,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-0",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "4355231d53bf9e7dde8eeef0cc2eef919d71e13095affcd39abee941b79480ea",
+          "wire_record_sha256": "5a8c2c9e362631063a984f7203de66325c41d78595cf8366180b1ce5367f6da9",
+          "cached_tokens": 128,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-1",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "d6a8cdbcc03368493fcb37c0dda9ffc7ec09283c2e2870c6b149163cde47104d",
+          "wire_record_sha256": "2c2410bb8903e5dd182ee388dc16e07846440600c32983852bfdfc20583fa697",
+          "cached_tokens": 128,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-2",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "8b65df22014784f084d9cffa6fb5dab946f0f097f08e72a07812c47f97f8fcf8",
+          "wire_record_sha256": "049c90aa5f5d2a40ac89ec2c03e639b65b95b394612ccaeedf2635a1915a5562",
+          "cached_tokens": 128,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        },
+        {
+          "capture": "overlap-3",
+          "packet_count": 4,
+          "packet_frames": [
+            7125,
+            48000,
+            48000,
+            36480
+          ],
+          "frames": 139605,
+          "pcm_sha256": "8b65df22014784f084d9cffa6fb5dab946f0f097f08e72a07812c47f97f8fcf8",
+          "wire_record_sha256": "b1093714bf04925f5aae1dd9e3e11cc181fcd153294c9b8c98ef2bde528983f0",
+          "cached_tokens": 128,
+          "done": true,
+          "stop": true,
+          "packet_concat_equals_final": true
+        }
+      ]
+    }
+  ],
+  "sample_final_pcm_equal_across_arms": false,
+  "limitations": [
+    "One short input, one cold request then four overlapping exact repeats per revision.",
+    "Two-card colocation and lower memory/context capacities are declared; no comparative timing inference.",
+    "Actual received packet boundaries and receipt times are retained locally; they are not reconstructed from historical final WAV files.",
+    "Does not validate the current one-frame codec ramp, final selected grid, full-corpus quality or cross-backend correctness."
+  ]
+}

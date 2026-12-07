@@ -1,6 +1,6 @@
 {
-  "candidate": "e2555c27cee88134480d59758f193b662bc5ebe6",
-  "target": "e5383afbf37454bf3122c3096ea46c27c2dfcdfe",
+  "candidate": "38800c247c781adf67ed7930f8f0f56400ca24a4",
+  "target": "2cb5a3901e3aea977239d5c16b6d7c88c5ec57db",
   "comparison_merge_base": "e5383afbf37454bf3122c3096ea46c27c2dfcdfe",
   "cpu": {
     "selected": 777,
@@ -43,10 +43,11 @@
       "tests.core.test_prefix_cache_device_copy": 2,
       "tests.benchmarks.test_qwen3_dataset_contract": 16
     },
-    "seconds": 28.35,
+    "seconds": 120.021,
     "selection": "-m 'core_model and cpu' --run-level=core_model",
     "native_guard": "Native NPU initialization denied during this CPU selection.",
-    "guard_calls_blocked": 0
+    "guard_calls_blocked": 0,
+    "test_doubles": "Simple backend stream functions and counters; no unittest.mock imports in added L1 tests."
   },
   "negative_controls": {
     "duplex": {
@@ -143,5 +144,6 @@
     },
     "vllm": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
     "vllm_ascend": "19c063b5471f90e158e163d27c2e0cc54af1700e"
-  }
+  },
+  "streaming_correctness": "streaming-correctness.json"
 }
