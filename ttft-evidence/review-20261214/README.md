@@ -1,5 +1,11 @@
 # Qwen3-Omni Ascend review evidence for PR #11121
 
+[December 14 paired comparison and ablations](matrix/README.md) · [Stage, playback, quality and performance tables](matrix/RESULTS.md) · [Actual candidate text](matrix/streams/1D/cold/result.json) · [Generated WAV](matrix/streams/1D/cold/final.wav) · [SSE](matrix/streams/1D/cold/received-sse.jsonl) · [Base recording](matrix/streams/1A/cold/)
+
+The December 14 matrix covers two fresh starts per arm with 342 timed requests per start. All 2,736 timed outputs completed. None met the immediate-playback 100 ms budget. See [raw rows, per-arm YAML, matched quality scores, 40 wire captures and reproduction scripts](matrix/). The aggregate tables keep each start separate. The unmodified 0.35 stack failed on the base before measurement. The matrix protocol records both dependency adjustments.
+
+## Archived comparisons
+
 This supplement makes the per-request measurements and representative outputs behind the earlier tables available for inspection. The recordings are **model-generated** by Qwen/Qwen3-Omni-30B-A3B-Instruct (BF16, Ethan). Original dataset audio, full prompt lists and machine logs are excluded.
 
 - [One-frame selected default, actual text and request](archive/streams/selected/cold/result.json) · [generated WAV](archive/streams/selected/cold/final.wav) · [wire SSE with receive times](archive/streams/selected/cold/received-sse.jsonl)

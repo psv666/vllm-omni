@@ -1,0 +1,7 @@
+--- a/vllm/v1/worker/gpu/async_utils.py
++++ b/vllm/v1/worker/gpu/async_utils.py
+@@ -315,3 +315,3 @@
+     if not current_platform.is_confidential_compute():
+-        return torch.Stream(device)
++        return torch.npu.Stream(device)
+     from vllm.v1.conf_compute_utils import new_external_d2h_stream

@@ -118,3 +118,25 @@ if __name__ == "__main__":
         for item in streams:
             check_stream(item)
         print(index.parent.name, len(streams), "streams,", sum(x["packets"] for x in streams), "packets verified")
+    import subprocess
+    import sys
+
+    folder = ROOT / "matrix"
+    for command, expected in (("summarize.py", "summary.json"), ("table.py", "RESULTS.md")):
+        result = subprocess.check_output([sys.executable, str(folder / command)], text=True)
+        if expected.endswith(".json"):
+            assert json.loads(result) == read(folder / expected)
+        else:
+            assert result == (folder / expected).read_text()
+    matrix = read(folder / "groups.json")
+    assert list(matrix) == "1A 1D 1B 1C 2C 2B 2D 2A".split()
+    for label, trial in matrix.items():
+        assert trial["runtime"]["prefix_caching"] == (label[-1] in "CD")
+        assert (trial["runtime"]["graph_mode"] == "PIECEWISE") == label.endswith("A")
+        assert trial["revision"].startswith("c39caa99" if label.endswith("D") else "2b4804e0")
+        probe = read(folder / (label + "-probe.json"))
+        assert [r["cached_tokens"] for r in probe] == trial["probe_cached_tokens"]
+        assert trial["probe_cached_tokens"] == ([0] + [128] * 5 if label[-1] in "CD" else [0] * 6)
+    assert len(read(folder / "streams.json")) == 40
+    assert len(lines(folder / "quality.jsonl")) == 2736
+    print("Matrix verified across 8 launches, 2,736 timed and scored rows and 48 cache probe requests")

@@ -1,0 +1,9 @@
+{
+  "oracle_sha256": "55f291ef5aa2b989c4443d05c09073b32c6404c7dd9fa697af34bfab9c98b9b5",
+  "gates": {
+    "wer_max": 0.05,
+    "sim_min": 0.75
+  },
+  "observations": 2736,
+  "unique_jobs": 2623
+}

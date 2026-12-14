@@ -1,0 +1,562 @@
+[
+  {
+    "files": "matrix/streams/1A/cold",
+    "request_id": "chatcmpl-91fe9334461474f9",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "51d87164ee5c3515f65a80ef805948589ce37dc995a0bed191953b041b94ae1f",
+    "audio_ttfp_s": 0.24166234396398067,
+    "audio_underrun_s": 0.4558871101215482,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-91fe9334461474f9-96240b49 total=4.14s preprocess=0.00s engine=4.14s stages=[0:1.35s,1:4.10s,2:4.14s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1A/overlap-0",
+    "request_id": "chatcmpl-bc4db38e55e874ef",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "03d63693ad088332bd902b3a8bf9c59fb724165681fb3f5dc37d8c55f3969cf5",
+    "audio_ttfp_s": 0.2526367036625743,
+    "audio_underrun_s": 1.382133940383792,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-bc4db38e55e874ef-8de083d0 total=5.32s preprocess=0.00s engine=5.32s stages=[0:1.50s,1:5.28s,2:5.32s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1A/overlap-1",
+    "request_id": "chatcmpl-b57e59e20662ccd0",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "3a63122d0496474d356fed4628b91f69dd4a4b4f201982a2647307b568a4bb23",
+    "wire_sha256": "88c1b90d85753edab20033a782a3fee7f09e56ba399f79ebf0862dbb8832fa1b",
+    "audio_ttfp_s": 0.643531184643507,
+    "audio_underrun_s": 1.1988399142026902,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b57e59e20662ccd0-897f94f4 total=5.52s preprocess=0.00s engine=5.52s stages=[0:1.59s,1:5.47s,2:5.52s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1A/overlap-2",
+    "request_id": "chatcmpl-a01aa15c286d097d",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "f77566a0da962de1dc9971a57d91fd5bb4c02ee88337333df083a210e8fa9d27",
+    "wire_sha256": "72cf23afaa09fd5df53f10a879f154bc67c75801dadf61dfc0f7b9449cd1d17c",
+    "audio_ttfp_s": 0.6437850319780409,
+    "audio_underrun_s": 1.1714726459793747,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a01aa15c286d097d-a9fdfe9e total=5.49s preprocess=0.00s engine=5.49s stages=[0:1.59s,1:5.40s,2:5.49s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1A/overlap-3",
+    "request_id": "chatcmpl-9565659208b43540",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "f77566a0da962de1dc9971a57d91fd5bb4c02ee88337333df083a210e8fa9d27",
+    "wire_sha256": "a67023bd71b78ab4a26535d9ff87cf710d30bf7e3d37b768f05c9e7fc55405ec",
+    "audio_ttfp_s": 0.6441052709706128,
+    "audio_underrun_s": 1.172817410118878,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-9565659208b43540-8a72c175 total=5.45s preprocess=0.00s engine=5.45s stages=[0:1.59s,1:5.40s,2:5.45s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1D/cold",
+    "request_id": "chatcmpl-b4c978df36738899",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "a590948f3adb2100cd56ac226e07b0d3201af22d837324ce9b5f5e5d9c1d9429",
+    "audio_ttfp_s": 0.1551845339126885,
+    "audio_underrun_s": 0.585070762000978,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b4c978df36738899-bf643dcc total=4.25s preprocess=0.00s engine=4.25s stages=[0:0.48s,1:4.21s,2:4.25s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1D/overlap-0",
+    "request_id": "chatcmpl-86bf2f349da890cc",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "f0f5770e98a21b89a8e6fb49f8fc21fb3f8706cdd7aafdc82da90d4138e1cca9",
+    "audio_ttfp_s": 0.16289412882179022,
+    "audio_underrun_s": 1.4050308229960502,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-86bf2f349da890cc-909da0be total=5.25s preprocess=0.00s engine=5.25s stages=[0:0.75s,1:5.20s,2:5.25s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1D/overlap-1",
+    "request_id": "chatcmpl-93d34e8cc308b659",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "8b0b9d73ec66bdf71af08b193bd711a9df40a2a86a628b2b83b93a133d186662",
+    "wire_sha256": "d86bd4ad375ae8a033ba2e1f2decc60727010221980cb6ffda50681ef07e62bb",
+    "audio_ttfp_s": 0.6054228888824582,
+    "audio_underrun_s": 1.213129117768258,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-93d34e8cc308b659-a19abf0c total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.79s,1:5.40s,2:5.49s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1D/overlap-2",
+    "request_id": "chatcmpl-ac5959f7069f4128",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "f7166c900f501dcd98e57b65b585eaa198738d5c51c8670725664a2b6b640c76",
+    "wire_sha256": "e655332a5c23671b4cd8d551b02ef1f6d7f4ea50de52c1bf1b31c9f788b01393",
+    "audio_ttfp_s": 0.5664503518491983,
+    "audio_underrun_s": 1.1954831403307618,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-ac5959f7069f4128-9bba7ee0 total=5.52s preprocess=0.00s engine=5.52s stages=[0:0.79s,1:5.40s,2:5.53s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1D/overlap-3",
+    "request_id": "chatcmpl-a27b246caa765d38",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "8b0b9d73ec66bdf71af08b193bd711a9df40a2a86a628b2b83b93a133d186662",
+    "wire_sha256": "417fa37ccba59b1b15db5c695f992cf3826bfffb7e86dc41fd1028afe3f424cf",
+    "audio_ttfp_s": 0.6054371693171561,
+    "audio_underrun_s": 1.214247306957841,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a27b246caa765d38-b161e0c3 total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.79s,1:5.40s,2:5.49s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1B/cold",
+    "request_id": "chatcmpl-be73f50191fa39d9",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "00f7cb173bbce3a46873f2ed1d1ca504f02eead447f80c8af357863b4747a1e2",
+    "audio_ttfp_s": 0.1527951550669968,
+    "audio_underrun_s": 0.561419638954103,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-be73f50191fa39d9-ade93f8d total=4.21s preprocess=0.00s engine=4.21s stages=[0:0.50s,1:4.17s,2:4.21s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1B/overlap-0",
+    "request_id": "chatcmpl-a51efe42794d5fb6",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "58fbbe898402a05715fb74c9703748702b8050b78a1a3d611125739054adfbc0",
+    "audio_ttfp_s": 0.16008829092606902,
+    "audio_underrun_s": 1.2187929960526527,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a51efe42794d5fb6-847e950f total=5.05s preprocess=0.00s engine=5.05s stages=[0:0.57s,1:5.01s,2:5.05s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1B/overlap-1",
+    "request_id": "chatcmpl-b8eee7d8c5cef146",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "abe60f33d7656da6fb34b702f46804e816d745c79d1b57e4ec446c7d361d82bd",
+    "wire_sha256": "f1a4a95b4fdf7fc36958a4cc3e9f08f38c2da13464e919c33e1313f0a8ac67dd",
+    "audio_ttfp_s": 0.47484558494761586,
+    "audio_underrun_s": 1.0337509910203517,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b8eee7d8c5cef146-b2b698c7 total=5.23s preprocess=0.00s engine=5.23s stages=[0:0.60s,1:5.14s] transfers=[0->1=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1B/overlap-2",
+    "request_id": "chatcmpl-8ec4691eb1a18b98",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "97bfb544c967d8e445a4087c48925894a9d741c155b7336c5d800f5f01553c82",
+    "wire_sha256": "83c2d8d9e36ff28e093683422e23d8985c85a8be50edad5a71254a29992bb40a",
+    "audio_ttfp_s": 0.4752171142026782,
+    "audio_underrun_s": 1.0875922908633948,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-8ec4691eb1a18b98-8ed4186e total=5.23s preprocess=0.00s engine=5.23s stages=[0:0.60s,1:5.13s,2:5.23s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1B/overlap-3",
+    "request_id": "chatcmpl-93d0d13ddd569601",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "78c88fcafc80670420381d5caa3f526f936fb41884b7c931d0c95b77401bb9df",
+    "wire_sha256": "15f1fbedd47b321415bd37de2600edb9714780b21f1c69debe457db2a44f46f2",
+    "audio_ttfp_s": 0.4755831132642925,
+    "audio_underrun_s": 1.0889714156836272,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-93d0d13ddd569601-9023eb23 total=5.23s preprocess=0.00s engine=5.23s stages=[0:0.60s,1:5.13s,2:5.23s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1C/cold",
+    "request_id": "chatcmpl-a931a022adfec339",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "5ff5565e18249eb07c065c13ab78c9e0f13b7ad07806462eef181faa7a604c6f",
+    "audio_ttfp_s": 0.1576047372072935,
+    "audio_underrun_s": 0.5314484538137912,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a931a022adfec339-af46ec08 total=4.16s preprocess=0.00s engine=4.16s stages=[0:0.52s,1:4.12s,2:4.16s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1C/overlap-0",
+    "request_id": "chatcmpl-97505f3a7faa7b1e",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "761bbbeffcbd9d3162bfd3b6cfc60e52e5920ac20a7484574389d5275fd1b5b9",
+    "audio_ttfp_s": 0.16017292300239205,
+    "audio_underrun_s": 1.2591301558166743,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-97505f3a7faa7b1e-a687d878 total=5.09s preprocess=0.00s engine=5.09s stages=[0:0.70s,1:5.04s,2:5.09s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1C/overlap-1",
+    "request_id": "chatcmpl-aa4faecef277cd8c",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "33194b7ea6e5d1cfc28a9a5bfbb165a9d4c3d3ac7a691004c7475390fde52cd8",
+    "wire_sha256": "ebb57978327d7cd1ae1ceba7103c9c82f146124c9c017a1c27cd7ffa785fa0f4",
+    "audio_ttfp_s": 0.4665813338942826,
+    "audio_underrun_s": 1.142034549880773,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-aa4faecef277cd8c-9b62b626 total=5.36s preprocess=0.00s engine=5.36s stages=[0:0.74s,1:5.23s,2:5.36s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1C/overlap-2",
+    "request_id": "chatcmpl-b5ca094f467c0e81",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "752c91cb970985ad00858c14f0ae7806d55d79c14cf78fb6bb9260e3d92bf0b4",
+    "wire_sha256": "3852ae83564d01a297c54faff637cfed728542e845c452d8ed4d86b39dd7c84a",
+    "audio_ttfp_s": 0.5026058019138873,
+    "audio_underrun_s": 1.1633712948858739,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b5ca094f467c0e81-87d14ece total=5.36s preprocess=0.00s engine=5.36s stages=[0:0.74s,1:5.23s,2:5.36s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/1C/overlap-3",
+    "request_id": "chatcmpl-86145f420e42f837",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "cd126de669209a1d6c7f53be1069ab2ded88e57ed552c709117df0a8e2e9ed7d",
+    "wire_sha256": "aed75b4537297f8df7ee7b45e791066b783b35beab2da095d08b36eaf1560945",
+    "audio_ttfp_s": 0.5030873836949468,
+    "audio_underrun_s": 1.1646319768950344,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-86145f420e42f837-a968bdfa total=5.27s preprocess=0.00s engine=5.27s stages=[0:0.74s,1:5.23s,2:5.27s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2C/cold",
+    "request_id": "chatcmpl-bdb3242636860b14",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "9fe83fc2742b299244c0b7a59e569e10bbe970affe10a041666e6f00c4b3ef06",
+    "audio_ttfp_s": 0.159360870718956,
+    "audio_underrun_s": 0.5043644049763679,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-bdb3242636860b14-a2751de7 total=4.15s preprocess=0.00s engine=4.15s stages=[0:0.51s,1:4.10s] transfers=[0->1=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2C/overlap-0",
+    "request_id": "chatcmpl-a217c9a9ec258218",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "46921e31c1ed0ad0d93970be34d9602b1795b4db1240723c6de5cd56525fdef8",
+    "audio_ttfp_s": 0.15706135192885995,
+    "audio_underrun_s": 1.3874184551276267,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a217c9a9ec258218-b3546f88 total=5.24s preprocess=0.00s engine=5.24s stages=[0:0.68s,1:5.20s] transfers=[0->1=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2C/overlap-1",
+    "request_id": "chatcmpl-98b10359e865c26f",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "abe60f33d7656da6fb34b702f46804e816d745c79d1b57e4ec446c7d361d82bd",
+    "wire_sha256": "839e2e2234c4cade0cc9449fd07e51e59fd9de29ceb312118c21423bbfe3d91f",
+    "audio_ttfp_s": 0.5149438143707812,
+    "audio_underrun_s": 1.226220936663449,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-98b10359e865c26f-9b77c3a7 total=5.48s preprocess=0.00s engine=5.48s stages=[0:0.72s,1:5.39s] transfers=[0->1=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2C/overlap-2",
+    "request_id": "chatcmpl-8616bcffa1db28c2",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "97bfb544c967d8e445a4087c48925894a9d741c155b7336c5d800f5f01553c82",
+    "wire_sha256": "05cf1d7aa7d81a790bb0f83f1982da19e9ee48c9367db7ebb6a455a5d1b71dd9",
+    "audio_ttfp_s": 0.582953202072531,
+    "audio_underrun_s": 1.2122968413494528,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-8616bcffa1db28c2-88e9d650 total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.72s,1:5.39s,2:5.48s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2C/overlap-3",
+    "request_id": "chatcmpl-b4b88a09da713d0d",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "78c88fcafc80670420381d5caa3f526f936fb41884b7c931d0c95b77401bb9df",
+    "wire_sha256": "469ea2fe3c6a0280047bde24f1dcba8c3edf2ff6d707d027769a6aaf81e54c92",
+    "audio_ttfp_s": 0.5833896631374955,
+    "audio_underrun_s": 1.2136157747916878,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b4b88a09da713d0d-8c5b1a19 total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.72s,1:5.39s,2:5.48s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2B/cold",
+    "request_id": "chatcmpl-9fc32eb34b45989a",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "63c1a6d2133753fecff4fac9a365a0124eaf0e1f46bb48e66db25c8707bcf023",
+    "audio_ttfp_s": 0.1522644478827715,
+    "audio_underrun_s": 0.613188347928226,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-9fc32eb34b45989a-a11b4ff2 total=4.28s preprocess=0.00s engine=4.28s stages=[0:0.54s,1:4.24s] transfers=[0->1=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2B/overlap-0",
+    "request_id": "chatcmpl-a8577618086646db",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "ca373ceabeb4b0765cc6d056c7be3f5af025b132cc34f991d03d2e4517b56261",
+    "audio_ttfp_s": 0.1626448631286621,
+    "audio_underrun_s": 1.384305147137493,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-a8577618086646db-b3c78fa6 total=5.28s preprocess=0.00s engine=5.28s stages=[0:0.58s,1:5.23s,2:5.28s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2B/overlap-1",
+    "request_id": "chatcmpl-8333b1f5dd9c472a",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "4531976e802d5162807162fa6d97c0f8d52c4cd901133803b8d7b103dcc6b5ae",
+    "wire_sha256": "e228a9373d19413d8910425db998a9ace2d29d640fad0acaf54c87aac7c55d2b",
+    "audio_ttfp_s": 0.4445787691511214,
+    "audio_underrun_s": 1.2383121099881829,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-8333b1f5dd9c472a-8565261a total=5.41s preprocess=0.00s engine=5.40s stages=[0:0.61s,1:5.36s,2:5.41s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2B/overlap-2",
+    "request_id": "chatcmpl-b75c40dea9d76cbc",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "2c39745248820655c9b5c03aed09862e35741bd94f8704ecc43f93ae5815e3b8",
+    "wire_sha256": "64fcd393d1bed29105b99006cbaccfd9acc974ad917a39a6f9dc2a50a922c6a7",
+    "audio_ttfp_s": 0.4457631087861955,
+    "audio_underrun_s": 1.2943465948663653,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b75c40dea9d76cbc-bc12f4bc total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.61s,1:5.36s,2:5.49s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2B/overlap-3",
+    "request_id": "chatcmpl-b7d5d94114bb66a0",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "2c39745248820655c9b5c03aed09862e35741bd94f8704ecc43f93ae5815e3b8",
+    "wire_sha256": "6c9f8f02c4773e48aba01673468164c3454327d42fc172379b98cb0e2a416738",
+    "audio_ttfp_s": 0.44478402426466346,
+    "audio_underrun_s": 1.2926280709542335,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b7d5d94114bb66a0-85d164fd total=5.49s preprocess=0.00s engine=5.49s stages=[0:0.61s,1:5.36s,2:5.49s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2D/cold",
+    "request_id": "chatcmpl-bd2064d2bb6d9626",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "ae01ea94d0f357f6d4b0d0fe9929a76e9718bd8c7f3ba5a8d67ebea05322807a",
+    "audio_ttfp_s": 0.15744934929534793,
+    "audio_underrun_s": 0.5505362368747592,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-bd2064d2bb6d9626-a66f18a0 total=4.20s preprocess=0.00s engine=4.20s stages=[0:0.53s,1:4.16s,2:4.20s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2D/overlap-0",
+    "request_id": "chatcmpl-85b088ce8f62bac5",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "fa8bb78622c81f900f4653b18a7c9d63b31a5d68b4d33e0d3a84bf38a51fed2d",
+    "audio_ttfp_s": 0.16724433796480298,
+    "audio_underrun_s": 1.2940666360408069,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-85b088ce8f62bac5-b52ad165 total=5.14s preprocess=0.00s engine=5.14s stages=[0:0.69s,1:5.10s,2:5.14s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2D/overlap-1",
+    "request_id": "chatcmpl-91ace82cbb7db5d6",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "d41b28657b0424f4e76e67fa8a0084e0a3bda01c9bf93264ad62f3bcaacf37a0",
+    "wire_sha256": "d2f26dccace7759f91a8852fffac44057c0dbb36cf19474333e4265a514eb81e",
+    "audio_ttfp_s": 0.531315241008997,
+    "audio_underrun_s": 1.1301068828068674,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-91ace82cbb7db5d6-b5ad97e2 total=5.38s preprocess=0.00s engine=5.38s stages=[0:0.73s,1:5.28s,2:5.38s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2D/overlap-2",
+    "request_id": "chatcmpl-b8a8b65c732a6fbc",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "3f7bfdd7086cc19da01a138d1506d369c48e5cb4117b6e89511ac73cb8847f7d",
+    "wire_sha256": "bfaf82f1447a1e48d8feada23b8869653c6f623ee1616c9f3a4e0c53397d2f8e",
+    "audio_ttfp_s": 0.531900956761092,
+    "audio_underrun_s": 1.1837014799565078,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b8a8b65c732a6fbc-9422499f total=5.39s preprocess=0.00s engine=5.39s stages=[0:0.73s,1:5.28s,2:5.38s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2D/overlap-3",
+    "request_id": "chatcmpl-99fadb1b149f1fb6",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "3f7bfdd7086cc19da01a138d1506d369c48e5cb4117b6e89511ac73cb8847f7d",
+    "wire_sha256": "7a6318c38af6d3f9b49e7e463b77cb2c138a31ffa003473a47c3529ac3f1bc54",
+    "audio_ttfp_s": 0.5405306653119624,
+    "audio_underrun_s": 1.1766631618700922,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-99fadb1b149f1fb6-8729fc64 total=5.39s preprocess=0.00s engine=5.39s stages=[0:0.73s,1:5.28s,2:5.38s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2A/cold",
+    "request_id": "chatcmpl-8dffd0a297871a3a",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "dd45804d494f1cd7f41154d20daf8db9c4f6f6d2565b7e50416b5bf4216483e0",
+    "audio_ttfp_s": 0.2405336140654981,
+    "audio_underrun_s": 0.5564149452000856,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-8dffd0a297871a3a-adb9295f total=4.27s preprocess=0.00s engine=4.27s stages=[0:1.31s,1:4.22s,2:4.27s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2A/overlap-0",
+    "request_id": "chatcmpl-b32a2d93fa391507",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "153e6730e659a101061a26021a0b8db954e3ebc64bf793de66976f9d7fe1da09",
+    "wire_sha256": "94d29d837270ea70c6a94755b7bda1225828c8856988a9b20a0054398b9e58cd",
+    "audio_ttfp_s": 0.24899480864405632,
+    "audio_underrun_s": 1.4582328453287483,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b32a2d93fa391507-a6a8a558 total=5.42s preprocess=0.00s engine=5.42s stages=[0:1.41s,1:5.38s,2:5.42s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2A/overlap-1",
+    "request_id": "chatcmpl-8761f4709c7301df",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "9b495e926abeeb852db765a709f2b0acaf3f3fdf545a1dfbe433acf92ee4672d",
+    "wire_sha256": "dae10006548e6de2ccf3e5e088fb336f33f755d9dfa93d9fefeef4bb153aafb1",
+    "audio_ttfp_s": 0.6327510992996395,
+    "audio_underrun_s": 1.327607279792428,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-8761f4709c7301df-899ad599 total=5.66s preprocess=0.00s engine=5.66s stages=[0:1.49s,1:5.57s,2:5.66s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2A/overlap-2",
+    "request_id": "chatcmpl-b2e2ae85429303c9",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "9b495e926abeeb852db765a709f2b0acaf3f3fdf545a1dfbe433acf92ee4672d",
+    "wire_sha256": "bb558223dc0238bcd5fcfd596bddbe741a091a78e44734bcc2adc893730f7329",
+    "audio_ttfp_s": 0.6438716412521899,
+    "audio_underrun_s": 1.3181030286103488,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b2e2ae85429303c9-a1be2876 total=5.67s preprocess=0.00s engine=5.67s stages=[0:1.49s,1:5.57s,2:5.66s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  },
+  {
+    "files": "matrix/streams/2A/overlap-3",
+    "request_id": "chatcmpl-b3f1091ba0ef4505",
+    "packets": 7,
+    "done": true,
+    "pcm_sha256": "897a886b002217cbd618c19932df56af72f09351681575607fdf98482d1ac71d",
+    "wire_sha256": "03faca53590d758fbbe5f999b407b16c2abdb5453b1acc8173278da167504ddd",
+    "audio_ttfp_s": 0.6310059237293899,
+    "audio_underrun_s": 1.2739007772505284,
+    "audio_continuity_ok": false,
+    "omni_timing": [
+      "req=chatcmpl-b3f1091ba0ef4505-a82e08a6 total=5.70s preprocess=0.00s engine=5.70s stages=[0:1.49s,1:5.57s,2:5.70s] transfers=[0->1=0.00ms,1->2=0.00ms]"
+    ]
+  }
+]
