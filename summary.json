@@ -1,0 +1,92 @@
+{
+  "control": {
+    "mean_tpot_ms": 74.657,
+    "p99_tpot_ms": 154.674,
+    "mean_ttft_ms": 3412.164,
+    "p99_ttft_ms": 24925.441,
+    "mean_e2el_ms": 10803.919,
+    "total_input_tokens": 114168,
+    "total_output_tokens": 10000,
+    "exact_text_matches_vs_base": 100,
+    "ttft_over_3s": 19,
+    "longest_itl_ms": 24463.68,
+    "request_latencies_s_ms": [
+      10803.92,
+      11090.78,
+      30527.77
+    ],
+    "stage_gen_time_ms": [
+      10470.14,
+      10918.25,
+      30098.06
+    ],
+    "vllm_prefill_ms": [
+      670.64,
+      225.13,
+      24484.99
+    ],
+    "vllm_decode_ms": [
+      7391.41,
+      4664.63,
+      29169.45
+    ],
+    "vllm_queued_ms": [
+      340.26,
+      17.91,
+      23686.74
+    ],
+    "warmup_seconds": [],
+    "hccl": [
+      "HCCL_OP_EXPANSION_MODE is not set, aicpuUnfold is [1], aivMode is [0], aicpuCacheEnable is [1]",
+      "HCCL_OP_EXPANSION_MODE is not set, aicpuUnfold is [1], aivMode is [0], aicpuCacheEnable is [1]"
+    ],
+    "commit": "cc2dd52ec34aeaacbaceaae0514ee25326a2b6ef",
+    "HCCL_OP_EXPANSION_MODE": "unset at launch",
+    "QWEN3_OMNI_NPU_AUDIO_WARMUP": "unset"
+  },
+  "prAiv": {
+    "mean_tpot_ms": 30.629,
+    "p99_tpot_ms": 55.208,
+    "mean_ttft_ms": 3473.149,
+    "p99_ttft_ms": 25537.141,
+    "mean_e2el_ms": 6506.13,
+    "total_input_tokens": 114168,
+    "total_output_tokens": 10000,
+    "exact_text_matches_vs_base": 13,
+    "ttft_over_3s": 19,
+    "longest_itl_ms": 25098.83,
+    "request_latencies_s_ms": [
+      6506.13,
+      3142.77,
+      30790.11
+    ],
+    "stage_gen_time_ms": [
+      6171.92,
+      2764.16,
+      30350.96
+    ],
+    "vllm_prefill_ms": [
+      640.04,
+      185.75,
+      25119.38
+    ],
+    "vllm_decode_ms": [
+      3032.82,
+      2561.77,
+      29514.84
+    ],
+    "vllm_queued_ms": [
+      324.35,
+      12.81,
+      24323.89
+    ],
+    "warmup_seconds": [],
+    "hccl": [
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]",
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]"
+    ],
+    "commit": "8a5b50267a144112cf60c83f9aebaf9029a46e6e",
+    "HCCL_OP_EXPANSION_MODE": "unset at launch",
+    "QWEN3_OMNI_NPU_AUDIO_WARMUP": "unset"
+  }
+}
