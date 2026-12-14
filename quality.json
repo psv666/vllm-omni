@@ -1,0 +1,16 @@
+{
+ "default": {
+  "wer_pct": 2.710318420052246,
+  "sim": 0.8210072446176234,
+  "count": 1088,
+  "passed": true,
+  "sha256": "80673b21fb329b00c50a7682f7e9ad6a8ae747287e7cfc59954560e457371bff"
+ },
+ "base": {
+  "wer_pct": 2.59140751070016,
+  "sim": 0.8210073925335618,
+  "count": 1088,
+  "passed": true,
+  "sha256": "8265c7a7c7e1803089fc1810f67b27a236ae77af1fc56f962fb0eec86720aba2"
+ }
+}

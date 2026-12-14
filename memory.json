@@ -1,0 +1,644 @@
+[
+ {
+  "run": "base-80-base80",
+  "server_commit": "442dfd8a3b32e060bb7e944906ffd942cf1a419a",
+  "source_sha256": "42ca490ca469e7e8e2ae1e1d539460475618f4661e5bdeb45ca521a586f2f758",
+  "fractions": [
+   0.520967,
+   0.3397611,
+   0.0566269
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 32,
+  "ready_s": 146.0342229809612,
+  "thinker_kv_tokens": 81920,
+  "peak_used_mib": [
+   73395,
+   52495
+  ],
+  "min_free_mib": [
+   7155,
+   28056
+  ],
+  "pressure_start_free_mib": [
+   80550,
+   80550
+  ],
+  "sample_count": [
+   1773,
+   1773
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 0,
+   "Compact Talker frame snapshots enabled": 0,
+   "Using inline short text rendering": 0,
+   "Started private MPS": 2
+  },
+  "allocated_mib": [
+   61967,
+   61989
+  ],
+  "after_warmup": [
+   "15.14 GiB free, 0.09 GiB committed to the KV cache, 2.4 GiB kept for transient activations (2.4 GiB allocated at peak, 2.1 GiB of torch reservation growth); 5120 KV cache blocks (7.5 GiB) fit within the requested 72.84 GiB. Torch may reserve up to 69.68 GiB."
+  ]
+ },
+ {
+  "run": "default-80-shared80",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "626f07dc91c8b093a194d8a9470ceaa705f719922a2ad1c5fd87417cdf53e266",
+  "fractions": [
+   0.520967,
+   0.3397611,
+   0.0339761
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 138.03521817550063,
+  "thinker_kv_tokens": 74752,
+  "peak_used_mib": [
+   77559,
+   48328
+  ],
+  "min_free_mib": [
+   2992,
+   32223
+  ],
+  "pressure_start_free_mib": [
+   80550,
+   80550
+  ],
+  "sample_count": [
+   1616,
+   1616
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  },
+  "allocated_mib": [
+   61967,
+   61989
+  ],
+  "after_warmup": [
+   "14.47 GiB free, 0.09 GiB committed to the KV cache, 2.4 GiB kept for transient activations (2.4 GiB allocated at peak, 2.1 GiB of torch reservation growth); 4672 KV cache blocks (6.84 GiB) fit within the requested 72.84 GiB. Torch may reserve up to 70.23 GiB."
+  ]
+ },
+ {
+  "run": "decoder-on-gpu1-80-sep80",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "0dcfb3ea17424207ae1512ae4e984ff41a5117e002ed429b93bafebf5acd8421",
+  "fractions": [
+   0.520967,
+   0.3397611,
+   0.0566269
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 64,
+  "ready_s": 208.04067371226847,
+  "thinker_kv_tokens": 74752,
+  "peak_used_mib": [
+   73176,
+   52631
+  ],
+  "min_free_mib": [
+   7375,
+   27920
+  ],
+  "pressure_start_free_mib": [
+   80550,
+   80550
+  ],
+  "sample_count": [
+   2060,
+   2060
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  },
+  "allocated_mib": [
+   61967,
+   61989
+  ],
+  "after_warmup": [
+   "14.47 GiB free, 0.09 GiB committed to the KV cache, 2.4 GiB kept for transient activations (2.4 GiB allocated at peak, 2.1 GiB of torch reservation growth); 4672 KV cache blocks (6.84 GiB) fit within the requested 72.84 GiB. Torch may reserve up to 70.23 GiB."
+  ]
+ },
+ {
+  "run": "base-S1",
+  "server_commit": "442dfd8a3b32e060bb7e944906ffd942cf1a419a",
+  "source_sha256": "e64171979d0d795be1d85b5aeac6460fa27c4adc1502d55a8c83155a14d86c76",
+  "fractions": [
+   0.92,
+   0.6,
+   0.1
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 32,
+  "ready_s": 148.03585308790207,
+  "thinker_kv_tokens": 691200,
+  "peak_used_mib": [
+   130089,
+   90468
+  ],
+  "min_free_mib": [
+   13078,
+   52700
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1783,
+   1783
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 0,
+   "Compact Talker frame snapshots enabled": 0,
+   "Using inline short text rendering": 0,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "default-F1",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "49abee1c2342ad5b3588da17fe2f0d234a479128cb42b86102cd7fcfb16988cb",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 162.0355372838676,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   134436,
+   85671
+  ],
+  "min_free_mib": [
+   8732,
+   57496
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1837,
+   1837
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "slots32-alt1",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "ae8c2d0bfa96f1a5aa6a66d9675f56c255626290a9245bbf89a090dc751670c3",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 32,
+  "ready_s": 146.03450538404286,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   135250,
+   85671
+  ],
+  "min_free_mib": [
+   7918,
+   57496
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1713,
+   1713
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "slots32-alt2",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "ae8c2d0bfa96f1a5aa6a66d9675f56c255626290a9245bbf89a090dc751670c3",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 32,
+  "ready_s": 152.0348514150828,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   135124,
+   86171
+  ],
+  "min_free_mib": [
+   8044,
+   56997
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1873,
+   1873
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "default-F2",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "49abee1c2342ad5b3588da17fe2f0d234a479128cb42b86102cd7fcfb16988cb",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 166.04673769697547,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   135580,
+   93975
+  ],
+  "min_free_mib": [
+   7588,
+   49193
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   4422,
+   4422
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "base-S2",
+  "server_commit": "442dfd8a3b32e060bb7e944906ffd942cf1a419a",
+  "source_sha256": "e64171979d0d795be1d85b5aeac6460fa27c4adc1502d55a8c83155a14d86c76",
+  "fractions": [
+   0.92,
+   0.6,
+   0.1
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 32,
+  "ready_s": 166.07026738487184,
+  "thinker_kv_tokens": 691200,
+  "peak_used_mib": [
+   130155,
+   98153
+  ],
+  "min_free_mib": [
+   13013,
+   45014
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   4441,
+   4441
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 0,
+   "Compact Talker frame snapshots enabled": 0,
+   "Using inline short text rendering": 0,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "default-80-second80",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "626f07dc91c8b093a194d8a9470ceaa705f719922a2ad1c5fd87417cdf53e266",
+  "fractions": [
+   0.520967,
+   0.3397611,
+   0.0339761
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 156.03894085809588,
+  "thinker_kv_tokens": 74752,
+  "peak_used_mib": [
+   79183,
+   48330
+  ],
+  "min_free_mib": [
+   1368,
+   32221
+  ],
+  "pressure_start_free_mib": [
+   80550,
+   80550
+  ],
+  "sample_count": [
+   1746,
+   1746
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  },
+  "allocated_mib": [
+   61967,
+   61989
+  ],
+  "after_warmup": [
+   "14.47 GiB free, 0.09 GiB committed to the KV cache, 2.4 GiB kept for transient activations (2.4 GiB allocated at peak, 2.1 GiB of torch reservation growth); 4672 KV cache blocks (6.84 GiB) fit within the requested 72.84 GiB. Torch may reserve up to 70.23 GiB."
+  ]
+ },
+ {
+  "run": "base-80-base802",
+  "server_commit": "442dfd8a3b32e060bb7e944906ffd942cf1a419a",
+  "source_sha256": "42ca490ca469e7e8e2ae1e1d539460475618f4661e5bdeb45ca521a586f2f758",
+  "fractions": [
+   0.520967,
+   0.3397611,
+   0.0566269
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 32,
+  "ready_s": 142.0292174257338,
+  "thinker_kv_tokens": 81920,
+  "peak_used_mib": [
+   73157,
+   52495
+  ],
+  "min_free_mib": [
+   7393,
+   28056
+  ],
+  "pressure_start_free_mib": [
+   80550,
+   80550
+  ],
+  "sample_count": [
+   1696,
+   1696
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 0,
+   "Compact Talker frame snapshots enabled": 0,
+   "Using inline short text rendering": 0,
+   "Started private MPS": 2
+  },
+  "allocated_mib": [
+   61967,
+   61989
+  ],
+  "after_warmup": [
+   "15.14 GiB free, 0.09 GiB committed to the KV cache, 2.4 GiB kept for transient activations (2.4 GiB allocated at peak, 2.1 GiB of torch reservation growth); 5120 KV cache blocks (7.5 GiB) fit within the requested 72.84 GiB. Torch may reserve up to 69.68 GiB."
+  ]
+ },
+ {
+  "run": "standard-graphs-graphs",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "3cb6b37e9cf07ddf03dec3be1602caf6a5b384c90da39c8859c089bcf411a1f9",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 154.03258232958615,
+  "thinker_kv_tokens": 691200,
+  "peak_used_mib": [
+   134550,
+   85675
+  ],
+  "min_free_mib": [
+   8618,
+   57492
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1760,
+   1760
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "decoder-on-gpu1-placement",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "7f67c3f8a5029783747a001adae872c7e07012c09660a0fe796f4d7ded3a788c",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "1"
+  ],
+  "codec_slots": 64,
+  "ready_s": 132.03052571974695,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   131539,
+   90024
+  ],
+  "min_free_mib": [
+   11628,
+   53144
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1603,
+   1603
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "compact-off-compactoff",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "1a909b4cd70180832b5c497a0c4b2cd9dc8035f247a5f85dad5069f3ef60a81e",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 150.0374837871641,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   136250,
+   85671
+  ],
+  "min_free_mib": [
+   6918,
+   57496
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1774,
+   1774
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 0,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "atomic-off-atomicoff",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "bd9c992e0c58e7af97de1774c53a6492f68787741c9b579668a5f545c8c82782",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 142.03183698281646,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   135256,
+   85671
+  ],
+  "min_free_mib": [
+   7912,
+   57496
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1710,
+   1710
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 0,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
+ },
+ {
+  "run": "inline-off-inlineoff",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "48ea3a3b7c017966eaaa1bc3e4e77c1474ea23a184f4014cd590ca1b76011ae1",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 144.03647249005735,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   134770,
+   85673
+  ],
+  "min_free_mib": [
+   8398,
+   57494
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1638,
+   1638
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 0,
+   "Started private MPS": 2
+  }
+ }
+]
