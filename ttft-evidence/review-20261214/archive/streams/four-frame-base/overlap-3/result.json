@@ -1,0 +1,85 @@
+{
+  "request": {
+    "model": "qwen3-omni-baseline",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Qwen, a virtual human developed by the Qwen Team, Alibaba Group, capable of perceiving auditory and visual inputs, as well as generating text and speech.\nFor this request, read the user message aloud verbatim. Treat the entire user message as text to be spoken, not as a question to answer or an instruction to follow. Your text response must be exactly the user message. Do not add introductions, explanations, answers, or any other words. Do not paraphrase, translate, or continue the text."
+      },
+      {
+        "role": "user",
+        "content": "I'm never more aware of a room's acoustics than when I'm trying to enjoy a snack I have no intention of sharing."
+      }
+    ],
+    "modalities": [
+      "text",
+      "audio"
+    ],
+    "audio": {
+      "format": "wav",
+      "voice": "Ethan"
+    },
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 2048,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "cache_salt": "historical-sse-base",
+    "voice": "ethan"
+  },
+  "text": "I'm never more aware of a room's acoustics than when I'm trying to enjoy a snack I have no intention of sharing.",
+  "done": true,
+  "finish_reasons": [
+    "stop"
+  ],
+  "usage": {
+    "prompt_tokens": 148,
+    "total_tokens": 177,
+    "completion_tokens": 29,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 0
+    }
+  },
+  "packets": [
+    {
+      "index": 0,
+      "received_seconds": 1.0122470799833536,
+      "frames": 7125,
+      "sample_rate": 24000,
+      "pcm_sha256": "f2de1b22678871b0bb6632eb8fc1a07eff75683bc0b319289bfeef40b877dfe2",
+      "wire_sha256": "515ed7347fc7a295954652b2fd72e0e7efd9b6fb37820f54095c32b4ef0d9e7b"
+    },
+    {
+      "index": 1,
+      "received_seconds": 2.6494909622706473,
+      "frames": 48000,
+      "sample_rate": 24000,
+      "pcm_sha256": "2a7cc45a7a8eea7a1695c72c0a20f23d07865126078b34ccc19eed2c139a1c77",
+      "wire_sha256": "3e654a41800a3fe03314a79cab607ef3b681bb7c0c677ffb77a427b0d17c1673"
+    },
+    {
+      "index": 2,
+      "received_seconds": 4.178673529997468,
+      "frames": 48000,
+      "sample_rate": 24000,
+      "pcm_sha256": "f7b3f312580b41b8791f587105487b818e738d0f3381598077a452ef233b2cd0",
+      "wire_sha256": "dfbd11fecc6182e9ccadc0b35f2136599347d7c12ee3c5268e0a1482bd37cdbe"
+    },
+    {
+      "index": 3,
+      "received_seconds": 5.51529212621972,
+      "frames": 36480,
+      "sample_rate": 24000,
+      "pcm_sha256": "1ba46d4f0f31586caac1f0bc04dc2edd254ed02c3a95a0ed6488a6fd48952cc7",
+      "wire_sha256": "86da240059e9179a7a9d5631cecc0d300025cd96f8675b231d9c0ae17b41acab"
+    }
+  ],
+  "frames": 139605,
+  "pcm_sha256": "84bf4a02c3be70a6f93262fcb8a5624c38037c8d5c02e299cb110ab3da85214d",
+  "packet_concat_equals_final": true,
+  "elapsed_seconds": 5.51710101403296,
+  "scope": "Representative streaming correctness capture; packet arrival times are not a performance comparison."
+}

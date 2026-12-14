@@ -1,0 +1,62 @@
+[
+  {
+    "hook": "check-yaml",
+    "code": 0
+  },
+  {
+    "hook": "debug-statements",
+    "code": 0
+  },
+  {
+    "hook": "end-of-file-fixer",
+    "code": 0
+  },
+  {
+    "hook": "mixed-line-ending",
+    "code": 0
+  },
+  {
+    "hook": "trailing-whitespace",
+    "code": 0
+  },
+  {
+    "hook": "ruff-check",
+    "code": 0
+  },
+  {
+    "hook": "ruff-format",
+    "code": 0
+  },
+  {
+    "hook": "typos",
+    "code": 0
+  },
+  {
+    "hook": "check-mark",
+    "code": 0
+  },
+  {
+    "hook": "check-spdx-header",
+    "code": 0
+  },
+  {
+    "hook": "check-forbidden-imports",
+    "code": 0
+  },
+  {
+    "hook": "check-torch-cuda-call",
+    "code": 0
+  },
+  {
+    "hook": "check-tts-adapter-migration",
+    "code": 0
+  },
+  {
+    "hook": "mypy-3.10",
+    "code": 0
+  },
+  {
+    "hook": "markdownlint-cli2@0.23.2",
+    "code": 0
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "head": "c39caa994083cade8fab3a56849ff8ee76c8f64d",
+  "dtype": "bfloat16",
+  "device": "Ascend910B1",
+  "copy_stream": "torch_npu.npu.streams.Stream",
+  "checks": {
+    "miss_after_buffer_overwrite_hidden_matches_eager": true,
+    "miss_after_buffer_overwrite_multimodal_matches_eager": true,
+    "shared_prefix_hit_after_buffer_reuse_hidden_matches_eager": true,
+    "shared_prefix_hit_after_buffer_reuse_multimodal_matches_eager": true,
+    "staging_reuse_1_hidden_matches_eager": true,
+    "staging_reuse_1_multimodal_matches_eager": true,
+    "staging_reuse_2_hidden_matches_eager": true,
+    "staging_reuse_2_multimodal_matches_eager": true,
+    "staging_reuse_4_hidden_matches_eager": true,
+    "staging_reuse_4_multimodal_matches_eager": true,
+    "staging_reuse_5_hidden_matches_eager": true,
+    "staging_reuse_5_multimodal_matches_eager": true,
+    "staging_reuse_7_hidden_matches_eager": true,
+    "staging_reuse_7_multimodal_matches_eager": true,
+    "staging_reuse_8_hidden_matches_eager": true,
+    "staging_reuse_8_multimodal_matches_eager": true,
+    "staging_reuse_10_hidden_matches_eager": true,
+    "staging_reuse_10_multimodal_matches_eager": true,
+    "staging_reuse_11_hidden_matches_eager": true,
+    "staging_reuse_11_multimodal_matches_eager": true,
+    "twelve_staging_reuses_including_four_discards": true,
+    "clean_shutdown": true
+  },
+  "started_at": "2026-12-14T10:25:05+0800",
+  "finished_at": "2026-12-14T10:25:06+0800",
+  "source_hashes": {
+    "vllm_omni/core/prefix_cache/manager.py": "c115b2149dc7891e7a9d58d001f0dadd15a9c4272592685b8dc8f060e6a425ce",
+    "vllm_omni/core/prefix_cache/controller.py": "f73f697d9723af15f77b97078b3cea04f71ed754ca625b36d1fc7a31f8279705"
+  }
+}

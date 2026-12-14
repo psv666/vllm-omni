@@ -1,0 +1,3717 @@
+{
+  "tests": 927,
+  "failures": 0,
+  "skipped": 0,
+  "errors": 0,
+  "seconds": 67.92,
+  "cases": [
+    {
+      "node": "tests.config.test_config_factory.TestStageType::test_stage_type_values",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageType::test_stage_type_from_string",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_minimal_config",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_full_config",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_basic",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_duplex_session_mode",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_with_runtime_overrides",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_max_batch_size_deprecation",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_max_num_seqs_in_engine_args",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_dict_override_deep_merges_yaml_dict",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_diffusion_parallel_overrides_replace_nested_values",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_diffusion_parallel_overrides_create_parallel_config",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_diffusion_parallel_degree_overrides_recompute_sequence_parallel_size",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_diffusion_parallel_allgather_override_recomputes_sequence_parallel_size",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_diffusion_parallel_explicit_sequence_parallel_size_is_preserved",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfig::test_to_omegaconf_llm_parallel_overrides_remain_top_level",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_diffusion_no_yaml",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_video_diffusion_output_type[MiniMaxH3Pipeline]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_video_diffusion_output_type[WanPipeline]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_video_diffusion_output_type[LTX2Pipeline]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_video_diffusion_output_type[Cosmos3OmniDiffusersPipeline]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_default_diffusion_with_parallel_config",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_per_stage_override_precedence",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_cli_override_forwards_engine_registered_args",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_cli_override_excludes_internal_keys",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageConfigFactory::test_per_stage_override_excludes_internal_keys",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageResolutionHelpers::test_build_stage_runtime_overrides_warns_when_stage_key_is_internal",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageResolutionHelpers::test_build_stage_runtime_overrides_can_suppress_internal_key_warnings",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageResolutionHelpers::test_build_stage_runtime_overrides_ignores_other_stage_and_internal_keys[global-first]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStageResolutionHelpers::test_build_stage_runtime_overrides_ignores_other_stage_and_internal_keys[stage-first]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_pipeline_discovery_keeps_revision_configs_separate",
+      "seconds": 0.053
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_pipeline_discovery_reads_pinned_fallback_metadata[config.json-metadata0-qwen3_tts]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_pipeline_discovery_reads_pinned_fallback_metadata[model_index.json-metadata1-glm_image]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registry_has_known_models",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[False-None-0-True-False]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-None-141-True-False]",
+      "seconds": 0.023
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-8-141-True-False]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-9-80-True-False]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-10-180-True-False]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-9-141-False-False]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_cosyvoice3_device_default_and_explicit_overrides[True-9-141-True-True]",
+      "seconds": 0.05
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registry_resolver_qwen3_omni_all_stages",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registry_resolver_qwen3_omni_thinker_only",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registry_qwen3_omni_thinker_only_key_is_static",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[abot_world]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ace_music_v1_flash]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[alpamayo2_edge]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[alpamayo2_super]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[arktts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[audex_s2s]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[audex_thinker_only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[audex_tta]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[audex_tts0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[auk]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[aura_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[aura_omni_judged]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[bagel]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[bagel_single_stage]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[bagel_think]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[bailing_moe_v3_audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[bailing_moe_v3_audio_thinker_only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[breeze]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[causvid_wan]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[chatterbox]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[chatterbox_turbo]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[confucius4_tts0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[confucius4_tts1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[cosmos3_nano_sim_auto]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[cosmos3_nano_sim_bimanual]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[cosmos3_omni_deploy]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[cosmos3_policy]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[covo_audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[dreamzero]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[fish_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[fish_qwen3_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[gepard]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[glm_image]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[glm_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[Gr00tN1d7]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[haru]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[higgs_audio_v2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[higgs_multimodal_qwen3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[hunyuan_image3_ar]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[hunyuan_image3_dit]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[hunyuan_image_3_moe]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[hunyuan_video_15]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[indextts2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[indextts2_5]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[joyai_vl_interaction]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[joyai_vl_interaction_asr]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[kimi_audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lance]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lfm3_audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lfm3_audio_text]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lfm3_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lfm3_omni_text]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[lingbot_world]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming3_tts0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[magenta_realtime_3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[mammoth_moda2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[mammoth_moda2_ar]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[mimo_audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming3_audio_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming3_tts1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_flash_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_flash_omni_image]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_flash_omni_thinker_only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_flash_omni_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_image]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[ming_tts_moe]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[minicpmo_4_5]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[minicpmo_4_5_thinker_only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[minimax_h3_disaggregated]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[minimax_h3_disaggregated_decode]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[minimax_music3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[miso_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[moss_image]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[moss_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[moss_tts_local]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[moss_tts_nano]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[moss_tts_realtime]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[motubrain2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[audex_tts1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[nemotron_voicechat0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[nemotron_voicechat1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[omnivoice]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[personaplex]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[physis_h3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[physis_ltx]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[physis_wan]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[pi0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[pi05]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen2_5_omni0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen2_5_omni1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen2_5_omni_thinker_only]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen3_omni_moe_resumable]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen3_omni_moe_thinker_only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen3_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[qwen3_tts_fused]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[realtime_venus_omni]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[sage_interaction]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[step_audio_2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[step_audio_2_asr]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[taomate_h3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[vibevoice]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[voxcpm2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[voxtral_tts]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[wan2_2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[wan2_2_eg]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[wan2_2_egd]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[wan2_2_ti2v]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registered_default_deploy_config_exists[yue2]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[Gr00tN1d7.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[abot_world_iris_stepwise.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[abot_world_stepwise.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ace_music_flash.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ace_music_flash_2gpu.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ace_music_flash_2gpu_2s1.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[alpamayo2_edge.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[alpamayo2_super.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_s2s.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_s2s_30b.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_thinker_only.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_thinker_only_30b.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_tta.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_tta_30b.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_tts.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audex_tts_30b.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[audio8_tts.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[auk.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[aura_omni.yaml]",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[aura_omni_judged.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[aura_omni_judged_laya.yaml]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[aura_omni_v2.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[aura_omni_v2_2gpu.yaml]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[bagel.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[bagel_single_stage.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[bagel_think.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[breeze_tts.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[breeze_tts_2.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[breeze_tts_2_throughput.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[breeze_tts_throughput.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[causvid_wan_latest_kv.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[causvid_wan_self_forcing.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[chatterbox.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[chatterbox_turbo.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[confucius4_tts.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosmos3_nano_sim_auto.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosmos3_nano_sim_bimanual.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosmos3_nano_sim_bimanual_windowed.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosmos3_omni.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosmos3_policy_droid.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3_full_response.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3_full_response_high_concurrency.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3_full_response_high_concurrency_standard.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3_packed_streaming.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[cosyvoice3_packed_streaming_optimized_standard.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[covo_audio.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[dreamzero.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[dreamzero_tp1_cfg2.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[fish_omni.yaml]",
+      "seconds": 0.028
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[fish_qwen3_omni.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[fish_qwen3_omni_2gpu.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[fish_qwen3_omni_high_concurrency_dual_gpu.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[fish_qwen3_omni_high_concurrency_single_gpu.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[gepard.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[glm_image.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[glm_tts.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[haru.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[haru_122b.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[haru_122b_nvfp4.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[higgs_audio_v2.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[higgs_multimodal_qwen3.yaml]",
+      "seconds": 0.03
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[higgs_multimodal_qwen3_h200.yaml]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[higgs_multimodal_qwen3_high_throughput.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[higgs_multimodal_qwen3_low_latency.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan-image-3-mooncakeconnector.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan-image-3-weight-sharing.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan_image3_ar.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan_image3_dit.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan_image_3_moe.yaml]",
+      "seconds": 0.023
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hunyuan_video_15.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hy_nomas.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hy_nomas_ar.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[hy_nomas_ar_recent.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[indextts2.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[indextts2_5.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[indextts2_low_latency.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[joyai_vl_interaction.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[joyai_vl_interaction_asr.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[joyai_vl_interaction_asr_duplex.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[joyai_vl_interaction_duplex.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[kimi_audio.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[kimi_audio_async_chunk.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lance.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lfm3_audio.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lfm3_audio_text.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lfm3_omni.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lfm3_omni_text.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[lingbot_world_v2_stepwise.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[magenta_realtime_3.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mammoth_moda2.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mammoth_moda2_ar.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mammoth_moda2_ar_graph_full.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mammoth_moda2_fp8_kv.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mammoth_moda2_step.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mimo_audio.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[mimo_audio_5090d.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_flash.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_flash_asr.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_flash_thinker_only.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_tiny.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_tiny_asr.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_tiny_thinker_only.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_tts.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_audio_tts_batched.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming3_tts.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_flash_omni.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_flash_omni_image.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_flash_omni_thinker_only.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_flash_omni_tts.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_image.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_tts.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[ming_tts_moe.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5.yaml]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_2device.yaml]",
+      "seconds": 0.061
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_2device_turn.yaml]",
+      "seconds": 0.063
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_3gpu.yaml]",
+      "seconds": 0.048
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_3gpu_stage1_replicas.yaml]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_4gpu_stage1_replicas.yaml]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_8x4090.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_8x4090_stage1_replicas.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_duplex_h200.yaml]",
+      "seconds": 0.048
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_duplex_thinker_only.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_live.yaml]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minicpmo_4_5_turn.yaml]",
+      "seconds": 0.051
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated_16card_agkv2.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated_decode.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated_nixl.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated_turbo.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_h3_disaggregated_turbo_nixl.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_music3.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[minimax_music3_2gpu.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[miso_tts.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_image.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_sound_effect.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_80gb.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_local.yaml]",
+      "seconds": 0.024
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_local_2npu.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_local_3npu.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_nano.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_tts_realtime.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_ttsd.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[moss_voice_generator.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[motubrain2-astribot-2gpu.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[motubrain2-astribot.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[motubrain2.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[nemotron_labs_voicechat.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[nemotron_labs_voicechat_duplex.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[nemotron_labs_voicechat_streaming.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[omnivoice.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[personaplex.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[personaplex_live.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[personaplex_rtx5080_16gb.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[phonon.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[physis_h3.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[physis_ltx.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[physis_wan.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[pi0.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[pi05.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[praxis1.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[praxis1_yam.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen2_5_omni.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_omni_duplex.yaml]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_omni_moe.yaml]",
+      "seconds": 0.038
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_omni_moe_h200.yaml]",
+      "seconds": 0.044
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_omni_moe_mori_intranode.yaml]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_omni_moe_thinking.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_forced_aligner.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_fused_single_gpu.yaml]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_high_concurrency_b2.yaml]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_high_concurrency_b4.yaml]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[qwen3_tts_high_concurrency_single_gpu.yaml]",
+      "seconds": 0.041
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[realtime_venus_omni.yaml]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[realtime_venus_omni_turn.yaml]",
+      "seconds": 0.056
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[sage_interaction.yaml]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[sage_interaction_turn.yaml]",
+      "seconds": 0.057
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[step_audio2_ci.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[step_audio_2.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[step_audio_2_asr.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[step_audio_2_async_chunk.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[step_audio_2_base.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[taomate_h3_usp2_realtime.yaml]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[taomate_h3_usp4_full_request.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[taomate_h3_usp4_realtime.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[vibevoice.yaml]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[vidu_s3_mini_realtime.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[vidu_s3_pro_realtime.yaml]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[voxcpm2.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[voxtral_tts.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2_eg.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2_eg_nixl.yaml]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2_egd.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2_egd_nixl.yaml]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[wan2_2_ti2v.yaml]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_explicit_deploy_pipeline_is_registered[yue2.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_registry_returns_none_for_unknown",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineDiscovery::test_pipeline_config_supports_hf_architectures",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index0-cosmos3_nano_sim_auto-hf-config]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index0-cosmos3_nano_sim_auto-raw-json]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index1-cosmos3_omni-hf-config]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index1-cosmos3_omni-raw-json]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index2-cosmos3_omni-hf-config]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index2-cosmos3_omni-raw-json]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index3-cosmos3_omni-hf-config]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index3-cosmos3_omni-raw-json]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index4-cosmos3_omni-hf-config]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-model_index4-cosmos3_omni-raw-json]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-None-cosmos3_omni-hf-config]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[cosmos3_omni-None-cosmos3_omni-raw-json]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[step_audio_2-model_index6-step_audio_2-hf-config]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_model_index_complements_unregistered_root_type[step_audio_2-model_index6-step_audio_2-raw-json]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[1-hf-config]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[1-raw-json]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[2-hf-config]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[2-raw-json]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[4-hf-config]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestModelIndexDiscovery::test_sim_auto_discovery_loads_default_backend_and_honors_explicit_deploy[4-raw-json]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3PolicyPipeline::test_registered_without_capturing_base_cosmos3_checkpoints",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3PolicyPipeline::test_droid_deploy_yaml_carries_policy_server_config",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3PolicyPipeline::test_no_guardrails_cli_flag_keeps_policy_server_config",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline::test_registered_without_auto_capturing_cosmos3_omni",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline::test_deploy_yaml_applies_guardrails_false",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline::test_deploy_yaml_accepts_documented_multi_gpu_cli",
+      "seconds": 0.076
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline::test_get_pipeline_config_honours_deploy_yaml_pipeline_key",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCosmos3OmniDeployPipeline::test_without_deploy_yaml_stays_on_unregistered_fallback",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStagePipelineConfig::test_frozen",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestStagePipelineConfig::test_defaults",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigNew::test_simple_init",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigNew::test_frozen",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigNew::test_validate_no_stages",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigNew::test_validate_no_terminal_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigNew::test_pipeline_can_have_final_output_in_any_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_prefers_deploy_pipeline_key",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_rejects_invalid_deploy_pipeline_key",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_matches_hf_architecture_fallback",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_architecture_fallback_respects_predicates",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_architecture_fallback_rejects_non_matching_architecture",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_architecture_fallback_resolves_callable_pipeline",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_pipeline_returns_none_without_registry_or_architecture_match",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_create_from_model_returns_structured_omni_config",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_create_from_model_preserves_model_on_structured_diffusion_stage",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[False-Lance-image]",
+      "seconds": 3.101
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[False-Lance_3B-image]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[False-Lance_3B_Video-video]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[True-Lance-image]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[True-Lance_3B-image]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_lance_checkpoint_output_type[True-Lance_3B_Video-video]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_cosyvoice3_deploy_resolves_hash_snapshot_without_hf_metadata",
+      "seconds": 2.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_pipeline_registration",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolver_registration",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_resolve_when_autodetect_resolves_none",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_legacy_and_structured_paths_share_deploy_pipeline_override",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_structured_path_loads_explicit_deploy_config_once",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_legacy_default_deploy_name_ignores_cwd",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineRegistration::test_deploy_override_uses_correct_endpoint_restrictions",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestResolveScheduler::test_all_execution_types_handled",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestResolveScheduler::test_ar_sync_when_false",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestResolveScheduler::test_ar_async_when_true",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestResolveScheduler::test_generation",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestResolveScheduler::test_diffusion_returns_none",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_legacy_stage_args_schema",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_coerces_active_stream_window_to_int[\"2\"-2]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_coerces_active_stream_window_to_int[\"\"-0]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_coerces_active_stream_window_to_int[null-0]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5.yaml-16]",
+      "seconds": 0.075
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_2device.yaml-16]",
+      "seconds": 0.094
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_3gpu.yaml-16]",
+      "seconds": 0.075
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_8x4090.yaml-1]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_3gpu_stage1_replicas.yaml-16]",
+      "seconds": 0.072
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_4gpu_stage1_replicas.yaml-16]",
+      "seconds": 0.073
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_deploy_configs_enable_duplex[minicpmo_4_5_8x4090_stage1_replicas.yaml-1]",
+      "seconds": 0.041
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_minicpmo_default_deploy_config",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_talker_multi_frame_is_platform_scoped[cuda]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_talker_multi_frame_is_platform_scoped[npu]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_cuda_defaults_need_no_tuning_overlay[auto]",
+      "seconds": 0.129
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_cuda_defaults_need_no_tuning_overlay[turn]",
+      "seconds": 0.15
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_cuda_defaults_need_no_tuning_overlay[h200]",
+      "seconds": 0.137
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_minicpmo_replica_deploy_configs[minicpmo_4_5_3gpu_stage1_replicas.yaml-0-1,2-0,0-2]",
+      "seconds": 0.043
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_minicpmo_replica_deploy_configs[minicpmo_4_5_4gpu_stage1_replicas.yaml-0-1,2,3-0,0-3]",
+      "seconds": 0.043
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_minicpmo_replica_deploy_configs[minicpmo_4_5_8x4090_stage1_replicas.yaml-0,1,2,3-4,5,6,7-5-4]",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_custom_voice_dir_is_pipeline_wide_engine_arg",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_qwen3_omni_moe_deploy_config",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[empty-map]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[empty-key]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[whitespace-key]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[padded-key]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[non-string-key]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[null]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[nested-map]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[boolean]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[string]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[zero]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[negative]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[above-one]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[nan]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_gpu_memory_utilization_mapping[invalid-fallback]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_rejects_invalid_budget_mapping_in_platform_override",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[cuda-qwen3_omni_moe.yaml-turn]",
+      "seconds": 0.041
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[cuda-qwen3_omni_duplex.yaml-duplex]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[npu-qwen3_omni_moe.yaml-turn]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[npu-qwen3_omni_duplex.yaml-duplex]",
+      "seconds": 0.045
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[xpu-qwen3_omni_moe.yaml-turn]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[xpu-qwen3_omni_duplex.yaml-duplex]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[rocm-qwen3_omni_moe.yaml-turn]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[rocm-qwen3_omni_duplex.yaml-duplex]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[musa-qwen3_omni_moe.yaml-turn]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_deploy_stage_settings[musa-qwen3_omni_duplex.yaml-duplex]",
+      "seconds": 0.044
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_thinker_only_deploy_config_uses_resolved_pipeline[thinker_checkpoint]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_qwen3_omni_thinker_only_deploy_config_uses_resolved_pipeline[instruct_forced_thinker_only]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_thinker_only_is_selected_only_by_deploy_config[auto_detect]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_thinker_only_is_selected_only_by_deploy_config[thinker_only_deploy]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_voxtral_tts_deploy_config_schema_fields[cuda]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_voxtral_tts_deploy_config_schema_fields[rocm]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_voxtral_tts_deploy_config_schema_fields[xpu]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_ming_flash_omni_deploy_config_schema_fields",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_glm_tts_stage_zero_scopes_eager_quality_contract_to_rocm",
+      "seconds": 0.023
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_voxcpm2_deploy_config_preserves_engine_extras",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[mammoth_moda2.yaml-mammoth_moda2-2-image-mammoth_moda2]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[mammoth_moda2_ar.yaml-mammoth_moda2_ar-1-text-mammoth_moda2_ar]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[omnivoice.yaml-omnivoice-1-audio-omnivoice]",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[mimo_audio.yaml-mimo_audio-2-audio-None]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[step_audio_2.yaml-step_audio_2-2-audio-None]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[step_audio_2_asr.yaml-step_audio_2_asr-1-text-step_audio_2_asr]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[step_audio_2_async_chunk.yaml-step_audio_2-2-audio-None]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[step_audio2_ci.yaml-step_audio_2_asr-1-text-step_audio_2_asr]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[hunyuan_video_15.yaml-hunyuan_video_15-1-video-None]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[wan2_2_ti2v.yaml-wan2_2_ti2v-1-video-None]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_load_new_registry_backed_deploy_configs[minimax_h3_disaggregated.yaml-minimax_h3_disaggregated-2-video-minimax_h3_disaggregated]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_resolvers_reach_production_engine_args",
+      "seconds": 0.809
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_text_encoder_tp_reaches_only_stage_zero",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_disaggregated_defaults[minimax_h3_disaggregated.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_disaggregated_defaults[minimax_h3_disaggregated_turbo.yaml]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_decode_and_nixl_encoder_selects_native_mrv2_data_plane[minimax_h3_disaggregated_decode.yaml-minimax_h3_disaggregated_decode]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_decode_and_nixl_encoder_selects_native_mrv2_data_plane[minimax_h3_disaggregated_nixl.yaml-minimax_h3_disaggregated]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_decode_and_nixl_encoder_selects_native_mrv2_data_plane[minimax_h3_disaggregated_turbo_nixl.yaml-minimax_h3_disaggregated]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_deploy_connector_wiring_and_roles[nixl-minimax_h3_disaggregated.yaml]",
+      "seconds": 0.031
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_deploy_connector_wiring_and_roles[nixl-minimax_h3_disaggregated_turbo.yaml]",
+      "seconds": 0.032
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_deploy_connector_wiring_and_roles[shared_memory-minimax_h3_disaggregated.yaml]",
+      "seconds": 0.024
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_deploy_connector_wiring_and_roles[shared_memory-minimax_h3_disaggregated_turbo.yaml]",
+      "seconds": 0.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_builtin_stage_one_tp4_ulysses1_override[minimax_h3_disaggregated.yaml]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_builtin_stage_one_tp4_ulysses1_override[minimax_h3_disaggregated_turbo.yaml]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_text_encoder_tp_alias_targets_stage_zero",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_stage_zero_tp_override_wins_alias_conflict",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_rejects_text_encoder_tp_on_diffusion_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_migrated_models_are_discovered_without_explicit_deploy[config_json0-None-step_audio_2]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_migrated_models_are_discovered_without_explicit_deploy[None-model_index1-hunyuan_video_15]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_migrated_models_are_discovered_without_explicit_deploy[None-model_index2-wan2_2_ti2v]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_migrated_models_are_discovered_without_explicit_deploy[None-model_index3-wan2_2_ti2v]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minimax_h3_disaggregation_is_not_auto_discovered",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_step_audio2_deploy_configs_fit_two_gpus[step_audio_2.yaml]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_step_audio2_deploy_configs_fit_two_gpus[step_audio_2_async_chunk.yaml]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe.yaml-cuda-True]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe.yaml-npu-True]",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe.yaml-rocm-False]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe.yaml-xpu-False]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe.yaml-musa-False]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_moe_h200.yaml-cuda-False]",
+      "seconds": 0.043
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_duplex.yaml-cuda-False]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[qwen3_omni_duplex.yaml-npu-False]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_turn.yaml-cuda-True]",
+      "seconds": 0.051
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[realtime_venus_omni_turn.yaml-cuda-True]",
+      "seconds": 0.059
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[sage_interaction_turn.yaml-cuda-False]",
+      "seconds": 0.06
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_turn.yaml-npu-False]",
+      "seconds": 0.056
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_turn.yaml-rocm-False]",
+      "seconds": 0.051
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_turn.yaml-xpu-False]",
+      "seconds": 0.053
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_turn.yaml-musa-False]",
+      "seconds": 0.051
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5.yaml-cuda-False]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_thinker_prefix_cache_defaults[minicpmo_4_5_duplex_h200.yaml-cuda-False]",
+      "seconds": 0.053
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_turn_cuda_prefix_cache_override[False]",
+      "seconds": 0.051
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_minicpmo_turn_cuda_prefix_cache_override[True]",
+      "seconds": 0.05
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_step_audio2_online_ci_deploy_is_single_thinker",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_step_audio2_dispatches_sync_and_async_chunk_processors",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_scheduling_metadata_adapter_pipeline_is_authoritative[deploy_conflict_overridden_by_pipeline]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_scheduling_metadata_adapter_pipeline_is_authoritative[deploy_ignored_when_pipeline_unset]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_scheduling_metadata_adapter_pipeline_is_authoritative[deploy_absent]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_scheduling_metadata_adapter_survives_engine_args_filtering",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_scheduling_metadata_adapter_is_per_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_no_bundled_legacy_stage_config_yamls",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_merge_pipeline_deploy",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_merge_pipeline_deploy_preserves_num_replicas",
+      "seconds": 0.038
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_merge_pipeline_deploy_preserves_requires_multimodal_data",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_merge_pipeline_deploy_preserves_pipeline_scheduler_cls",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_mixed_schema_preserves_flat_fields",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_engine_parse_engine_fields",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_engine_extras_deep_merges_dicts_simple",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_engine_extras_dict_type_mismatch",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_mixed_engine_extras_deep_merges_dicts",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_explicit_engine_extras_merge_with_flat_and_engine_args",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_deep_merge_does_not_mutate_inputs",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployConfigLoading::test_mixed_schema_engine_args_wins_scalars",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3OmniPipeline::test_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3OmniPipeline::test_thinker",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3OmniPipeline::test_talker",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3OmniPipeline::test_code2wav",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen2_5OmniPipeline::test_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen2_5OmniPipeline::test_thinker",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen2_5OmniPipeline::test_talker",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen2_5OmniPipeline::test_code2wav",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3TTSPipeline::test_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3TTSPipeline::test_talker_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3TTSPipeline::test_code2wav_stage_has_per_stage_model_arch",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3TTSPipeline::test_per_stage_model_arch_flows_through_merge",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestQwen3TTSPipeline::test_subtalker_sampling_params_deep_merge_preserves_base_keys",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_thinker_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_talker_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_talker_stage_processor_wiring_resolves",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_tts_pipeline_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_tts_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_full_yaml_loads_and_merges",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_tts_yaml_loads_and_merges",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_thinker_only_pipeline_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_thinker_only_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_thinker_only_yaml_loads_and_merges",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_image_pipeline_registered",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_image_thinker_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_image_dit_stage",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_image_processor_wiring_resolves",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestMingFlashOmniPipeline::test_image_yaml_loads_and_merges",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen2_5_omni_ci_placement[rocm-expected_devices0-0.3]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen2_5_omni_ci_placement[cuda-expected_devices1-0.4]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen2_5_omni_ci_placement[xpu-expected_devices2-0.5]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen2_5_omni_1card_overlay_colocates_every_stage[cuda]",
+      "seconds": 0.031
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen2_5_omni_1card_overlay_colocates_every_stage[xpu]",
+      "seconds": 0.031
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_minicpmo_overlays_inherit_talker_sampling_params",
+      "seconds": 0.208
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_ci_inherits_from_main",
+      "seconds": 0.053
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_ci_sampling_merge",
+      "seconds": 0.053
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_colocate_async_bounds_only_rocm_kv_cache",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_pure_inheritance_overlay",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_single_field_overlay",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_thinker_budget_respects_overlays[cuda]",
+      "seconds": 0.119
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_thinker_budget_respects_overlays[rocm]",
+      "seconds": 0.118
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_thinker_budget_respects_overlays[xpu]",
+      "seconds": 0.116
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_thinker_budget_respects_overlays[musa]",
+      "seconds": 0.118
+    },
+    {
+      "node": "tests.config.test_config_factory.TestBaseConfigInheritance::test_qwen3_omni_thinker_budget_respects_overlays[npu]",
+      "seconds": 0.115
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe.yaml-cuda-0.92]",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe.yaml-rocm-0.9]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe.yaml-xpu-0.9]",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe.yaml-musa-0.9]",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe.yaml-npu-0.6]",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_duplex.yaml-cuda-0.92]",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[qwen3_omni_moe_h200.yaml-cuda-0.6]",
+      "seconds": 0.045
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[ci/qwen3_omni_moe_multi_replicas_4gpu.yaml-cuda-0.86]",
+      "seconds": 0.044
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_thinker_memory_budgets[ci/qwen3_omni_moe_multi_replicas_4gpu.yaml-rocm-0.86]",
+      "seconds": 0.045
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_musa_clears_parent_quantization_for_audio_stages",
+      "seconds": 0.079
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_rocm_uses_mrv2_with_eager_code2wav",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[cuda-qwen3_tts.yaml]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[cuda-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[npu-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[npu-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[rocm-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_default_code2wav_dtype_is_bf16[rocm-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-cuda-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-cuda-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-npu-qwen3_tts.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-npu-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-rocm-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float32-rocm-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-cuda-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-cuda-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-npu-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-npu-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-rocm-qwen3_tts.yaml]",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[bfloat16-rocm-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-cuda-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-cuda-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-npu-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-npu-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-rocm-qwen3_tts.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_tts_propagates_explicit_code2wav_dtype[float16-rocm-qwen3_tts_high_concurrency.yaml]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_tts_rocm_disables_codec_cudagraph",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_rocm_uses_triton_attention",
+      "seconds": 0.032
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_non_cuda_platforms_keep_eager_mrv2",
+      "seconds": 0.295
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_graph_profiles_use_mrv2[higgs_multimodal_qwen3_high_throughput.yaml]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_graph_profiles_use_mrv2[higgs_multimodal_qwen3_low_latency.yaml]",
+      "seconds": 0.014
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_platform_connector_overrides_merge_with_base_config",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[cuda-defaults0-None]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[cuda-defaults1-None]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[cuda-defaults2-repetition_penalty]",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[cuda-defaults3-logprobs]",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[cuda-defaults4-logprobs]",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[rocm-defaults0-None]",
+      "seconds": 0.036
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[rocm-defaults1-None]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[rocm-defaults2-repetition_penalty]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[rocm-defaults3-logprobs]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_audio_v3_validates_default_sampling_params[rocm-defaults4-logprobs]",
+      "seconds": 0.037
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_sampling_validation_uses_final_cli_defaults[default-1.2-1.0]",
+      "seconds": 0.036
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_sampling_validation_uses_final_cli_defaults[default-1.0-1.2]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_sampling_validation_uses_final_cli_defaults[parallel-strategy-1.2-1.0]",
+      "seconds": 0.036
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_higgs_sampling_validation_uses_final_cli_defaults[parallel-strategy-1.0-1.2]",
+      "seconds": 0.035
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_cuda_uses_thinker_rotary_custom_op",
+      "seconds": 0.228
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_talker_sampling_is_seeded",
+      "seconds": 0.239
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_npu_effective_cache_and_graph_settings[inherit-qwen3_omni_moe.yaml-True]",
+      "seconds": 0.045
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_npu_effective_cache_and_graph_settings[inherit-qwen3_omni_duplex.yaml-False]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_npu_effective_cache_and_graph_settings[npu-override-qwen3_omni_moe.yaml-True]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen3_omni_npu_effective_cache_and_graph_settings[npu-override-qwen3_omni_duplex.yaml-False]",
+      "seconds": 0.049
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_minicpmo_4_5_caps_talker_kv_cache[cuda]",
+      "seconds": 0.044
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_minicpmo_4_5_caps_talker_kv_cache[npu]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_minicpmo_4_5_cuda_replicas_use_automatic_talker_kv_cache",
+      "seconds": 0.087
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_fish_speech_npu_uses_ascend_kv_block_size",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-qwen3_tts.yaml-qwen3_tts]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-moss_tts_local.yaml-moss_tts_local]",
+      "seconds": 0.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-chatterbox_turbo.yaml-chatterbox_turbo]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-chatterbox.yaml-chatterbox]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-moss_tts_nano.yaml-moss_tts_nano]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-moss_tts_realtime.yaml-moss_tts_realtime]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-minicpmo_4_5.yaml-minicpmo_4_5]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-personaplex.yaml-personaplex]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-minimax_music3.yaml-minimax_music3]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-minimax_music3_2gpu.yaml-minimax_music3]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[cuda-higgs_multimodal_qwen3.yaml-higgs_multimodal_qwen3]",
+      "seconds": 0.032
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-qwen3_tts.yaml-qwen3_tts]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-moss_tts_local.yaml-moss_tts_local]",
+      "seconds": 0.026
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-chatterbox_turbo.yaml-chatterbox_turbo]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-chatterbox.yaml-chatterbox]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-moss_tts_nano.yaml-moss_tts_nano]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-moss_tts_realtime.yaml-moss_tts_realtime]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-minicpmo_4_5.yaml-minicpmo_4_5]",
+      "seconds": 0.045
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-personaplex.yaml-personaplex]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-minimax_music3.yaml-minimax_music3]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-minimax_music3_2gpu.yaml-minimax_music3]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[npu-higgs_multimodal_qwen3.yaml-higgs_multimodal_qwen3]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-qwen3_tts.yaml-qwen3_tts]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-moss_tts_local.yaml-moss_tts_local]",
+      "seconds": 0.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-chatterbox_turbo.yaml-chatterbox_turbo]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-chatterbox.yaml-chatterbox]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-moss_tts_nano.yaml-moss_tts_nano]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-moss_tts_realtime.yaml-moss_tts_realtime]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-minicpmo_4_5.yaml-minicpmo_4_5]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-personaplex.yaml-personaplex]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-minimax_music3.yaml-minimax_music3]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-minimax_music3_2gpu.yaml-minimax_music3]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[xpu-higgs_multimodal_qwen3.yaml-higgs_multimodal_qwen3]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-qwen3_tts.yaml-qwen3_tts]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-moss_tts_local.yaml-moss_tts_local]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-chatterbox_turbo.yaml-chatterbox_turbo]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-chatterbox.yaml-chatterbox]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-moss_tts_nano.yaml-moss_tts_nano]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-moss_tts_realtime.yaml-moss_tts_realtime]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-minicpmo_4_5.yaml-minicpmo_4_5]",
+      "seconds": 0.044
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-personaplex.yaml-personaplex]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-minimax_music3.yaml-minimax_music3]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-minimax_music3_2gpu.yaml-minimax_music3]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[rocm-higgs_multimodal_qwen3.yaml-higgs_multimodal_qwen3]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-qwen3_tts.yaml-qwen3_tts]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-moss_tts_local.yaml-moss_tts_local]",
+      "seconds": 0.026
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-chatterbox_turbo.yaml-chatterbox_turbo]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-chatterbox.yaml-chatterbox]",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-moss_tts_nano.yaml-moss_tts_nano]",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-moss_tts_realtime.yaml-moss_tts_realtime]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-minicpmo_4_5.yaml-minicpmo_4_5]",
+      "seconds": 0.047
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-personaplex.yaml-personaplex]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-minimax_music3.yaml-minimax_music3]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-minimax_music3_2gpu.yaml-minimax_music3]",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_recommended_native_runner_platform_defaults[musa-higgs_multimodal_qwen3.yaml-higgs_multimodal_qwen3]",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_cuda_default_uses_one_profile_without_hardware_dispatch",
+      "seconds": 0.05
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_non_cuda_platforms_use_v2_without_cuda_probes[cpu]",
+      "seconds": 0.048
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_non_cuda_platforms_use_v2_without_cuda_probes[xpu]",
+      "seconds": 0.048
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_non_cuda_platforms_use_v2_without_cuda_probes[rocm]",
+      "seconds": 0.049
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_non_cuda_platforms_use_v2_without_cuda_probes[musa]",
+      "seconds": 0.048
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_npu_default_runs_both_stages_on_v2_with_codec_graphs",
+      "seconds": 0.049
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_custom_deploy_overrides_default",
+      "seconds": 0.081
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_system_profile_reaches_native_runner_and_cuda_only_mps[cuda]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_system_profile_reaches_native_runner_and_cuda_only_mps[npu]",
+      "seconds": 0.028
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_system_profile_reaches_native_runner_and_cuda_only_mps[xpu]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_system_profile_reaches_native_runner_and_cuda_only_mps[rocm]",
+      "seconds": 0.026
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_system_profile_reaches_native_runner_and_cuda_only_mps[musa]",
+      "seconds": 0.026
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_moss_local_first_audio_preserves_prefix_cache_and_runner_options",
+      "seconds": 0.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_native_transport_preserves_duplex_deploy[aura_omni-aura_omni.yaml-native_stages0]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_native_transport_preserves_duplex_deploy[nemotron_voicechat-nemotron_labs_voicechat_duplex.yaml-native_stages1]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_native_transport_preserves_duplex_deploy[personaplex-personaplex.yaml-native_stages2]",
+      "seconds": 0.013
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_platform_mps_rejects_non_boolean",
+      "seconds": 0.025
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_mrv2_undeclared_transport_warns[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_mrv2_undeclared_transport_warns[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_runner_selection_rejects_engine_extras_override[use_v2_model_runner]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_runner_selection_rejects_engine_extras_override[supports_native_mrv2_data_plane]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_runner_selection_rejects_stage_cli_override[use_v2_model_runner]",
+      "seconds": 0.03
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_runner_selection_rejects_stage_cli_override[supports_native_mrv2_data_plane]",
+      "seconds": 0.03
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_npu_overrides",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_qwen2_5_omni_xpu_uses_eager_ar_stages",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_xpu_overrides",
+      "seconds": 0.041
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_unknown_platform_uses_thinker_memory_default",
+      "seconds": 0.039
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPlatformOverrides::test_platforms_deep_merge_inheritance",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCLIOverrideFlow::test_stage_overrides_merge",
+      "seconds": 0.042
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCLIOverrideFlow::test_global_override_applies_to_all",
+      "seconds": 0.043
+    },
+    {
+      "node": "tests.config.test_config_factory.TestCLIOverrideFlow::test_topology_owned_fields_survive_final_legacy_merge",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_deploy_forces_pipeline_override",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_deploy_resolves_four_native_stages",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_v2_deploy_uses_qwen3_5_thinker[aura_omni_v2.yaml]",
+      "seconds": 0.022
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_v2_deploy_uses_qwen3_5_thinker[aura_omni_v2_2gpu.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_v2_deploy_selects_mrv2_on_cuda[aura_omni_v2.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAuraOmniDeploy::test_aura_omni_v2_deploy_selects_mrv2_on_cuda[aura_omni_v2_2gpu.yaml]",
+      "seconds": 0.02
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployCliOverrideFlow::test_diffusion_deploy_fields_can_be_overridden_by_cli",
+      "seconds": 0.015
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployCliOverrideFlow::test_llm_deploy_fields_can_be_overridden_by_cli",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployCliOverrideFlow::test_cli_attention_shorthand_replaces_yaml_structured_default",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployCliOverrideFlow::test_cli_attention_shorthand_keeps_yaml_per_role_only_config",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.config.test_config_factory.TestDeployCliOverrideFlow::test_cli_attention_config_replaces_yaml_shorthand",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_typed_kwarg_overrides_yaml",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_none_value_skipped_yaml_wins",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_empty_kwargs_yaml_only",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_typed_kwarg_equal_to_dataclass_default_still_overrides",
+      "seconds": 0.033
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_per_stage_kwarg_routed_to_correct_stage",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_async_chunk_false_overrides_yaml_true",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_async_chunk_none_keeps_yaml_true",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_enable_prefix_caching_typed_overrides_yaml",
+      "seconds": 0.035
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_omni_with_vars_args_anti_pattern_is_safe",
+      "seconds": 0.034
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_async_chunk_dispatches_processors",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_async_chunk_dispatches_qwen3_omni_processors",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSentinelDefaultPrecedence::test_ming_flash_omni_topology",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSamplingConstraintsPrecedence::test_constraints_win",
+      "seconds": 0.04
+    },
+    {
+      "node": "tests.config.test_config_factory.TestSamplingConstraintsPrecedence::test_required_stop_tokens_extend_yaml_defaults",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigResolvers::test_all_resolvers_reject_bad_types[resolve_cosyvoice3_pipeline]",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigResolvers::test_all_resolvers_reject_bad_types[resolve_phonon_pipeline]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigResolvers::test_all_resolvers_reject_bad_types[resolve_qwen3_omni_pipeline0]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestPipelineConfigResolvers::test_all_resolvers_reject_bad_types[resolve_qwen3_omni_pipeline1]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.config.test_config_factory.TestObjectStorageConfigResolution::test_passthrough_for_non_uri",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestObjectStorageConfigResolution::test_materialize_pulls_configs_once_per_uri",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory.TestObjectStorageConfigResolution::test_try_infer_model_type_reads_materialized_config",
+      "seconds": 0.184
+    },
+    {
+      "node": "tests.config.test_config_factory.TestObjectStorageConfigResolution::test_name_match_fallback_scans_basename_only",
+      "seconds": 4.008
+    },
+    {
+      "node": "tests.config.test_config_factory.TestAsyncChunkDefaults::test_async_chunk_auto_disabled_when_yaml_omits_key",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.config.test_config_factory::test_invalid_cli_sampling_json_fails_startup[generic-diffusion]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.config.test_config_factory::test_invalid_cli_sampling_json_fails_startup[registered-pipeline]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.config.test_config_factory::test_qwen3_omni_talker_declares_first_frame_hooks",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_prefix_cache_wiring::test_unavailable_npu_selects_eager_and_roundtrips",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_prefix_cache_wiring::test_eager_fallback_hit_merges_cached_prefix",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_prefix_cache_wiring::test_eager_fallback_continuation_uses_adapter_observations",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_prefix_cache_wiring::test_ar_runner_installs_npu_cache_streams_without_cuda",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[False-thinker]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[False-talker]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[False-code2wav]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[True-thinker]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[True-talker]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_factory_preserves_platform_state[True-code2wav]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_attention_delegates_to_ascend_without_losing_omni_hooks",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_thinker_only_materializes_payloads_with_consumers[text-only]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_thinker_only_materializes_payloads_with_consumers[mixed-audio]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_thinker_only_materializes_payloads_with_consumers[unknown-route]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_thinker_only_materializes_payloads_with_consumers[forced-kv]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_thinker_only_materializes_payloads_with_consumers[prefix-cache]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_npu_v2_initializes_stage_output_cache_after_native_kv[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_npu_v2_initializes_stage_output_cache_after_native_kv[True]",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_npu_v2_reads_speculative_config_only_when_scheduler_ngram_armed",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_npu_v2_narrows_speculator_only_for_static_ngram[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_qwen3_omni_model_state::test_npu_v2_narrows_speculator_only_for_static_ngram[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_moe_comm_context::test_v2_extra_reads_attribute_when_the_dict_omits_it",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_moe_comm_context::test_v2_extra_prefers_an_explicit_dict_value",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_moe_comm_context::test_unshaped_lookup_uses_the_only_registered_method",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_moe_comm_context::test_unshaped_lookup_stays_unset_when_shapes_differ",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.platforms.npu.test_npu_moe_comm_context::test_v2_extra_rejects_unknown_names",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_step_begin_builds_once_and_registers_snapshot_policy",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_requires_opt_in_and_plain_policy[True-model_attrs0-True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_requires_opt_in_and_plain_policy[False-model_attrs1-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_requires_opt_in_and_plain_policy[True-model_attrs2-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_requires_opt_in_and_plain_policy[True-model_attrs3-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_default_policy_isolated_per_instance",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_non_last_rank_consumes_cfg_without_building",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_disabled_cache_step_begin_is_a_noop",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_save_step_gates_and_passthrough",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_materialize_requires_explicit_step_and_snapshot_req_ids",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_step_begin_and_save_keep_the_translated_snapshot",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_step_begin_rejects_incomplete_cache_initialization[adapter]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_step_begin_rejects_incomplete_cache_initialization[view]",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_shutdown_clears_cache_unit_even_on_error[False]",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_shutdown_clears_cache_unit_even_on_error[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_negative_non_hit_step_is_a_noop_through_manager",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_limits_and_prefix_hits[config0-expected_sizes0]",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_limits_and_prefix_hits[config1-expected_sizes1]",
+      "seconds": 0.011
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_batching_limits_and_prefix_hits[config2-expected_sizes2]",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_decode_buffer_charges_its_batch_to_the_gpu_budget",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_mixed_step_completes_hit_with_one_staging_slot",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_streaming_extension_preserves_partial_decode_block",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_lifecycle_flush_precedes_reuse_of_partial_block",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_buffer_snapshots_live_rows_across_batch_reordering",
+      "seconds": 0.009
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_key_change_flushes_old_rows_before_parking_new_keys",
+      "seconds": 0.008
+    },
+    {
+      "node": "tests.core.test_prefix_cache_runner_mixin::test_native_only_snapshot_is_explicit_and_immutable",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.core.test_prefix_cache_device_copy::test_npu_leftover_event_covers_only_its_own_device",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.core.test_prefix_cache_device_copy::test_cpu_leftover_snapshot_owns_values_without_device_queries",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_policy_is_native_kv_only_unless_model_opts_in[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_policy_is_native_kv_only_unless_model_opts_in[True]",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tracking_adapter_and_ledger_view",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_shutdown_releases_cache_after_runner_resources",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_init_stages_config_with_async_depth",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_init_refuses_unmirrored_layouts[block_sizes0-1-does not match]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_init_refuses_unmirrored_layouts[block_sizes1-2-decode context]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_save_keeps_step_only_for_rewrites[rewrite_ids0-latent-False-True]",
+      "seconds": 0.021
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_save_keeps_step_only_for_rewrites[rewrite_ids1-latent-False-False]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_save_keeps_step_only_for_rewrites[rewrite_ids2-text-False-False]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_save_keeps_step_only_for_rewrites[rewrite_ids3-latent-True-False]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_save_is_a_noop_without_cache",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_finalizer_without_rewrite_is_the_base_finalizer",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_finalizer_refuses_model_owned_outputs",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_rewrite_replaces_only_rewritten_payloads_before_publication[False]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_rewrite_replaces_only_rewritten_payloads_before_publication[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_rewrite_consumes_step_once_even_when_materialize_fails",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp-0]",
+      "seconds": 0.046
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp-1]",
+      "seconds": 0.027
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_class-0]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_class-1]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher-0]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher-1]",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher_async-0]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher_async-1]",
+      "seconds": 0.019
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher_qualname-0]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[external_launcher_qualname-1]",
+      "seconds": 0.035
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[ray-0]",
+      "seconds": 0.026
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[ray-1]",
+      "seconds": 0.016
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_kv-0]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_kv-1]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_ec-0]",
+      "seconds": 0.018
+    },
+    {
+      "node": "tests.worker_v2.test_prefix_cache::test_tp_output_consumption_recycles_staging_slots[mp_ec-1]",
+      "seconds": 0.017
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_non_duplex_dataset_matrix[cuda]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_non_duplex_dataset_matrix[npu]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_accuracy_cases_set_suite_acc_bench_result_dir",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_dataset_server_groups_do_not_share_a_failed_media_engine",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_npu_matrix_preserves_platform_runtime_guards[test_qwen3_omni_non_full_duplex.json-test_qwen3_omni_datasets_npu_async_prefix-True]",
+      "seconds": 0.112
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_npu_matrix_preserves_platform_runtime_guards[test_qwen3_omni_duplex_omni_duplex_eval.json-test_qwen3_omni_duplex_omni_duplex_eval_npu-True]",
+      "seconds": 0.119
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_cuda_pipeline_uses_json_runner_and_function_regression",
+      "seconds": 0.059
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_qwen3_combined_jobs_enter_requested_filters_and_perf_manifest[perf]",
+      "seconds": 0.142
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_qwen3_combined_jobs_enter_requested_filters_and_perf_manifest[acc]",
+      "seconds": 0.139
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_qwen3_combined_jobs_enter_requested_filters_and_perf_manifest[perf,acc]",
+      "seconds": 0.142
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_qwen3_combined_jobs_enter_requested_filters_and_perf_manifest[all]",
+      "seconds": 0.141
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_qwen3_combined_jobs_do_not_enter_function_filter",
+      "seconds": 0.146
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_cuda_pipeline_selects_each_matrix_case_once",
+      "seconds": 0.067
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_a3_nightly_runs_qwen3_accuracy_and_perf_jobs",
+      "seconds": 0.055
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_duplex_eval_runs_fixed_c1_subset_before_c8_on_both_platforms",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.benchmarks.test_qwen3_dataset_contract::test_combined_artifact_enters_performance_report",
+      "seconds": 0.007
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_null_initial_width_emits_two_steady_packets",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_ramp_decode_windows_include_left_context",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_ramp_chunks_grow_and_resend_left_context",
+      "seconds": 0.006
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_ramp_flushes_partial_tail_with_left_context",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_ramp_finish_on_chunk_boundary_leaves_the_marker_to_the_transport",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_without_ramp_the_initial_chunk_setting_is_unchanged",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_fixed_chunks_mark_segment_start_with_zero_context",
+      "seconds": 0.005
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_chunk_ramp::test_first_audio_marker_only_reaches_initial_codec_chunk",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_sampled_stream_matches_captured_stream[tokens0-64]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_sampled_stream_matches_captured_stream[tokens1-3]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_sampled_stream_matches_captured_stream[tokens2-64]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_sampled_stream_sends_each_token_one_step_earlier",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_chunked_prefill_uses_sample_of_final_chunk_only",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_plain_sample_cache_id_agrees_with_published_row[ids0-True]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_plain_sample_cache_id_agrees_with_published_row[ids1-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_plain_sample_cache_id_agrees_with_published_row[ids2-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_plain_sample_cache_id_agrees_with_published_row[ids3-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_stage_zero_weight_update_changes_projection_for_same_token[stage-local]",
+      "seconds": 0.012
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_stage_zero_weight_update_changes_projection_for_same_token[weight-transfer]",
+      "seconds": 0.004
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_terminal_first_token_keeps_captured_stream",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_missing_sample_on_sampled_stream[0]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_missing_sample_on_sampled_stream[1]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_missing_sample_on_sampled_stream[3]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_spoken_span_stops_at_the_tool_call_token",
+      "seconds": 0.001
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_tool_call_token_is_not_forwarded_to_the_talker[True]",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_tool_call_token_is_not_forwarded_to_the_talker[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_captured_tool_step_still_forwards_the_preceding_token",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_one_preface_token_is_kept_when_chunk_zero_samples_the_marker[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_one_preface_token_is_kept_when_chunk_zero_samples_the_marker[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_tool_call_as_the_first_token_forwards_no_speech[True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_tool_call_as_the_first_token_forwards_no_speech[False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface0-False-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface0-False-True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface0-True-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface0-True-True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface1-False-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface1-False-True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface1-True-False]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_speculative_tool_span_keeps_only_spoken_rows[preface1-True-True]",
+      "seconds": 0.002
+    },
+    {
+      "node": "tests.model_executor.stage_input_processors.test_qwen3_omni_first_token_handoff::test_cleanup_lets_the_same_external_id_speak_again",
+      "seconds": 0.003
+    },
+    {
+      "node": "tests.model_executor.models.qwen3_omni.test_qwen3_omni_codec_stream::test_incremental_sliding_attention_and_waveform_match_full_decode",
+      "seconds": 0.07
+    },
+    {
+      "node": "tests.model_executor.models.qwen3_omni.test_qwen3_omni_codec_stream::test_overlap_and_history_follow_slot_across_batch_reordering",
+      "seconds": 0.01
+    },
+    {
+      "node": "tests.model_executor.models.qwen3_omni.test_qwen3_omni_codec_stream::test_slot_ownership_overflow_cancellation_and_sequence_gap",
+      "seconds": 0.004
+    }
+  ]
+}
