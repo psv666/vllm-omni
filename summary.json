@@ -1,0 +1,140 @@
+{
+  "audioBase": {
+    "mean_tpot_ms": 31.39,
+    "p99_tpot_ms": 55.598,
+    "mean_ttft_ms": 3382.088,
+    "p99_ttft_ms": 25052.661,
+    "mean_e2el_ms": 6490.272,
+    "total_input_tokens": 114168,
+    "total_output_tokens": 10000,
+    "exact_text_matches_vs_base": 100,
+    "ttft_over_3s": 19,
+    "longest_itl_ms": 24626.51,
+    "request_latencies_s_ms": [
+      6490.27,
+      3264.94,
+      30359.48
+    ],
+    "stage_gen_time_ms": [
+      6156.31,
+      2861.97,
+      29922.08
+    ],
+    "vllm_prefill_ms": [
+      636.37,
+      189.91,
+      24645.79
+    ],
+    "vllm_decode_ms": [
+      3107.42,
+      2624.61,
+      29063.86
+    ],
+    "vllm_queued_ms": [
+      317.47,
+      13.12,
+      23851.18
+    ],
+    "warmup_seconds": [],
+    "hccl": [
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]",
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]"
+    ],
+    "commit": "85d5d3107ee2c1395e6e82d971fb652511b2637b",
+    "HCCL_OP_EXPANSION_MODE": "AIV",
+    "QWEN3_OMNI_NPU_AUDIO_WARMUP": "unset"
+  },
+  "audioOff": {
+    "mean_tpot_ms": 31.43,
+    "p99_tpot_ms": 55.749,
+    "mean_ttft_ms": 3376.439,
+    "p99_ttft_ms": 25053.999,
+    "mean_e2el_ms": 6488.717,
+    "total_input_tokens": 114168,
+    "total_output_tokens": 10000,
+    "exact_text_matches_vs_base": 32,
+    "ttft_over_3s": 19,
+    "longest_itl_ms": 24591.32,
+    "request_latencies_s_ms": [
+      6488.72,
+      3254.06,
+      30347.26
+    ],
+    "stage_gen_time_ms": [
+      6160.55,
+      2909.4,
+      29907.37
+    ],
+    "vllm_prefill_ms": [
+      638.28,
+      187.73,
+      24609.89
+    ],
+    "vllm_decode_ms": [
+      3112.16,
+      2653.84,
+      29057.97
+    ],
+    "vllm_queued_ms": [
+      321.04,
+      12.96,
+      23824.74
+    ],
+    "warmup_seconds": [],
+    "hccl": [
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]",
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]"
+    ],
+    "commit": "a590b20c25139c01da70409c9d27b7ad4b9d998f",
+    "HCCL_OP_EXPANSION_MODE": "AIV",
+    "QWEN3_OMNI_NPU_AUDIO_WARMUP": "unset"
+  },
+  "patchedNew": {
+    "mean_tpot_ms": 25.301,
+    "p99_tpot_ms": 35.704,
+    "mean_ttft_ms": 574.555,
+    "p99_ttft_ms": 952.699,
+    "mean_e2el_ms": 3080.223,
+    "total_input_tokens": 114168,
+    "total_output_tokens": 10000,
+    "exact_text_matches_vs_base": 32,
+    "ttft_over_3s": 0,
+    "longest_itl_ms": 327.47,
+    "request_latencies_s_ms": [
+      3080.22,
+      3018.9,
+      4319.71
+    ],
+    "stage_gen_time_ms": [
+      2725.9,
+      2661.74,
+      3848.04
+    ],
+    "vllm_prefill_ms": [
+      185.7,
+      184.56,
+      349.88
+    ],
+    "vllm_decode_ms": [
+      2505.94,
+      2430.63,
+      3690.74
+    ],
+    "vllm_queued_ms": [
+      26.94,
+      12.44,
+      213.82
+    ],
+    "warmup_seconds": [
+      "25.87",
+      "25.96"
+    ],
+    "hccl": [
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]",
+      "environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]"
+    ],
+    "commit": "a590b20c25139c01da70409c9d27b7ad4b9d998f",
+    "HCCL_OP_EXPANSION_MODE": "AIV",
+    "QWEN3_OMNI_NPU_AUDIO_WARMUP": "1"
+  }
+}
