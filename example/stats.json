@@ -1,0 +1,42 @@
+{
+  "input_text": "Early in the morning, I took a train to the coast. When I reached the station, I could hear the water beyond the trees. A woman at the ticket office lent me a map and marked a quiet path to the beach. The tide was low, and a family was searching for shells. I sat down to write a letter, then walked back to town for a bowl of soup and a warm piece of bread.",
+  "output_text": "Early in the morning, I took a train to the coast. When I reached the station, I could hear the water beyond the trees. A woman at the ticket office lent me a map and marked a quiet path to the beach. The tide was low, and a family was searching for shells. I sat down to write a letter, then walked back to town for a bowl of soup and a warm piece of bread.",
+  "audio_duration_s": 21.736875,
+  "rtf": 0.08403877626331484,
+  "ttfp_ms": 86.70421876013279,
+  "ttft_ms": 29.849112033843994,
+  "e2el_ms": 1827.2759970277548,
+  "sample_rate": 24000,
+  "audio_continuity_ok": true,
+  "audio_underrun_ms": 0.0,
+  "chunk_arrival_times_s": [
+    0.08670421876013279,
+    0.2500246334820986,
+    0.41154681146144867,
+    0.572552653029561,
+    0.7351112719625235,
+    0.8942759912461042,
+    1.0558626763522625,
+    1.2158534955233335,
+    1.375624304637313,
+    1.5368093363940716,
+    1.6979671530425549,
+    1.826740374788642
+  ],
+  "chunk_sizes_bytes": [
+    14250,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    96000,
+    69120
+  ],
+  "done": true,
+  "pcm_sha256": "29d8085f36dd3b1daa1ab1959d0a565559d15c68f2b95fe7cef4873ac279e070"
+}
