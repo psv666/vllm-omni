@@ -640,5 +640,42 @@
    "Using inline short text rendering": 0,
    "Started private MPS": 2
   }
+ },
+ {
+  "run": "default-F3",
+  "server_commit": "bdae957e40898f986436c414115334164199b8c4",
+  "source_sha256": "49abee1c2342ad5b3588da17fe2f0d234a479128cb42b86102cd7fcfb16988cb",
+  "fractions": [
+   0.92,
+   0.6,
+   0.06
+  ],
+  "stage_devices": [
+   "0",
+   "1",
+   "0"
+  ],
+  "codec_slots": 64,
+  "ready_s": 138.0375729240477,
+  "thinker_kv_tokens": 684032,
+  "peak_used_mib": [
+   135346,
+   85709
+  ],
+  "min_free_mib": [
+   7822,
+   57459
+  ],
+  "pressure_start_free_mib": [],
+  "sample_count": [
+   1644,
+   1644
+  ],
+  "log_event_counts": {
+   "Atomic SHM chunks enabled": 3,
+   "Compact Talker frame snapshots enabled": 1,
+   "Using inline short text rendering": 1,
+   "Started private MPS": 2
+  }
  }
 ]

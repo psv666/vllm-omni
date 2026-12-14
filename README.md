@@ -1,10 +1,10 @@
 # Qwen3-Omni default CUDA deployment at C64
 
-Base `442dfd8a3b32e060bb7e944906ffd942cf1a419a` and PR `bdae957e40898f986436c414115334164199b8c4`. Both ran on the same two NVIDIA L20X GPUs with MPS, BF16, MRv2 and vLLM 0.35.0 (g4cc0dd4cb). Each client warmed up 64 requests and measured 1,088 English Seed-TTS requests. The two clients for each launch ran sequentially on the same server. The server loaded Qwen/Qwen3-Omni-30B-A3B-Instruct at revision 26291f793822fb6be9555850f06dfe95f2d7e695.
+Base `442dfd8a3b32e060bb7e944906ffd942cf1a419a` and PR `bdae957e40898f986436c414115334164199b8c4`. Base, F1, F2 and the ablations used GPUs 4 and 5. F3 used GPUs 6 and 7 on the same host. All launches ran on two NVIDIA L20X GPUs with MPS, BF16, MRv2 and vLLM 0.35.0 (g4cc0dd4cb). Each client warmed up 64 requests and measured 1,088 English Seed-TTS requests. The two clients for each launch ran sequentially on the same server. The server loaded Qwen/Qwen3-Omni-30B-A3B-Instruct at revision 26291f793822fb6be9555850f06dfe95f2d7e695.
 
 [Device memory and Thinker KV capacity](memory.json) · [Quality](quality.json) · [Single stream](example/stats.json) · [Audio](example/output.wav)
 
-Memory was sampled every 150 ms from before launch through shutdown, including any separate quality evaluation. Unconstrained peaks are total device usage. Pressure runs measured the increase from a separate allocation held on each device. Each device had 80,550 MiB free before launch. The stage fractions in those runs were scaled by 79.17 / 139.81. The pressure CSVs show free memory and incremental usage by device. This approximates H100 80 GB memory pressure on L20X. It does not test H100 kernels.
+Memory was sampled every 150 ms from before launch through shutdown, including any separate quality evaluation. Unconstrained peaks are total device usage. The F3 rerun used unrestricted memory and the same default deployment. Each launch served two serial clients. Pressure runs measured the increase from a separate allocation held on each device. Each device had 80,550 MiB free before launch. The stage fractions in those runs were scaled by 79.17 / 139.81. The pressure CSVs show free memory and incremental usage by device. This approximates H100 80 GB memory pressure on L20X. It does not test H100 kernels.
 
 Each JSON records packet arrival times and byte counts for all requests. Continuous means playback starting at the first packet incurs at most 100 ms of accumulated deficit at any point. Stage time means use each stage's reported requests. The intervals overlap.
 
@@ -42,3 +42,5 @@ Each JSON records packet arrival times and byte counts for all requests. Continu
 | [atomic-off-atomicoff-repeat](ablation/atomic-off-atomicoff-repeat.json) | 49.28 | 419.87 | 0.3620 | 358.17 | 12.0% |
 | [inline-off-inlineoff-first](ablation/inline-off-inlineoff-first.json) | 57.73 | 311.87 | 0.3101 | 397.14 | 46.3% |
 | [inline-off-inlineoff-repeat](ablation/inline-off-inlineoff-repeat.json) | 58.85 | 284.13 | 0.3033 | 432.86 | 60.9% |
+| [default-F3-first](comparison/default-F3-first.json) | 57.90 | 351.89 | 0.3084 | 314.25 | 26.4% |
+| [default-F3-repeat](comparison/default-F3-repeat.json) | 61.30 | 340.06 | 0.2881 | 272.88 | 27.2% |
