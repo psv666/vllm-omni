@@ -22,7 +22,7 @@ The historical four-frame SSEs are separate two-card correctness probes. The tim
 
 ## Candidate tests
 
-Candidate c39caa994083cade8fab3a56849ff8ee76c8f64d, comparison base 2b4804e06cab6518579d5a841563ccf7d68b850f. [CPU cases](cpu.json), [device cases](npu.json), [native cache checks](native-cache.json) and [static checks](static.json). The candidate changes tests only relative to 26bd538a. The device pytest run spanned a CPU-only type annotation correction. The device test and production code were identical. The cache probe and final CPU/static checks used c39caa99.
+Candidate c39caa994083cade8fab3a56849ff8ee76c8f64d, comparison base 2b4804e06cab6518579d5a841563ccf7d68b850f. [CPU cases](cpu.json), [device cases](npu.json), [native cache checks](native-cache.json) and [static checks](static.json). The candidate changes tests only relative to 26bd538a. Device tests, cache probe and CPU/static checks all ran at c39caa99.
 
 The 927 selected CPU cases ran with a native-call guard. The device checks ran on one reserved Ascend 910B1. The A3 selector is the repository scheduling label. The run used Python 3.12.13, CANN 9.2.1, vLLM 4cc0dd4c, vLLM-Ascend e194c390, torch 2.14.0+cpu and torch_npu 2.14.0. CUDA, ROCm, A3 and the broad CPU lane were outside this targeted rerun.
 
@@ -47,3 +47,11 @@ npu run --wait 5m --gpus 1 --timeout 7m -n "PR11121 snapshot tests" -- \
 ## Offline verification
 
 From this evidence checkout, run `python3 ttft-evidence/review-20261214/verify.py` with Python 3.10 or later. The standard-library verifier checks file hashes, per-block TTFT means, quality joins and means, SSE text and termination, decoded PCM, packet timestamps, continuity and request IDs against stage traces. It never contacts the server or uses an accelerator.
+
+The [standalone native check](check_cache.py) uses the clean product checkout for the implementation and the existing fake scheduler fixtures. From that checkout, set EVIDENCE to the absolute path of this directory and run the following with the same dependencies. A separate cache-result.json is written next to the script.
+
+```bash
+npu status
+npu run --wait 5m --gpus 1 --timeout 7m -n "PR11121 BF16 cache check" -- \
+  env REVIEW_SOURCE="$PWD" PYTHONPATH="$PWD:$PYTHONPATH" python "$EVIDENCE/check_cache.py"
+```

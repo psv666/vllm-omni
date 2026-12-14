@@ -3,23 +3,23 @@
   "failures": 0,
   "skipped": 0,
   "errors": 0,
-  "seconds": 11.008,
+  "seconds": 4.23,
   "cases": [
     {
       "node": "tests.platforms.npu.test_npu_device_copy::test_npu_copy_handles_strides_and_uses_nonblocking_transfer",
-      "seconds": 9.656
+      "seconds": 1.644
     },
     {
       "node": "tests.platforms.npu.test_npu_device_copy::test_npu_index_copy_keeps_temporary_sources_alive[dtype0]",
-      "seconds": 0.661
+      "seconds": 1.376
     },
     {
       "node": "tests.platforms.npu.test_npu_device_copy::test_npu_index_copy_keeps_temporary_sources_alive[dtype1]",
-      "seconds": 0.534
+      "seconds": 1.004
     },
     {
       "node": "tests.platforms.npu.test_npu_device_copy::test_npu_prefix_cache_snapshot_survives_producer_buffer_reuse",
-      "seconds": 0.027
+      "seconds": 0.031
     }
   ]
 }
