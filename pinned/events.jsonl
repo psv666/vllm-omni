@@ -1,0 +1,55 @@
+{"at_s": 0.020057, "direction": "send", "type": "session.update", "session": {"model": "Qwen/Qwen3-Omni-30B-A3B-Instruct", "modalities": ["audio", "text"], "instructions": "Listen to the user. Repeat the secret number you heard in one short, complete English sentence. Do not add anything else.", "input_audio_format": "pcm16", "output_audio_format": "pcm16", "sample_rate_hz": 16000, "audio": {"input": {"sample_rate_hz": 16000}, "output": {"sample_rate_hz": 24000}}, "turn_detection": null, "extra_body": {"auto_response": false}}}
+{"at_s": 0.464525, "direction": "receive", "type": "session.created"}
+{"at_s": 0.464983, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 200}
+{"at_s": 0.666206, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 400}
+{"at_s": 0.865896, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 600}
+{"at_s": 1.065532, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 800}
+{"at_s": 1.265238, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 1000}
+{"at_s": 1.465988, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 1200}
+{"at_s": 1.665701, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 1400}
+{"at_s": 1.865417, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 1600}
+{"at_s": 2.066146, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 1800}
+{"at_s": 2.26569, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 2000}
+{"at_s": 2.465144, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 200, "audio_end_ms": 2200}
+{"at_s": 2.665296, "direction": "send", "type": "input_audio_buffer.append", "format": "pcm16", "sample_rate_hz": 16000, "duration_ms": 101, "audio_end_ms": 2301}
+{"at_s": 2.766095, "direction": "send", "type": "input_audio_buffer.commit", "final": true, "response_create": true}
+{"at_s": 2.766189, "direction": "receive", "type": "session.updated"}
+{"at_s": 2.766214, "direction": "receive", "type": "input_audio_buffer.speech_started", "item_id": "item_da1ac16f91144d29bb134fda0544f733"}
+{"at_s": 2.76624, "direction": "receive", "type": "response.listen"}
+{"at_s": 2.766261, "direction": "receive", "type": "response.listen"}
+{"at_s": 2.767925, "direction": "receive", "type": "input_audio_buffer.speech_stopped", "item_id": "item_da1ac16f91144d29bb134fda0544f733"}
+{"at_s": 2.768036, "direction": "receive", "type": "conversation.item.added"}
+{"at_s": 2.768097, "direction": "receive", "type": "conversation.item.created"}
+{"at_s": 2.768356, "direction": "receive", "type": "input_audio_buffer.committed", "item_id": "item_da1ac16f91144d29bb134fda0544f733"}
+{"at_s": 2.769404, "direction": "receive", "type": "conversation.item.done"}
+{"at_s": 2.769564, "direction": "receive", "type": "response.created", "response_id": "response-pinned"}
+{"at_s": 2.769656, "direction": "receive", "type": "conversation.item.added"}
+{"at_s": 2.769714, "direction": "receive", "type": "conversation.item.created"}
+{"at_s": 2.769819, "direction": "receive", "type": "response.output_item.added", "response_id": "response-pinned"}
+{"at_s": 2.775027, "direction": "receive", "type": "response.content_part.added", "response_id": "response-pinned", "item_id": "item_response-pinned"}
+{"at_s": 56.420854, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": "The"}
+{"at_s": 56.564506, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": " secret"}
+{"at_s": 56.638436, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": " number"}
+{"at_s": 56.652464, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": " is"}
+{"at_s": 56.666937, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": " seven"}
+{"at_s": 56.690732, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": "."}
+{"at_s": 61.327823, "direction": "receive", "type": "response.speak", "response_id": "response-pinned", "item_id": "item_response-pinned"}
+{"at_s": 61.328214, "direction": "receive", "type": "response.output_audio.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "format": "pcm16", "sample_rate_hz": 24000, "chunk": 0, "end_of_turn": false}
+{"at_s": 61.328493, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": ""}
+{"at_s": 61.344867, "direction": "receive", "type": "response.output_audio.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "format": "pcm16", "sample_rate_hz": 24000, "chunk": 1, "end_of_turn": false}
+{"at_s": 61.345048, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": ""}
+{"at_s": 61.364728, "direction": "receive", "type": "response.output_audio.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "format": "pcm16", "sample_rate_hz": 24000, "chunk": 2, "end_of_turn": false}
+{"at_s": 61.364902, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": ""}
+{"at_s": 61.384353, "direction": "receive", "type": "response.output_audio.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "format": "pcm16", "sample_rate_hz": 24000, "chunk": 3, "end_of_turn": false}
+{"at_s": 61.384568, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": ""}
+{"at_s": 61.414606, "direction": "receive", "type": "response.output_audio.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "format": "pcm16", "sample_rate_hz": 24000, "chunk": 4, "end_of_turn": true}
+{"at_s": 61.414972, "direction": "receive", "type": "response.output_audio_transcript.delta", "response_id": "response-pinned", "item_id": "item_response-pinned", "delta": ""}
+{"at_s": 61.415009, "direction": "receive", "type": "response.output_audio.done", "response_id": "response-pinned", "item_id": "item_response-pinned"}
+{"at_s": 61.415033, "direction": "receive", "type": "response.output_audio_transcript.done", "response_id": "response-pinned", "item_id": "item_response-pinned"}
+{"at_s": 61.415054, "direction": "receive", "type": "response.content_part.done", "response_id": "response-pinned", "item_id": "item_response-pinned"}
+{"at_s": 61.415077, "direction": "receive", "type": "response.output_item.done", "response_id": "response-pinned"}
+{"at_s": 61.415098, "direction": "receive", "type": "conversation.item.done"}
+{"at_s": 61.415155, "direction": "receive", "type": "response.done", "response_id": "response-pinned"}
+{"at_s": 61.415569, "direction": "send", "type": "session.close"}
+{"at_s": 61.415598, "direction": "receive", "type": "rate_limits.updated"}
+{"at_s": 61.416462, "direction": "receive", "type": "session.closed"}

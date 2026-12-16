@@ -1,0 +1,9 @@
+launch HCCL_OP_EXPANSION_MODE=unset ASCEND_RT_VISIBLE_DEVICES=0,1,2
+
+(Worker_TP0 pid=299) INFO 12-16 12:08:59 [qwen3_omni.py:2244] Loaded 1183 weights for Qwen3OmniMoe (stage=thinker)
+(Worker pid=299) INFO 12-16 12:08:42 [npu_ar_worker.py:40] Using HCCL AIV for TP2 piecewise graphs on A3.
+[INFO] HCCL(299,):2026-12-16-12:09:05.076.304 [externalinput.cc:1818] [299][HCCL_ENV] environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]
+
+(Worker_TP1 pid=300) INFO 12-16 12:09:00 [qwen3_omni.py:2244] Loaded 1183 weights for Qwen3OmniMoe (stage=thinker)
+(Worker pid=300) INFO 12-16 12:08:41 [npu_ar_worker.py:40] Using HCCL AIV for TP2 piecewise graphs on A3.
+[INFO] HCCL(300,):2026-12-16-12:09:05.087.696 [externalinput.cc:1818] [300][HCCL_ENV] environmental variable HCCL_OP_EXPANSION_MODE is [AIV], aicpuUnfold[1], aivMode[1], enableFfts[1], aicpuCacheEnable[1]

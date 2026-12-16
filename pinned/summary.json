@@ -1,0 +1,21 @@
+{
+  "response_id": "response-pinned",
+  "status": "completed",
+  "reason": "stop",
+  "end_of_turn": true,
+  "input_sha256": "aa0d189849262dcc2a921740e5bdc124aebb1412e82bed0c2488099063afa413",
+  "answer": "The secret number is seven.",
+  "chunks": 5,
+  "sample_rate_hz": 24000,
+  "audio_seconds": 2.296875,
+  "pcm_sha256": "e65c12b68ecf1e5fc3dec93b27a47e92300a2d5d20ffd5c8cae1c02a33d1c856",
+  "checks": {
+    "committed": true,
+    "one_response": true,
+    "completed": true,
+    "audio_done": true,
+    "nonzero_pcm": true,
+    "expected_number_in_text": true,
+    "closed": true
+  }
+}

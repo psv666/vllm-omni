@@ -1,0 +1,20 @@
+{
+  "commit": "365582b9ed6c9d845befa8289b7b1a04a1142d7a",
+  "model_revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "container": "sha256:18429f0adf22cae226dd59cd1049b4a3c9d70b53deaa5dc833584d315d102117",
+  "packages": {
+    "torch": "2.13.0+cpu",
+    "torch-npu": "2.13.0.post1",
+    "vllm": "0.35.0+empty",
+    "vllm-ascend": "0.30.0.post2.dev232+ge1ee54b6c",
+    "pytest": "8.4.2"
+  },
+  "cann": "9.3.0.P253",
+  "driver": "25.5.0",
+  "hardware": "Ascend A3",
+  "files": [
+    "7395608402f912f46ea9df26c3d5233f0978ed8ec827829a7b4cdd946756c4c3  vllm_omni/deploy/qwen3_omni_moe.yaml",
+    "74587c049ad0af9f2497a7e2b6c0b6941bc7798288b22f195ea54f0d4e8346f7  vllm_omni/deploy/qwen3_omni_duplex.yaml",
+    "be60c6cb772dd4106da97cd9533f9e18dba5a93ec5440d6749cc22fa70ac87b7  vllm_omni/platforms/npu/worker/npu_ar_worker.py"
+  ]
+}

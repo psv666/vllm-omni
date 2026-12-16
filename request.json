@@ -1,0 +1,34 @@
+{
+  "session": {
+    "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "instructions": "Listen to the user. Repeat the secret number you heard in one short, complete English sentence. Do not add anything else.",
+    "input_audio_format": "pcm16",
+    "output_audio_format": "pcm16",
+    "sample_rate_hz": 16000,
+    "audio": {
+      "input": {
+        "sample_rate_hz": 16000
+      },
+      "output": {
+        "sample_rate_hz": 24000
+      }
+    },
+    "turn_detection": null,
+    "extra_body": {
+      "auto_response": false
+    }
+  },
+  "url": "/v1/realtime?duplex=1&autostart=0&model=Qwen%2FQwen3-Omni-30B-A3B-Instruct",
+  "input_wav_sha256": "aa0d189849262dcc2a921740e5bdc124aebb1412e82bed0c2488099063afa413",
+  "input_chunk_ms": 200,
+  "realtime": true,
+  "commit": {
+    "type": "input_audio_buffer.commit",
+    "final": true,
+    "response_create": true
+  }
+}

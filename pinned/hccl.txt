@@ -1,0 +1,7 @@
+launch HCCL_OP_EXPANSION_MODE=AI_CPU ASCEND_RT_VISIBLE_DEVICES=0,1,2
+
+(Worker_TP0 pid=286) INFO 12-16 12:08:59 [qwen3_omni.py:2244] Loaded 1183 weights for Qwen3OmniMoe (stage=thinker)
+[INFO] HCCL(286,):2026-12-16-12:09:05.050.526 [externalinput.cc:1818] [286][HCCL_ENV] environmental variable HCCL_OP_EXPANSION_MODE is [AI_CPU], aicpuUnfold[1], aivMode[0], enableFfts[1], aicpuCacheEnable[1]
+
+(Worker_TP1 pid=287) INFO 12-16 12:08:59 [qwen3_omni.py:2244] Loaded 1183 weights for Qwen3OmniMoe (stage=thinker)
+[INFO] HCCL(287,):2026-12-16-12:09:05.099.682 [externalinput.cc:1818] [287][HCCL_ENV] environmental variable HCCL_OP_EXPANSION_MODE is [AI_CPU], aicpuUnfold[1], aivMode[0], enableFfts[1], aicpuCacheEnable[1]

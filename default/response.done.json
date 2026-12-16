@@ -1,0 +1,152 @@
+{
+  "type": "response.done",
+  "event_id": "done-default",
+  "response": {
+    "id": "response-default",
+    "object": "realtime.response",
+    "status": "completed",
+    "status_details": {
+      "type": "completed",
+      "reason": "stop"
+    },
+    "output": [
+      {
+        "id": "item_response-default",
+        "object": "realtime.item",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_audio",
+            "transcript": "The secret number is seven.",
+            "audio_duration_ms": 2296
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "type": "response.output_audio.delta",
+      "session_id": "session-default",
+      "response_id": "response-default",
+      "epoch": 0,
+      "text": "",
+      "format": "pcm",
+      "end_of_turn": true,
+      "model_speak": true,
+      "audio_duration_ms": 2296,
+      "playback": {
+        "generated_ms": 2296,
+        "sent_ms": 2296,
+        "played_ms": 0,
+        "committed_ms": 0
+      },
+      "sample_rate_hz": 24000,
+      "vllm_omni": {
+        "runtime_impl": "qwen3_commit",
+        "model_turn_id": 0,
+        "uses_model_runner_scheduler": true,
+        "runner_kv_backed": true,
+        "stage_metrics": {
+          "1": {
+            "num_tokens_in": 0,
+            "num_tokens_out": 30,
+            "stage_gen_time_ms": 54750.052696996136,
+            "postprocess_time_ms": 0.0,
+            "audio_duration_s": 0.0,
+            "image_pixels": 0,
+            "output_unit_count": 30,
+            "serving_time_to_first_output_ms": 53567.791223526,
+            "vllm_ttft_ms": 53568.64809989929,
+            "inter_output_latencies_ms": [
+              41.52250289916992,
+              40.41719436645508,
+              40.512800216674805,
+              40.53187370300293,
+              39.895057678222656,
+              40.89927673339844,
+              40.51566123962402,
+              40.62199592590332,
+              40.511369705200195,
+              41.72229766845703,
+              40.62223434448242,
+              40.30418395996094,
+              38.45715522766113,
+              41.469573974609375,
+              40.987491607666016,
+              43.55931282043457,
+              42.06109046936035,
+              41.50557518005371,
+              40.08913040161133,
+              40.38858413696289,
+              40.49420356750488,
+              40.060997009277344,
+              40.40074348449707,
+              40.37213325500488,
+              40.68493843078613,
+              40.6494140625,
+              40.65394401550293,
+              40.69662094116211,
+              40.9243106842041
+            ],
+            "inter_output_latency_ms": 40.742471300322435,
+            "vllm_itls_ms": [
+              41.6420410037972,
+              40.436730996589176,
+              40.510272003302816,
+              40.47565099608619,
+              39.9821780010825,
+              40.901854998082854,
+              40.49663100158796,
+              40.646763001859654,
+              40.45074099849444,
+              41.61598099744879,
+              40.77064400189556,
+              40.3683810000075,
+              38.41152400127612,
+              41.39286900317529,
+              40.99719599616947,
+              43.170343997189775,
+              42.29722600575769,
+              41.743011999642476,
+              40.067507994535845,
+              40.2867100056028,
+              40.62554299889598,
+              40.009657001064625,
+              40.42216100060614,
+              40.34863099514041,
+              40.750113999820314,
+              40.65602300397586,
+              40.65839199756738,
+              40.665243002877105,
+              40.91139599768212
+            ],
+            "vllm_itl_ms": 40.74866958624876,
+            "vllm_tpot_ms": 40.74866958624876,
+            "stage_id": 1,
+            "final_output_type": null,
+            "finish_reason": "stop",
+            "rx_transfer_bytes": 0,
+            "rx_decode_time_ms": 0.0,
+            "rx_in_flight_time_ms": 0.0,
+            "audio_frames": 0,
+            "audio_sample_rate": 0,
+            "denoise_step_latency_ms": 0.0,
+            "output_unit_type": "stream",
+            "image_time_to_first_output_ms": 0.0,
+            "time_per_output_unit_ms": 40.74846465012123,
+            "vllm_queued_ms": 50519.31584900012,
+            "vllm_prefill_ms": 3047.6546389982104,
+            "vllm_decode_ms": 1181.711418001214,
+            "vllm_num_preemptions": 0,
+            "orchestrator_dispatch_wait_ms": 0.8490759864798747,
+            "orchestrator_dispatch_wait_max_ms": 0.03843000013148412,
+            "orchestrator_dispatch_batches": 30
+          }
+        }
+      }
+    }
+  },
+  "response_id": "response-default",
+  "server_event_seq": 37
+}
