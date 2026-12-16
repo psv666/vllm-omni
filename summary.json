@@ -1,0 +1,548 @@
+{
+  "rounds": {
+    "base": [
+      {
+        "file": "00-base/round-1/result.json",
+        "mean_audio_ttfp_ms": 537.0704169581586,
+        "p95_audio_ttfp_ms": 885.9193307580426,
+        "mean_audio_rtf": 1.5029384111280142,
+        "request_throughput": 3.003579184169897,
+        "mean_ttft_ms": 283.8465282875404,
+        "p95_ttft_ms": 467.25862531457096,
+        "mean_audio_icl_ms": 925.4900120192897,
+        "mean_audio_duration_s": 3.5112500000000004,
+        "verbatim": 254,
+        "audio_seconds": 898.8800000000001
+      },
+      {
+        "file": "00-base/round-2/result.json",
+        "mean_audio_ttfp_ms": 525.9456786097871,
+        "p95_audio_ttfp_ms": 842.8040395956486,
+        "mean_audio_rtf": 1.4995554545409586,
+        "request_throughput": 3.0033205814519497,
+        "mean_ttft_ms": 268.7497538208845,
+        "p95_ttft_ms": 457.1187796536833,
+        "mean_audio_icl_ms": 930.1850228220242,
+        "mean_audio_duration_s": 3.5128125,
+        "verbatim": 255,
+        "audio_seconds": 899.2800000000002
+      }
+    ],
+    "profile": [
+      {
+        "file": "01-profile/round-1/result.json",
+        "mean_audio_ttfp_ms": 315.11025347390387,
+        "p95_audio_ttfp_ms": 647.5957696093246,
+        "mean_audio_rtf": 0.5848031917057033,
+        "request_throughput": 7.836301917641559,
+        "mean_ttft_ms": 151.88921706976544,
+        "p95_ttft_ms": 340.14620317611843,
+        "mean_audio_icl_ms": 334.1431839711686,
+        "mean_audio_duration_s": 3.5340625,
+        "verbatim": 254,
+        "audio_seconds": 904.72
+      },
+      {
+        "file": "01-profile/round-2/result.json",
+        "mean_audio_ttfp_ms": 304.06808640145755,
+        "p95_audio_ttfp_ms": 605.3148955106735,
+        "mean_audio_rtf": 0.5756120190246301,
+        "request_throughput": 7.95496714305265,
+        "mean_ttft_ms": 145.90777743615035,
+        "p95_ttft_ms": 321.5179085964337,
+        "mean_audio_icl_ms": 330.98871196318896,
+        "mean_audio_duration_s": 3.5353125,
+        "verbatim": 254,
+        "audio_seconds": 905.04
+      }
+    ],
+    "no-kv": [
+      {
+        "file": "02-no-kv/round-1/result.json",
+        "mean_audio_ttfp_ms": 327.19444473877957,
+        "p95_audio_ttfp_ms": 652.9638917418197,
+        "mean_audio_rtf": 0.7586611489434243,
+        "request_throughput": 5.990222708802009,
+        "mean_ttft_ms": 141.62621310606482,
+        "p95_ttft_ms": 335.3897442575544,
+        "mean_audio_icl_ms": 453.59719431253325,
+        "mean_audio_duration_s": 3.5093750000000004,
+        "verbatim": 255,
+        "audio_seconds": 898.4
+      },
+      {
+        "file": "02-no-kv/round-2/result.json",
+        "mean_audio_ttfp_ms": 306.5429726830189,
+        "p95_audio_ttfp_ms": 605.7509361999109,
+        "mean_audio_rtf": 0.7402237130749352,
+        "request_throughput": 6.116656738796714,
+        "mean_ttft_ms": 129.13921033941733,
+        "p95_ttft_ms": 314.53573633916676,
+        "mean_audio_icl_ms": 446.47847799364195,
+        "mean_audio_duration_s": 3.5115625,
+        "verbatim": 254,
+        "audio_seconds": 898.9599999999998
+      }
+    ],
+    "no-thinker": [
+      {
+        "file": "03-no-thinker/round-1/result.json",
+        "mean_audio_ttfp_ms": 493.5250349008129,
+        "p95_audio_ttfp_ms": 805.482350406237,
+        "mean_audio_rtf": 0.8096697236676995,
+        "request_throughput": 5.741487964757988,
+        "mean_ttft_ms": 297.1231099782017,
+        "p95_ttft_ms": 448.1728846440092,
+        "mean_audio_icl_ms": 444.572764525889,
+        "mean_audio_duration_s": 3.5415625,
+        "verbatim": 254,
+        "audio_seconds": 906.64
+      },
+      {
+        "file": "03-no-thinker/round-2/result.json",
+        "mean_audio_ttfp_ms": 471.4677984302398,
+        "p95_audio_ttfp_ms": 751.1241984320804,
+        "mean_audio_rtf": 0.7700216538945528,
+        "request_throughput": 6.021928212646831,
+        "mean_ttft_ms": 295.5848880355916,
+        "p95_ttft_ms": 456.79808768909425,
+        "mean_audio_icl_ms": 422.54390393858137,
+        "mean_audio_duration_s": 3.5434375,
+        "verbatim": 255,
+        "audio_seconds": 907.12
+      }
+    ],
+    "no-rng": [
+      {
+        "file": "04-no-rng/round-1/result.json",
+        "mean_audio_ttfp_ms": 310.5782184520649,
+        "p95_audio_ttfp_ms": 645.9438555175439,
+        "mean_audio_rtf": 0.6989550961719846,
+        "request_throughput": 6.550476610150114,
+        "mean_ttft_ms": 142.6785112817015,
+        "p95_ttft_ms": 327.7090062620118,
+        "mean_audio_icl_ms": 415.1114858668805,
+        "mean_audio_duration_s": 3.528125,
+        "verbatim": 254,
+        "audio_seconds": 903.2
+      },
+      {
+        "file": "04-no-rng/round-2/result.json",
+        "mean_audio_ttfp_ms": 319.51395862597565,
+        "p95_audio_ttfp_ms": 637.9559497581795,
+        "mean_audio_rtf": 0.6950424419962811,
+        "request_throughput": 6.5748923331986875,
+        "mean_ttft_ms": 147.82252624172543,
+        "p95_ttft_ms": 320.23800164461136,
+        "mean_audio_icl_ms": 410.8300444481583,
+        "mean_audio_duration_s": 3.5300000000000002,
+        "verbatim": 254,
+        "audio_seconds": 903.68
+      }
+    ],
+    "no-gemm": [
+      {
+        "file": "05-no-gemm/round-1/result.json",
+        "mean_audio_ttfp_ms": 345.9640593355289,
+        "p95_audio_ttfp_ms": 653.5273073241115,
+        "mean_audio_rtf": 0.6395965252116229,
+        "request_throughput": 7.161193632111858,
+        "mean_ttft_ms": 158.63807457208168,
+        "p95_ttft_ms": 326.79640781134367,
+        "mean_audio_icl_ms": 364.7824290156376,
+        "mean_audio_duration_s": 3.5353125,
+        "verbatim": 254,
+        "audio_seconds": 905.04
+      },
+      {
+        "file": "05-no-gemm/round-2/result.json",
+        "mean_audio_ttfp_ms": 320.4364728753717,
+        "p95_audio_ttfp_ms": 595.8077973918989,
+        "mean_audio_rtf": 0.6245487689109779,
+        "request_throughput": 7.334083448963132,
+        "mean_ttft_ms": 153.19982057189918,
+        "p95_ttft_ms": 322.45794509071857,
+        "mean_audio_icl_ms": 361.1564237985059,
+        "mean_audio_duration_s": 3.5353125,
+        "verbatim": 254,
+        "audio_seconds": 905.04
+      }
+    ],
+    "no-talker": [
+      {
+        "file": "06-no-talker/round-1/result.json",
+        "mean_audio_ttfp_ms": 319.3097379826213,
+        "p95_audio_ttfp_ms": 661.5217921789736,
+        "mean_audio_rtf": 0.6519322878060253,
+        "request_throughput": 7.019315253355643,
+        "mean_ttft_ms": 155.05657995163347,
+        "p95_ttft_ms": 337.4700470594689,
+        "mean_audio_icl_ms": 379.39590025438457,
+        "mean_audio_duration_s": 3.5365625,
+        "verbatim": 254,
+        "audio_seconds": 905.36
+      },
+      {
+        "file": "06-no-talker/round-2/result.json",
+        "mean_audio_ttfp_ms": 312.0425411434553,
+        "p95_audio_ttfp_ms": 647.5213163066655,
+        "mean_audio_rtf": 0.6397228597340958,
+        "request_throughput": 7.136054079256392,
+        "mean_ttft_ms": 151.51046636492538,
+        "p95_ttft_ms": 311.5395171334967,
+        "mean_audio_icl_ms": 373.05376895881255,
+        "mean_audio_duration_s": 3.5365625,
+        "verbatim": 254,
+        "audio_seconds": 905.36
+      }
+    ],
+    "no-shapes": [
+      {
+        "file": "07-no-shapes/round-1/result.json",
+        "mean_audio_ttfp_ms": 391.2147179926251,
+        "p95_audio_ttfp_ms": 641.2590594263747,
+        "mean_audio_rtf": 0.6199463765569662,
+        "request_throughput": 7.457996963089629,
+        "mean_ttft_ms": 161.7156353477185,
+        "p95_ttft_ms": 324.16845520492643,
+        "mean_audio_icl_ms": 338.8936192139079,
+        "mean_audio_duration_s": 3.5303125,
+        "verbatim": 254,
+        "audio_seconds": 903.76
+      },
+      {
+        "file": "07-no-shapes/round-2/result.json",
+        "mean_audio_ttfp_ms": 391.40826838774956,
+        "p95_audio_ttfp_ms": 687.6553794136271,
+        "mean_audio_rtf": 0.6114407859301936,
+        "request_throughput": 7.524757558454717,
+        "mean_ttft_ms": 159.372660340523,
+        "p95_ttft_ms": 339.1371318139136,
+        "mean_audio_icl_ms": 335.6646285381481,
+        "mean_audio_duration_s": 3.53625,
+        "verbatim": 254,
+        "audio_seconds": 905.28
+      }
+    ],
+    "no-kv-talker": [
+      {
+        "file": "08-no-kv-talker/round-1/result.json",
+        "mean_audio_ttfp_ms": 311.12037445927854,
+        "p95_audio_ttfp_ms": 730.1126031670719,
+        "mean_audio_rtf": 0.8252435546708248,
+        "request_throughput": 5.43052015335903,
+        "mean_ttft_ms": 131.14977974146313,
+        "p95_ttft_ms": 343.08740962296724,
+        "mean_audio_icl_ms": 506.390028974225,
+        "mean_audio_duration_s": 3.5115625,
+        "verbatim": 255,
+        "audio_seconds": 898.9599999999999
+      },
+      {
+        "file": "08-no-kv-talker/round-2/result.json",
+        "mean_audio_ttfp_ms": 302.5084483670071,
+        "p95_audio_ttfp_ms": 704.5307297958061,
+        "mean_audio_rtf": 0.8073934634477491,
+        "request_throughput": 5.557684884436999,
+        "mean_ttft_ms": 129.14796043151,
+        "p95_ttft_ms": 327.3016572929919,
+        "mean_audio_icl_ms": 494.8488159326717,
+        "mean_audio_duration_s": 3.5115625,
+        "verbatim": 255,
+        "audio_seconds": 898.9599999999999
+      }
+    ],
+    "no-kv-talker-mask": [
+      {
+        "file": "09-no-kv-talker-mask/round-1/result.json",
+        "mean_audio_ttfp_ms": 316.941725790457,
+        "p95_audio_ttfp_ms": 763.9864652883261,
+        "mean_audio_rtf": 1.1855701192512744,
+        "request_throughput": 3.7666660160802845,
+        "mean_ttft_ms": 117.06764267546532,
+        "p95_ttft_ms": 355.29190697707236,
+        "mean_audio_icl_ms": 757.1046736334772,
+        "mean_audio_duration_s": 3.5125,
+        "verbatim": 254,
+        "audio_seconds": 899.1999999999997
+      },
+      {
+        "file": "09-no-kv-talker-mask/round-2/result.json",
+        "mean_audio_ttfp_ms": 330.6648788948223,
+        "p95_audio_ttfp_ms": 709.0815528063104,
+        "mean_audio_rtf": 1.185347048394316,
+        "request_throughput": 3.776838734836684,
+        "mean_ttft_ms": 127.12477042805403,
+        "p95_ttft_ms": 317.2387711238116,
+        "mean_audio_icl_ms": 753.9328324799284,
+        "mean_audio_duration_s": 3.5124999999999997,
+        "verbatim": 254,
+        "audio_seconds": 899.1999999999998
+      }
+    ],
+    "off": [
+      {
+        "file": "10-off/round-1/result.json",
+        "mean_audio_ttfp_ms": 554.1675960557768,
+        "p95_audio_ttfp_ms": 919.681872241199,
+        "mean_audio_rtf": 1.538306745867023,
+        "request_throughput": 2.939896974596318,
+        "mean_ttft_ms": 293.5796456913522,
+        "p95_ttft_ms": 499.34403924271464,
+        "mean_audio_icl_ms": 946.1028919976455,
+        "mean_audio_duration_s": 3.5084375000000003,
+        "verbatim": 254,
+        "audio_seconds": 898.16
+      },
+      {
+        "file": "10-off/round-2/result.json",
+        "mean_audio_ttfp_ms": 536.6806548354361,
+        "p95_audio_ttfp_ms": 807.7290664659813,
+        "mean_audio_rtf": 1.5186060551678957,
+        "request_throughput": 2.965821621691949,
+        "mean_ttft_ms": 281.66637285357865,
+        "p95_ttft_ms": 435.19635032862425,
+        "mean_audio_icl_ms": 938.1893518653669,
+        "mean_audio_duration_s": 3.5181250000000004,
+        "verbatim": 254,
+        "audio_seconds": 900.6399999999999
+      }
+    ]
+  },
+  "means": {
+    "base": {
+      "mean_audio_ttfp_ms": 531.5080477839729,
+      "p95_audio_ttfp_ms": 864.3616851768456,
+      "mean_audio_rtf": 1.5012469328344864,
+      "request_throughput": 3.0034498828109233,
+      "mean_ttft_ms": 276.29814105421246,
+      "p95_ttft_ms": 462.18870248412713,
+      "mean_audio_icl_ms": 927.8375174206569,
+      "mean_audio_duration_s": 3.51203125,
+      "verbatim": 254.5,
+      "audio_seconds": 899.0800000000002
+    },
+    "profile": {
+      "mean_audio_ttfp_ms": 309.5891699376807,
+      "p95_audio_ttfp_ms": 626.4553325599991,
+      "mean_audio_rtf": 0.5802076053651667,
+      "request_throughput": 7.895634530347104,
+      "mean_ttft_ms": 148.8984972529579,
+      "p95_ttft_ms": 330.83205588627607,
+      "mean_audio_icl_ms": 332.5659479671788,
+      "mean_audio_duration_s": 3.5346875,
+      "verbatim": 254,
+      "audio_seconds": 904.88
+    },
+    "no-kv": {
+      "mean_audio_ttfp_ms": 316.8687087108992,
+      "p95_audio_ttfp_ms": 629.3574139708653,
+      "mean_audio_rtf": 0.7494424310091797,
+      "request_throughput": 6.053439723799362,
+      "mean_ttft_ms": 135.38271172274108,
+      "p95_ttft_ms": 324.9627402983606,
+      "mean_audio_icl_ms": 450.0378361530876,
+      "mean_audio_duration_s": 3.5104687500000002,
+      "verbatim": 254.5,
+      "audio_seconds": 898.6799999999998
+    },
+    "no-thinker": {
+      "mean_audio_ttfp_ms": 482.49641666552634,
+      "p95_audio_ttfp_ms": 778.3032744191587,
+      "mean_audio_rtf": 0.7898456887811262,
+      "request_throughput": 5.88170808870241,
+      "mean_ttft_ms": 296.35399900689663,
+      "p95_ttft_ms": 452.4854861665517,
+      "mean_audio_icl_ms": 433.5583342322352,
+      "mean_audio_duration_s": 3.5425,
+      "verbatim": 254.5,
+      "audio_seconds": 906.88
+    },
+    "no-rng": {
+      "mean_audio_ttfp_ms": 315.0460885390203,
+      "p95_audio_ttfp_ms": 641.9499026378617,
+      "mean_audio_rtf": 0.6969987690841328,
+      "request_throughput": 6.562684471674401,
+      "mean_ttft_ms": 145.25051876171347,
+      "p95_ttft_ms": 323.9735039533116,
+      "mean_audio_icl_ms": 412.9707651575194,
+      "mean_audio_duration_s": 3.5290625,
+      "verbatim": 254,
+      "audio_seconds": 903.44
+    },
+    "no-gemm": {
+      "mean_audio_ttfp_ms": 333.2002661054503,
+      "p95_audio_ttfp_ms": 624.6675523580052,
+      "mean_audio_rtf": 0.6320726470613004,
+      "request_throughput": 7.247638540537495,
+      "mean_ttft_ms": 155.91894757199043,
+      "p95_ttft_ms": 324.6271764510311,
+      "mean_audio_icl_ms": 362.96942640707175,
+      "mean_audio_duration_s": 3.5353125,
+      "verbatim": 254,
+      "audio_seconds": 905.04
+    },
+    "no-talker": {
+      "mean_audio_ttfp_ms": 315.6761395630383,
+      "p95_audio_ttfp_ms": 654.5215542428195,
+      "mean_audio_rtf": 0.6458275737700605,
+      "request_throughput": 7.077684666306018,
+      "mean_ttft_ms": 153.28352315827942,
+      "p95_ttft_ms": 324.5047820964828,
+      "mean_audio_icl_ms": 376.22483460659856,
+      "mean_audio_duration_s": 3.5365625,
+      "verbatim": 254,
+      "audio_seconds": 905.36
+    },
+    "no-shapes": {
+      "mean_audio_ttfp_ms": 391.3114931901873,
+      "p95_audio_ttfp_ms": 664.4572194200009,
+      "mean_audio_rtf": 0.6156935812435799,
+      "request_throughput": 7.491377260772174,
+      "mean_ttft_ms": 160.54414784412074,
+      "p95_ttft_ms": 331.65279350942,
+      "mean_audio_icl_ms": 337.27912387602805,
+      "mean_audio_duration_s": 3.53328125,
+      "verbatim": 254,
+      "audio_seconds": 904.52
+    },
+    "no-kv-talker": {
+      "mean_audio_ttfp_ms": 306.8144114131428,
+      "p95_audio_ttfp_ms": 717.321666481439,
+      "mean_audio_rtf": 0.8163185090592869,
+      "request_throughput": 5.494102518898014,
+      "mean_ttft_ms": 130.14887008648657,
+      "p95_ttft_ms": 335.19453345797956,
+      "mean_audio_icl_ms": 500.61942245344835,
+      "mean_audio_duration_s": 3.5115625,
+      "verbatim": 255,
+      "audio_seconds": 898.9599999999999
+    },
+    "no-kv-talker-mask": {
+      "mean_audio_ttfp_ms": 323.80330234263965,
+      "p95_audio_ttfp_ms": 736.5340090473182,
+      "mean_audio_rtf": 1.1854585838227951,
+      "request_throughput": 3.771752375458484,
+      "mean_ttft_ms": 122.09620655175968,
+      "p95_ttft_ms": 336.265339050442,
+      "mean_audio_icl_ms": 755.5187530567027,
+      "mean_audio_duration_s": 3.5125,
+      "verbatim": 254,
+      "audio_seconds": 899.1999999999998
+    },
+    "off": {
+      "mean_audio_ttfp_ms": 545.4241254456065,
+      "p95_audio_ttfp_ms": 863.7054693535902,
+      "mean_audio_rtf": 1.5284564005174595,
+      "request_throughput": 2.9528592981441335,
+      "mean_ttft_ms": 287.6230092724654,
+      "p95_ttft_ms": 467.27019478566945,
+      "mean_audio_icl_ms": 942.1461219315063,
+      "mean_audio_duration_s": 3.5132812500000004,
+      "verbatim": 254,
+      "audio_seconds": 899.3999999999999
+    }
+  },
+  "percentage_change": {
+    "no-kv-talker": {
+      "mean_audio_ttfp_ms": -42.27473832384096,
+      "p95_audio_ttfp_ms": -17.011399419598604,
+      "mean_audio_rtf": -45.62396823565823,
+      "request_throughput": 82.9263924243042,
+      "mean_ttft_ms": -52.89549557231727,
+      "p95_ttft_ms": -27.47669260273814,
+      "mean_audio_icl_ms": -46.04449453120348,
+      "mean_audio_duration_s": -0.013346976909733854
+    },
+    "no-gemm": {
+      "mean_audio_ttfp_ms": -37.31040056784298,
+      "p95_audio_ttfp_ms": -27.730767909940358,
+      "mean_audio_rtf": -57.89682341812406,
+      "request_throughput": 141.31045375574715,
+      "mean_ttft_ms": -43.568586101562815,
+      "p95_ttft_ms": -29.763065452215432,
+      "mean_audio_icl_ms": -60.88006578823099,
+      "mean_audio_duration_s": 0.6628998531832409
+    },
+    "no-thinker": {
+      "mean_audio_ttfp_ms": -9.2212397014103,
+      "p95_audio_ttfp_ms": -9.956296332140136,
+      "mean_audio_rtf": -47.387357035938926,
+      "request_throughput": 95.83173744180242,
+      "mean_ttft_ms": 7.25877411847986,
+      "p95_ttft_ms": -2.0994057763470853,
+      "mean_audio_icl_ms": -53.27217038630791,
+      "mean_audio_duration_s": 0.8675534991324341
+    },
+    "no-kv-talker-mask": {
+      "mean_audio_ttfp_ms": -39.07838203152723,
+      "p95_audio_ttfp_ms": -14.788679128387583,
+      "mean_audio_rtf": -21.035070387484822,
+      "request_throughput": 25.58066632124083,
+      "mean_ttft_ms": -55.809979000979524,
+      "p95_ttft_ms": -27.245011130061048,
+      "mean_audio_icl_ms": -18.57208413419108,
+      "mean_audio_duration_s": 0.013346976909733854
+    },
+    "profile": {
+      "mean_audio_ttfp_ms": -41.752684417769956,
+      "p95_audio_ttfp_ms": -27.523935488668926,
+      "mean_audio_rtf": -61.35162093089619,
+      "request_throughput": 162.8855096112872,
+      "mean_ttft_ms": -46.109482791003465,
+      "p95_ttft_ms": -28.4205662950756,
+      "mean_audio_icl_ms": -64.156876422534,
+      "mean_audio_duration_s": 0.6451038839702772
+    },
+    "no-talker": {
+      "mean_audio_ttfp_ms": -40.60745817881909,
+      "p95_audio_ttfp_ms": -24.27688947030241,
+      "mean_audio_rtf": -56.98058995859654,
+      "request_throughput": 135.65183180889392,
+      "mean_ttft_ms": -44.52241966832355,
+      "p95_ttft_ms": -29.78954692047514,
+      "mean_audio_icl_ms": -59.45143114578022,
+      "mean_audio_duration_s": 0.6984917916091904
+    },
+    "off": {
+      "mean_audio_ttfp_ms": 2.6182252027328934,
+      "p95_audio_ttfp_ms": -0.075919124425472,
+      "mean_audio_rtf": 1.8124578367397115,
+      "request_throughput": -1.684415809843387,
+      "mean_ttft_ms": 4.0987855274896345,
+      "p95_ttft_ms": 1.0994410452334291,
+      "mean_audio_icl_ms": 1.542145498775116,
+      "mean_audio_duration_s": 0.03559193842594954
+    },
+    "no-shapes": {
+      "mean_audio_ttfp_ms": -26.377127341403362,
+      "p95_audio_ttfp_ms": -23.12740941495398,
+      "mean_audio_rtf": -58.987854177920205,
+      "request_throughput": 149.42574549507736,
+      "mean_ttft_ms": -41.894597179855666,
+      "p95_ttft_ms": -28.242989989395095,
+      "mean_audio_icl_ms": -63.64890214682766,
+      "mean_audio_duration_s": 0.6050629532410756
+    },
+    "no-kv": {
+      "mean_audio_ttfp_ms": -40.383083561570466,
+      "p95_audio_ttfp_ms": -27.188186986550566,
+      "mean_audio_rtf": -50.07867029615398,
+      "request_throughput": 101.54955001726078,
+      "mean_ttft_ms": -51.001222372980926,
+      "p95_ttft_ms": -29.690462239387884,
+      "mean_audio_icl_ms": -51.49605101072321,
+      "mean_audio_duration_s": -0.04448992303243138
+    },
+    "no-rng": {
+      "mean_audio_ttfp_ms": -40.72599843924316,
+      "p95_audio_ttfp_ms": -25.731332884506475,
+      "mean_audio_rtf": -53.57201045079654,
+      "request_throughput": 118.5048769827448,
+      "mean_ttft_ms": -47.429787906819875,
+      "p95_ttft_ms": -29.904495239271288,
+      "mean_audio_icl_ms": -55.49104693399789,
+      "mean_audio_duration_s": 0.48494016105351534
+    }
+  }
+}

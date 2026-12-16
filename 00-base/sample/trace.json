@@ -1,0 +1,99 @@
+{
+  "id": "common_voice_en_10119832-common_voice_en_10119840",
+  "synthesis_text": "Get the trust fund to the bank early.",
+  "text_response": "Get the trust fund to the bank early.",
+  "quality": {
+    "utterance_id": "common_voice_en_10119832-common_voice_en_10119840",
+    "locale": "en",
+    "wer": 0.0,
+    "reference_raw": "Get the trust fund to the bank early.",
+    "asr_raw": "Get the trust fund to the bank early.",
+    "sim": 0.7730405330657959
+  },
+  "pcm_sha256": "fe3c3916a8b71f3e3daace268fa4760abaaa326bf4f0dae2fbd5975b86e92d45",
+  "stream": {
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "chunk_arrival_times_s": [
+      0.3432912612333894,
+      0.6381919761188328,
+      1.2255829321220517,
+      2.0135846179910004,
+      3.5023746830411255
+    ],
+    "chunk_sizes_bytes": [
+      2730,
+      7680,
+      15360,
+      30720,
+      53760
+    ],
+    "response_end_s": 3.5036499071866274
+  },
+  "stages": {
+    "0": {
+      "num_tokens_out": 10,
+      "finish_reason": "stop",
+      "audio_frames": 0,
+      "audio_duration_s": 0.0,
+      "stage_gen_time_ms": 824.2103881202638,
+      "rx_transfer_bytes": 0,
+      "rx_decode_time_ms": 0.0,
+      "rx_in_flight_time_ms": 0.0,
+      "vllm_queued_ms": 0.15341397374868393,
+      "vllm_prefill_ms": 145.5567078664899,
+      "vllm_decode_ms": 675.07962603122,
+      "vllm_num_preemptions": 0,
+      "orchestrator_dispatch_wait_ms": 0.6246659904718399,
+      "orchestrator_dispatch_wait_max_ms": 0.07887184619903564,
+      "orchestrator_dispatch_batches": 10,
+      "pipeline_timings": {
+        "queue_wait_ms": 2.355853095650673,
+        "preprocess_ms": 0.10836310684680939
+      }
+    },
+    "1": {
+      "num_tokens_out": 30,
+      "finish_reason": "stop",
+      "audio_frames": 0,
+      "audio_duration_s": 0.0,
+      "stage_gen_time_ms": 3346.389318816364,
+      "rx_transfer_bytes": 0,
+      "rx_decode_time_ms": 0.0,
+      "rx_in_flight_time_ms": 0.0,
+      "vllm_queued_ms": 155.56544298306108,
+      "vllm_prefill_ms": 116.63348786532879,
+      "vllm_decode_ms": 3073.9196399226785,
+      "vllm_num_preemptions": 0,
+      "orchestrator_dispatch_wait_ms": 1.7655403353273869,
+      "orchestrator_dispatch_wait_max_ms": 0.0785919837653637,
+      "orchestrator_dispatch_batches": 30,
+      "pipeline_timings": {
+        "queue_wait_ms": 2.355853095650673,
+        "preprocess_ms": 0.10836310684680939
+      }
+    },
+    "2": {
+      "num_tokens_out": 0,
+      "finish_reason": "stop",
+      "audio_frames": 55125,
+      "audio_duration_s": 2.296875,
+      "stage_gen_time_ms": 3390.8783909864724,
+      "rx_transfer_bytes": 0,
+      "rx_decode_time_ms": 0.0,
+      "rx_in_flight_time_ms": 0.0,
+      "vllm_queued_ms": 218.9859482459724,
+      "vllm_prefill_ms": 12.553663924336433,
+      "vllm_decode_ms": 3157.2182532399893,
+      "vllm_num_preemptions": 0,
+      "orchestrator_dispatch_wait_ms": 0.28226664289832115,
+      "orchestrator_dispatch_wait_max_ms": 0.05910126492381096,
+      "orchestrator_dispatch_batches": 5,
+      "pipeline_timings": {
+        "queue_wait_ms": 2.355853095650673,
+        "preprocess_ms": 0.10836310684680939
+      }
+    }
+  }
+}
