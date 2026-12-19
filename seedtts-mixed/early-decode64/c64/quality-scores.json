@@ -1,0 +1,1051 @@
+{
+  "seed_tts_eval_protocol": "seed-tts-eval",
+  "seed_tts_session_count": 128,
+  "seed_tts_turn_count": 128,
+  "seed_tts_content_evaluated": 128,
+  "seed_tts_content_error_mean": 0.015700502775410862,
+  "seed_tts_content_error_median": 0.0,
+  "seed_tts_request_failed": 0,
+  "seed_tts_no_pcm": 0,
+  "seed_tts_asr_failed": 0,
+  "seed_tts_empty_audio": 0,
+  "seed_tts_content_metric": "wer",
+  "seed_tts_sim_evaluated": 128,
+  "seed_tts_sim_mean": 0.8024179157800972,
+  "seed_tts_sim_median": 0.8110136389732361,
+  "seed_tts_sim_failed": 0,
+  "seed_tts_sim_skipped_no_ref": 0,
+  "seed_tts_utmos_evaluated": 0,
+  "seed_tts_utmos_mean": null,
+  "seed_tts_utmos_median": null,
+  "seed_tts_utmos_failed": 0,
+  "seed_tts_saved_audio": 0,
+  "seed_tts_save_audio_failed": 0,
+  "seed_tts_wer_eval_items": [
+    {
+      "utterance_id": "common_voice_en_10119832-common_voice_en_10119840",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Get the trust fund to the bank early.",
+      "asr_raw": "Get the trust fund to the bank early.",
+      "sim": 0.8049002289772034
+    },
+    {
+      "utterance_id": "common_voice_en_10119832-common_voice_en_10119847",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The stained glass offered a hypnotic atmosphere.",
+      "asr_raw": "The stained glass offered a hypnotic atmosphere.",
+      "sim": 0.8487964868545532
+    },
+    {
+      "utterance_id": "common_voice_en_103675-common_voice_en_103676",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "One by one, the campfires were extinguished, and the oasis fell as quiet as the desert.",
+      "asr_raw": "One by one, the campfires were extinguished and the oasis fell as quiet as the desert.",
+      "sim": 0.8295833468437195
+    },
+    {
+      "utterance_id": "common_voice_en_103675-common_voice_en_103677",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The boy knew the desert sensed his fear.",
+      "asr_raw": "The boy knew the desert, sensed his fear.",
+      "sim": 0.7879986763000488
+    },
+    {
+      "utterance_id": "common_voice_en_10933823-common_voice_en_10933822",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "When it comes to the crunch, our company will become insolvent.",
+      "asr_raw": "When it comes to the crunch, our company will become insolvent.",
+      "sim": 0.8482646942138672
+    },
+    {
+      "utterance_id": "common_voice_en_10933823-common_voice_en_10933825",
+      "locale": "en",
+      "wer": 0.16666666666666666,
+      "reference_raw": "The primary coil has fifty turns.",
+      "asr_raw": "The primary coil has 50 turns",
+      "sim": 0.8250386714935303
+    },
+    {
+      "utterance_id": "common_voice_en_120405-common_voice_en_120402",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I'm never more aware of a room's acoustics than when I'm trying to enjoy a snack I have no intention of sharing.",
+      "asr_raw": "I'm never more aware of a room's acoustics than when I'm trying to enjoy a snack I have no intention of sharing.",
+      "sim": 0.791203498840332
+    },
+    {
+      "utterance_id": "common_voice_en_120405-common_voice_en_120406",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The only shadow was that of the few scattered pine trees.",
+      "asr_raw": "The only shadow was that of the few scattered pine trees.",
+      "sim": 0.814170777797699
+    },
+    {
+      "utterance_id": "common_voice_en_1205005-common_voice_en_1205007",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The work of the tailor is seen on each side.",
+      "asr_raw": "The work of the tailor is seen on each side.",
+      "sim": 0.7579511404037476
+    },
+    {
+      "utterance_id": "common_voice_en_1205005-common_voice_en_1205008",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "NASA plans to launch the rocket tomorrow.",
+      "asr_raw": "NASA plans to launch the rocket tomorrow.",
+      "sim": 0.8406381011009216
+    },
+    {
+      "utterance_id": "common_voice_en_123125-common_voice_en_123126",
+      "locale": "en",
+      "wer": 0.07692307692307693,
+      "reference_raw": "After all, who doesn’t want to overcome new challenges and achieve great heights?",
+      "asr_raw": "After all, who doesn't want to overcome new challenges and achieve great heights?",
+      "sim": 0.8499231338500977
+    },
+    {
+      "utterance_id": "common_voice_en_123125-common_voice_en_123127",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Later, we simply let life proceed, in its own direction, toward its own fate.",
+      "asr_raw": "Later, we simply let life proceed in its own direction toward its own fate.",
+      "sim": 0.8878817558288574
+    },
+    {
+      "utterance_id": "common_voice_en_125386-common_voice_en_125388",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The two men hurried back and found the cylinder still lying in the same position.",
+      "asr_raw": "The two men hurried back and found the cylinder still lying in the same position.",
+      "sim": 0.8339906930923462
+    },
+    {
+      "utterance_id": "common_voice_en_125386-common_voice_en_125389",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I thought about the difficulties in translation that might arise.",
+      "asr_raw": "I thought about the difficulties in translation that might arise.",
+      "sim": 0.8213698863983154
+    },
+    {
+      "utterance_id": "common_voice_en_137148-common_voice_en_137152",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Elvis Presley is often called the \"King of Rock and Roll\".",
+      "asr_raw": "Elvis Presley is often called the king of rock and roll.",
+      "sim": 0.7767171263694763
+    },
+    {
+      "utterance_id": "common_voice_en_13900-common_voice_en_13901",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "We don't have the budget to produce it in studio quality.",
+      "asr_raw": "We don't have the budget to produce it in studio quality.",
+      "sim": 0.7989333868026733
+    },
+    {
+      "utterance_id": "common_voice_en_1416089-common_voice_en_1416090",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Also, will numbers be written as digits or as words?",
+      "asr_raw": "Also, will numbers be written as digits or as words?",
+      "sim": 0.8273906111717224
+    },
+    {
+      "utterance_id": "common_voice_en_1416089-common_voice_en_1416093",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I do not like sushi, so I did not really enjoy the meal.",
+      "asr_raw": "I do not like sushi, so I did not really enjoy the meal.",
+      "sim": 0.8194749355316162
+    },
+    {
+      "utterance_id": "common_voice_en_15265-common_voice_en_15266",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Large brown dog walks up a blue staircase.",
+      "asr_raw": "Large brown dog walks up a blue staircase",
+      "sim": 0.763739824295044
+    },
+    {
+      "utterance_id": "common_voice_en_15265-common_voice_en_15268",
+      "locale": "en",
+      "wer": 0.2,
+      "reference_raw": "A sky jumper falls toward the sea and the earth.",
+      "asr_raw": "A skyjumper falls toward the sea and the earth.",
+      "sim": 0.7686264514923096
+    },
+    {
+      "utterance_id": "common_voice_en_153872-common_voice_en_153873",
+      "locale": "en",
+      "wer": 0.125,
+      "reference_raw": "They set off running wildly into the trees.",
+      "asr_raw": "They set off dartivetting wildly into the trees.",
+      "sim": 0.7634512186050415
+    },
+    {
+      "utterance_id": "common_voice_en_153872-common_voice_en_153874",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "A thin circle of bright metal showed between the top and the body of the cylinder.",
+      "asr_raw": "A thin circle of bright metal showed between the top and the body of the cylinder.",
+      "sim": 0.7950291037559509
+    },
+    {
+      "utterance_id": "common_voice_en_155313-common_voice_en_155315",
+      "locale": "en",
+      "wer": 0.058823529411764705,
+      "reference_raw": "Replace the Ts in Tim Tebow's name with any other consonant to get a Star Wars character",
+      "asr_raw": "Replace the T's in Tim Tebow's name with any other consonant to get a Star Wars character.",
+      "sim": 0.8242472410202026
+    },
+    {
+      "utterance_id": "common_voice_en_15734837-common_voice_en_15734838",
+      "locale": "en",
+      "wer": 0.14285714285714285,
+      "reference_raw": "Tyler, Lucy, Michelle, we're going to space!",
+      "asr_raw": "Pilar, Lucy, Michelle, we're going to space!",
+      "sim": 0.8394486904144287
+    },
+    {
+      "utterance_id": "common_voice_en_15735839-common_voice_en_15735837",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Get out of this!",
+      "asr_raw": "Get out of this!",
+      "sim": 0.5800895690917969
+    },
+    {
+      "utterance_id": "common_voice_en_15903802-common_voice_en_15903807",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Thousands of people die every year as a consequence of air pollution.",
+      "asr_raw": "Thousands of people die every year as a consequence of air pollution.",
+      "sim": 0.8803581595420837
+    },
+    {
+      "utterance_id": "common_voice_en_15903802-common_voice_en_15903815",
+      "locale": "en",
+      "wer": 0.1,
+      "reference_raw": "History teaches us that humans do not learn from history.",
+      "asr_raw": "History teaches us that humans did not learn from history.",
+      "sim": 0.8753018379211426
+    },
+    {
+      "utterance_id": "common_voice_en_16666041-common_voice_en_16666040",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I was well, but I'm all the better for being here.",
+      "asr_raw": "I was well, but I'm all the better for being here.",
+      "sim": 0.7625472545623779
+    },
+    {
+      "utterance_id": "common_voice_en_167249-common_voice_en_167246",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "what is the forecast for California for rain",
+      "asr_raw": "What is the forecast for California for rain?",
+      "sim": 0.8029897809028625
+    },
+    {
+      "utterance_id": "common_voice_en_167249-common_voice_en_167247",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Take these capsules over to Mrs. David's house.",
+      "asr_raw": "Take these capsules over to Mrs. David's house.",
+      "sim": 0.7589202523231506
+    },
+    {
+      "utterance_id": "common_voice_en_17147545-common_voice_en_17147546",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Lions hunt their prey with sprints, whereas wolves take advantage of their stamina.",
+      "asr_raw": "Lions hunt their prey with sprints whereas wolves take advantage of their stamina.",
+      "sim": 0.8780429363250732
+    },
+    {
+      "utterance_id": "common_voice_en_17161-common_voice_en_17159",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "He must be disguised to avoid encounters with thieves.",
+      "asr_raw": "He must be disguised to avoid encounters with thieves.",
+      "sim": 0.8327631950378418
+    },
+    {
+      "utterance_id": "common_voice_en_17161-common_voice_en_17160",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The area was swirling in dust so intense that it hid the moon from view.",
+      "asr_raw": "The area was swirling in dust so intense that it hid the moon from view.",
+      "sim": 0.7982675433158875
+    },
+    {
+      "utterance_id": "common_voice_en_17249419-common_voice_en_17249428",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I heard the land where the hobbits live, the Shire, has actually been filmed in New Zealand.",
+      "asr_raw": "I heard the land where the hobbits live, the Shire, has actually been filmed in New Zealand.",
+      "sim": 0.8902806043624878
+    },
+    {
+      "utterance_id": "common_voice_en_17255102-common_voice_en_17255101",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The salesman was like the rest of them, untrustworthy.",
+      "asr_raw": "The salesman was like the rest of them, untrustworthy.",
+      "sim": 0.774658203125
+    },
+    {
+      "utterance_id": "common_voice_en_17256676-common_voice_en_17256678",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "To her amazement, she found a supermarket trolley lying on the seabed.",
+      "asr_raw": "To her amazement, she found a supermarket trolley lying on the seabed.",
+      "sim": 0.8648005723953247
+    },
+    {
+      "utterance_id": "common_voice_en_17259121-common_voice_en_17259122",
+      "locale": "en",
+      "wer": 0.16666666666666666,
+      "reference_raw": "This pepperoni tastes off, she said.",
+      "asr_raw": "This pepperoni tastes soft, she said.",
+      "sim": 0.7972840666770935
+    },
+    {
+      "utterance_id": "common_voice_en_17263752-common_voice_en_17263750",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Try to make eye contact with a stranger on the bus, and hold it for five seconds, without speaking.",
+      "asr_raw": "Try to make eye contact with a stranger on the bus and hold it for five seconds without speaking.",
+      "sim": 0.8407618403434753
+    },
+    {
+      "utterance_id": "common_voice_en_17263752-common_voice_en_17263755",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Spain is producing lots of lettuce, paprika and tomatoes.",
+      "asr_raw": "Spain is producing lots of lettuce, paprika and tomatoes.",
+      "sim": 0.8587799668312073
+    },
+    {
+      "utterance_id": "common_voice_en_17263780-common_voice_en_17263781",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The more you read, the better you will be understood.",
+      "asr_raw": "The more you read, the better you will be understood.",
+      "sim": 0.8117185831069946
+    },
+    {
+      "utterance_id": "common_voice_en_17263780-common_voice_en_17263782",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "If my stepfather sold this old sculpture, he'd probably become a millionaire.",
+      "asr_raw": "If my stepfather sold this old sculpture, he'd probably become a millionaire.",
+      "sim": 0.817994236946106
+    },
+    {
+      "utterance_id": "common_voice_en_17267923-common_voice_en_17267922",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Can we please leave now?",
+      "asr_raw": "Can we please leave now?",
+      "sim": 0.6801122426986694
+    },
+    {
+      "utterance_id": "common_voice_en_17268075-common_voice_en_17268076",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Contrary to common belief, children won't gain computer literacy, if you just hand them tablet computers and smartphones.",
+      "asr_raw": "Contrary to common belief, children won't gain computer literacy if you just hand them tablet computers and smartphones.",
+      "sim": 0.8222687840461731
+    },
+    {
+      "utterance_id": "common_voice_en_17271507-common_voice_en_17271509",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Regarding your request, I have decided to heed your warnings.",
+      "asr_raw": "Regarding your request, I have decided to heed your warnings.",
+      "sim": 0.7875468730926514
+    },
+    {
+      "utterance_id": "common_voice_en_17271507-common_voice_en_17271510",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "It was such a thrill, her veins were pumped full of adrenaline.",
+      "asr_raw": "It was such a thrill, her veins were pumped full of adrenaline.",
+      "sim": 0.7867798209190369
+    },
+    {
+      "utterance_id": "common_voice_en_17274522-common_voice_en_17274523",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Nora finds herself ugly, because she has pimples.",
+      "asr_raw": "Nora finds herself ugly because she has pimples.",
+      "sim": 0.8089675903320312
+    },
+    {
+      "utterance_id": "common_voice_en_17274522-common_voice_en_17274525",
+      "locale": "en",
+      "wer": 0.25,
+      "reference_raw": "Ninety five lines and no more, that's it.",
+      "asr_raw": "95 lines and no more. That's it.",
+      "sim": 0.7365233302116394
+    },
+    {
+      "utterance_id": "common_voice_en_17274533-common_voice_en_17274531",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "If possible, we'd like the papers a week before and after each of these dates please.",
+      "asr_raw": "If possible, we'd like the papers a week before and after each of these dates, please.",
+      "sim": 0.8012187480926514
+    },
+    {
+      "utterance_id": "common_voice_en_17275818-common_voice_en_17275816",
+      "locale": "en",
+      "wer": 0.08333333333333333,
+      "reference_raw": "Television can make you dumb, but it can also be good education.",
+      "asr_raw": "Talavaging can make you dumb, but it can also be good education.",
+      "sim": 0.8331819772720337
+    },
+    {
+      "utterance_id": "common_voice_en_17275818-common_voice_en_17275817",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Ladies and gentlemen, this wagon is going to be detached.",
+      "asr_raw": "Ladies and gentlemen, this wagon is going to be detached.",
+      "sim": 0.7943550944328308
+    },
+    {
+      "utterance_id": "common_voice_en_17277080-common_voice_en_17277082",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Three weeks later, he was feeling a lot better.",
+      "asr_raw": "Three weeks later he was feeling a lot better",
+      "sim": 0.8337963819503784
+    },
+    {
+      "utterance_id": "common_voice_en_17277080-common_voice_en_17277083",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Little thieves are hanged, but great ones escape.",
+      "asr_raw": "Little thieves are hanged, but great ones escape.",
+      "sim": 0.8223960399627686
+    },
+    {
+      "utterance_id": "common_voice_en_17278904-common_voice_en_17278905",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "With skin and hair completely, thoroughly out and out.",
+      "asr_raw": "with skin and hair completely, thoroughly out and out.",
+      "sim": 0.8397045135498047
+    },
+    {
+      "utterance_id": "common_voice_en_17278904-common_voice_en_17278909",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "This part of the town was half residential, half industrial.",
+      "asr_raw": "This part of the town was half residential, half industrial.",
+      "sim": 0.8240602016448975
+    },
+    {
+      "utterance_id": "common_voice_en_17281385-common_voice_en_17281386",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "As he couldn't prove his innocence, he was brought to the detention zone, as if guilty.",
+      "asr_raw": "As he couldn't prove his innocence, he was brought to the detention zone as if guilty.",
+      "sim": 0.8018430471420288
+    },
+    {
+      "utterance_id": "common_voice_en_17281385-common_voice_en_17281393",
+      "locale": "en",
+      "wer": 0.1,
+      "reference_raw": "Lifeguards were standing on a tower, staring at the water.",
+      "asr_raw": "Lathgars were standing on a tower, staring at the water.",
+      "sim": 0.8324812650680542
+    },
+    {
+      "utterance_id": "common_voice_en_17288057-common_voice_en_17288056",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Where did that come from?",
+      "asr_raw": "Where did that come from?",
+      "sim": 0.7126396298408508
+    },
+    {
+      "utterance_id": "common_voice_en_17288057-common_voice_en_17288059",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Did you really think it through?",
+      "asr_raw": "Did you really think it through?",
+      "sim": 0.7594394683837891
+    },
+    {
+      "utterance_id": "common_voice_en_17324784-common_voice_en_17324785",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Despite years of research, the problem remained intractable.",
+      "asr_raw": "Despite years of research, the problem remained intractable.",
+      "sim": 0.7835416197776794
+    },
+    {
+      "utterance_id": "common_voice_en_17324784-common_voice_en_17324786",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "As independent studies document, the Neanderthals developed simple tools such as spears.",
+      "asr_raw": "As independent studies document, the Neanderthals developed simple tools such as spears,",
+      "sim": 0.7954510450363159
+    },
+    {
+      "utterance_id": "common_voice_en_17347410-common_voice_en_17347409",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Worryingly, the radio signal became weaker.",
+      "asr_raw": "Worryingly, the radio signal became weaker.",
+      "sim": 0.779043436050415
+    },
+    {
+      "utterance_id": "common_voice_en_17352169-common_voice_en_17352173",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "This swallow is twittering without Internet connection and has a swarm of followers.",
+      "asr_raw": "This swallow is twittering without internet connection and has a swarm of followers.",
+      "sim": 0.8131855726242065
+    },
+    {
+      "utterance_id": "common_voice_en_173534-common_voice_en_173537",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Strip down the rig until you know exactly where the error is located.",
+      "asr_raw": "Strip down the rig until you know exactly where the error is located.",
+      "sim": 0.8485763669013977
+    },
+    {
+      "utterance_id": "common_voice_en_173534-common_voice_en_173540",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I like the avenger of the new episode, he really is a badass.",
+      "asr_raw": "I like the Avenger of the new episode. He really is a badass.",
+      "sim": 0.8301778435707092
+    },
+    {
+      "utterance_id": "common_voice_en_17369337-common_voice_en_17369336",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Does the new splinter cell game come with a multiplayer mode?",
+      "asr_raw": "Does the new Splinter Cell game come with a multiplayer mode?",
+      "sim": 0.7086097598075867
+    },
+    {
+      "utterance_id": "common_voice_en_17369851-common_voice_en_17369849",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Do you know what they're up to?",
+      "asr_raw": "Do you know what they're up to?",
+      "sim": 0.6414610147476196
+    },
+    {
+      "utterance_id": "common_voice_en_17375252-common_voice_en_17375256",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "With skin and hair completely, thoroughly out and out.",
+      "asr_raw": "with skin and hair completely, thoroughly out and out.",
+      "sim": 0.7349951863288879
+    },
+    {
+      "utterance_id": "common_voice_en_17380945-common_voice_en_17380947",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Sooner or later, they'll find out how to read these hieroglyphics.",
+      "asr_raw": "Sooner or later, they'll find out how to read these hieroglyphics",
+      "sim": 0.7927640676498413
+    },
+    {
+      "utterance_id": "common_voice_en_17389076-common_voice_en_17389120",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Can you do your babysitting from outside my office?",
+      "asr_raw": "Can you do your babysitting from outside my office?",
+      "sim": 0.8343229293823242
+    },
+    {
+      "utterance_id": "common_voice_en_17389984-common_voice_en_17389987",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Never advertise razors by shaving a monkey, it's cruel and results in lawsuits.",
+      "asr_raw": "Never advertise razors by shaving a monkey. It's cruel and results in lawsuits.",
+      "sim": 0.8171370029449463
+    },
+    {
+      "utterance_id": "common_voice_en_17389984-common_voice_en_17389988",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Technically, breaking a mirror is not five years, but seven years of bad luck.",
+      "asr_raw": "Technically, breaking a mirror is not five years, but seven years of bad luck.",
+      "sim": 0.7804023027420044
+    },
+    {
+      "utterance_id": "common_voice_en_17401431-common_voice_en_17401433",
+      "locale": "en",
+      "wer": 0.1,
+      "reference_raw": "Well, this exactly happens in an old story from Norwegia.",
+      "asr_raw": "Well, this exactly happens in an old story from Norway.",
+      "sim": 0.8489633202552795
+    },
+    {
+      "utterance_id": "common_voice_en_17406452-common_voice_en_17406455",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Yeah, I had a bit of a poke at that and failed to work out what was wrong.",
+      "asr_raw": "Yeah, I had a bit of a poke at that and failed to work out what was wrong.",
+      "sim": 0.8070307970046997
+    },
+    {
+      "utterance_id": "common_voice_en_17406452-common_voice_en_17406466",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "When you're at a party and somebody says \"banana bread\", a sniper might be near you.",
+      "asr_raw": "When you're at a party and somebody says, banana bread, a sniper might be near you.",
+      "sim": 0.8420065641403198
+    },
+    {
+      "utterance_id": "common_voice_en_17406732-common_voice_en_17406734",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "They both stormed out, neither thinking to fill me in on where they were going.",
+      "asr_raw": "They both stormed out, neither thinking to fill me in on where they were going.",
+      "sim": 0.8527510166168213
+    },
+    {
+      "utterance_id": "common_voice_en_17406732-common_voice_en_17406735",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "When you're at a party and somebody says \"banana bread\", a sniper might be near you.",
+      "asr_raw": "When you're at a party and somebody says, banana bread, a sniper might be near you.",
+      "sim": 0.8497930765151978
+    },
+    {
+      "utterance_id": "common_voice_en_17429166-common_voice_en_17429168",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Will no one go?",
+      "asr_raw": "Will no one go?",
+      "sim": 0.5838248133659363
+    },
+    {
+      "utterance_id": "common_voice_en_17429166-common_voice_en_17429171",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "One key is for encryption, the other one for decryption.",
+      "asr_raw": "One key is for encryption, the other one for decryption.",
+      "sim": 0.8430603742599487
+    },
+    {
+      "utterance_id": "common_voice_en_17442686-common_voice_en_17442688",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Do the roses compete in athletic events?",
+      "asr_raw": "Do the Roses compete in athletic events?",
+      "sim": 0.7889024615287781
+    },
+    {
+      "utterance_id": "common_voice_en_17444666-common_voice_en_17444667",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "He paused, looked back at the house, but then pocketed the keys, opened the gate and strode down the path quickly.",
+      "asr_raw": "He paused, looked back at the house, but then pocketed the keys, opened the gate, and strode down the path quickly.",
+      "sim": 0.8306471705436707
+    },
+    {
+      "utterance_id": "common_voice_en_17444666-common_voice_en_17444668",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "To summarize, our comprehensive survey discloses the true versatility of their method.",
+      "asr_raw": "To summarize, our comprehensive survey discloses the true versatility of their method.",
+      "sim": 0.8459032773971558
+    },
+    {
+      "utterance_id": "common_voice_en_17451108-common_voice_en_17451109",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "He always stutters when he's nervous, that's why he delegated the speech.",
+      "asr_raw": "He always stutters when he's nervous, that's why he delegated the speech.",
+      "sim": 0.7973785400390625
+    },
+    {
+      "utterance_id": "common_voice_en_17502-common_voice_en_17503",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Songs are made to make you feel.",
+      "asr_raw": "Songs are made to make you feel.",
+      "sim": 0.7007066607475281
+    },
+    {
+      "utterance_id": "common_voice_en_17519982-common_voice_en_17519985",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Real schools, secondary schools giving a general practical education.",
+      "asr_raw": "Real schools, secondary schools, giving a general practical education.",
+      "sim": 0.886551022529602
+    },
+    {
+      "utterance_id": "common_voice_en_17519982-common_voice_en_17519988",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Well, you shouldn't have any trouble then.",
+      "asr_raw": "Well, you shouldn't have any trouble then.",
+      "sim": 0.7939007878303528
+    },
+    {
+      "utterance_id": "common_voice_en_175348-common_voice_en_175349",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Any edition is fine, and I use the premium edition.",
+      "asr_raw": "Any edition is fine and I use the premium edition.",
+      "sim": 0.8103086948394775
+    },
+    {
+      "utterance_id": "common_voice_en_175348-common_voice_en_175350",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "If you just read the code, you'll miss out on why I made certain decisions.",
+      "asr_raw": "If you just read the code, you'll miss out on why I made certain decisions.",
+      "sim": 0.8676735758781433
+    },
+    {
+      "utterance_id": "common_voice_en_17578783-common_voice_en_17578780",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Come on, just stop thinking about it.",
+      "asr_raw": "Come on, just stop thinking about it.",
+      "sim": 0.7219115495681763
+    },
+    {
+      "utterance_id": "common_voice_en_17578783-common_voice_en_17578781",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Did the president just lie again?",
+      "asr_raw": "Did the president just lie again?",
+      "sim": 0.8160172700881958
+    },
+    {
+      "utterance_id": "common_voice_en_17662945-common_voice_en_17662954",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "When the carpet and the curtains caught fire, it was getting warm.",
+      "asr_raw": "When the carpet and the curtains caught fire, it was getting warm.",
+      "sim": 0.8532620668411255
+    },
+    {
+      "utterance_id": "common_voice_en_17662945-common_voice_en_17662956",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The results of the test were inconclusive, and it has not been repeated.",
+      "asr_raw": "The results of the test were inconclusive and it has not been repeated.",
+      "sim": 0.8841977119445801
+    },
+    {
+      "utterance_id": "common_voice_en_17718576-common_voice_en_17718578",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "There was no replacement for armed forces lost in the fight.",
+      "asr_raw": "There was no replacement for armed forces lost in the fight.",
+      "sim": 0.8410379886627197
+    },
+    {
+      "utterance_id": "common_voice_en_17727889-common_voice_en_17727904",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The logs fell and tumbled into the clear stream.",
+      "asr_raw": "The logs fell and tumbled into the clear stream.",
+      "sim": 0.8313795924186707
+    },
+    {
+      "utterance_id": "common_voice_en_17727889-common_voice_en_17727905",
+      "locale": "en",
+      "wer": 0.16666666666666666,
+      "reference_raw": "My grandmother has Type One diabetes.",
+      "asr_raw": "My grandmother has type 1 diabetes.",
+      "sim": 0.8139810562133789
+    },
+    {
+      "utterance_id": "common_voice_en_17729945-common_voice_en_17729943",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "I'm going with Clara to buy some pillows and bolsters.",
+      "asr_raw": "I'm going with Clara to buy some pillows and bolsters.",
+      "sim": 0.8094895482063293
+    },
+    {
+      "utterance_id": "common_voice_en_17729945-common_voice_en_17729944",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The loss exposed the city to foreign attackers.",
+      "asr_raw": "The loss exposed the city to foreign attackers.",
+      "sim": 0.8398619890213013
+    },
+    {
+      "utterance_id": "common_voice_en_17736608-common_voice_en_17736610",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Little thieves are hanged, but great ones escape.",
+      "asr_raw": "Little thieves are hanged, but great ones escape.",
+      "sim": 0.8004489541053772
+    },
+    {
+      "utterance_id": "common_voice_en_17738848-common_voice_en_17744571",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "For a long time, the city's downfall was attributed to its second sacking.",
+      "asr_raw": "For a long time, the city's downfall was attributed to its second sacking.",
+      "sim": 0.8008445501327515
+    },
+    {
+      "utterance_id": "common_voice_en_17738848-common_voice_en_19083939",
+      "locale": "en",
+      "wer": 0.09090909090909091,
+      "reference_raw": "It is also used as an initial ingredient in homeopathic remedies.",
+      "asr_raw": "It was also used as an initial ingredient in homeopathic remedies.",
+      "sim": 0.8352686762809753
+    },
+    {
+      "utterance_id": "common_voice_en_17781154-common_voice_en_17781153",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Keep the hatch tight and the watch constant.",
+      "asr_raw": "Keep the hatch tight and the watch constant.",
+      "sim": 0.8040992617607117
+    },
+    {
+      "utterance_id": "common_voice_en_17784-common_voice_en_17785",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Then why should they be surprised when they see one?",
+      "asr_raw": "Then why should they be surprised when they see one?",
+      "sim": 0.7331094145774841
+    },
+    {
+      "utterance_id": "common_voice_en_17784-common_voice_en_17786",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The virus spread faster than wildfire.",
+      "asr_raw": "The virus spread faster than wildfire.",
+      "sim": 0.77528315782547
+    },
+    {
+      "utterance_id": "common_voice_en_177895-common_voice_en_177894",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "A dog with a water pack is walking through clear green water.",
+      "asr_raw": "A dog with a water pack is walking through clear green water.",
+      "sim": 0.7711421251296997
+    },
+    {
+      "utterance_id": "common_voice_en_177895-common_voice_en_177898",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "A man is taking a look at the food products.",
+      "asr_raw": "A man is taking a look at the food products.",
+      "sim": 0.7322824001312256
+    },
+    {
+      "utterance_id": "common_voice_en_17817002-common_voice_en_17817003",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "For a long time, the city's downfall was attributed to its second sacking.",
+      "asr_raw": "For a long time, the city's downfall was attributed to its second sacking.",
+      "sim": 0.86698317527771
+    },
+    {
+      "utterance_id": "common_voice_en_17817002-common_voice_en_17817005",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The famous Mona Lisa painting was painted by Leonardo Da Vinci.",
+      "asr_raw": "The famous Mona Lisa painting was painted by Leonardo da Vinci.",
+      "sim": 0.8368411064147949
+    },
+    {
+      "utterance_id": "common_voice_en_17830764-common_voice_en_17830762",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Are they twins or just normal siblings?",
+      "asr_raw": "Are they twins or just normal siblings?",
+      "sim": 0.8338120579719543
+    },
+    {
+      "utterance_id": "common_voice_en_17830764-common_voice_en_17830783",
+      "locale": "en",
+      "wer": 0.18181818181818182,
+      "reference_raw": "Today, people in the city are very thankful for this fact.",
+      "asr_raw": "Tech Dad, people in the city are very thankful for this fact.",
+      "sim": 0.8551079630851746
+    },
+    {
+      "utterance_id": "common_voice_en_17837104-common_voice_en_17837105",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The light danced across the lake.",
+      "asr_raw": "The light danced across the lake.",
+      "sim": 0.6365326046943665
+    },
+    {
+      "utterance_id": "common_voice_en_17851231-common_voice_en_17851248",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Lush ferns grow on the lofty rocks.",
+      "asr_raw": "Lush ferns grow on the lofty rocks.",
+      "sim": 0.8404797911643982
+    },
+    {
+      "utterance_id": "common_voice_en_17851231-common_voice_en_17851256",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "A rich farm is rare in this sandy waste.",
+      "asr_raw": "A rich farm is rare in this sandy waste.",
+      "sim": 0.7789340019226074
+    },
+    {
+      "utterance_id": "common_voice_en_17854896-common_voice_en_17854894",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "To wish one well To wish one ill.",
+      "asr_raw": "to wish one well, to wish one ill,",
+      "sim": 0.8080741167068481
+    },
+    {
+      "utterance_id": "common_voice_en_17854896-common_voice_en_17854897",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Verify the contents of the website.",
+      "asr_raw": "Verify the contents of the website.",
+      "sim": 0.8029378652572632
+    },
+    {
+      "utterance_id": "common_voice_en_17861335-common_voice_en_17861337",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "It changes color when you say the words \"blue sponge\".",
+      "asr_raw": "It changes color when you say the words blue sponge.",
+      "sim": 0.8332481384277344
+    },
+    {
+      "utterance_id": "common_voice_en_17861489-common_voice_en_17861487",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Not to know how to sign one's name.",
+      "asr_raw": "not to know how to sign one's name.",
+      "sim": 0.7552474737167358
+    },
+    {
+      "utterance_id": "common_voice_en_17874600-common_voice_en_17874601",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "An automobile will arrive at the end of the alley in half an hour, you are to get inside.",
+      "asr_raw": "An automobile will arrive at the end of the alley in half an hour. You are to get inside.",
+      "sim": 0.797309160232544
+    },
+    {
+      "utterance_id": "common_voice_en_17874600-common_voice_en_17874602",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Without understanding the actual physics, some animals exploit total internal reflection for catching fish.",
+      "asr_raw": "Without understanding the actual physics, some animals exploit total internal reflection for catching fish.",
+      "sim": 0.8712484836578369
+    },
+    {
+      "utterance_id": "common_voice_en_17875915-common_voice_en_17875925",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The grass is always greener on the other side of the fence.",
+      "asr_raw": "The grass is always greener on the other side of the fence.",
+      "sim": 0.8246532678604126
+    },
+    {
+      "utterance_id": "common_voice_en_17879420-common_voice_en_17879418",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Every cloud has a silver lining.",
+      "asr_raw": "Every cloud has a silver lining.",
+      "sim": 0.7567611932754517
+    },
+    {
+      "utterance_id": "common_voice_en_17879420-common_voice_en_17879438",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "The irrigation system will be fixed within a week.",
+      "asr_raw": "The irrigation system will be fixed within a week.",
+      "sim": 0.7853378057479858
+    },
+    {
+      "utterance_id": "common_voice_en_17880926-common_voice_en_17880932",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "A rich farm is rare in this sandy waste.",
+      "asr_raw": "A rich farm is rare in this sandy waste.",
+      "sim": 0.8454482555389404
+    },
+    {
+      "utterance_id": "common_voice_en_17889905-common_voice_en_17889907",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "For most owners of the car model, the issue isn't noticeable.",
+      "asr_raw": "For most owners of the car model, the issue isn't noticeable.",
+      "sim": 0.784964382648468
+    },
+    {
+      "utterance_id": "common_voice_en_17893247-common_voice_en_17893246",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "We strolled along the promenade and through the mall.",
+      "asr_raw": "We strolled along the promenade and through the mall.",
+      "sim": 0.7732276320457458
+    },
+    {
+      "utterance_id": "common_voice_en_17893247-common_voice_en_17893250",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "For a start, we both know that I have it.",
+      "asr_raw": "For a start, we both know that I have it.",
+      "sim": 0.7507553100585938
+    },
+    {
+      "utterance_id": "common_voice_en_17899910-common_voice_en_17899909",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Please shut the door.",
+      "asr_raw": "Please shut the door.",
+      "sim": 0.7124506235122681
+    },
+    {
+      "utterance_id": "common_voice_en_17920116-common_voice_en_17920112",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Appearances are deceptive.",
+      "asr_raw": "Appearances are deceptive.",
+      "sim": 0.6475460529327393
+    },
+    {
+      "utterance_id": "common_voice_en_17986345-common_voice_en_17986347",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "Fine, what makes you think I'd answer you truthfully?",
+      "asr_raw": "Fine. What makes you think I'd answer you truthfully?",
+      "sim": 0.8365176320075989
+    },
+    {
+      "utterance_id": "common_voice_en_18012457-common_voice_en_18012447",
+      "locale": "en",
+      "wer": 0.0,
+      "reference_raw": "One of the world's biggest problems is the growth of the human population.",
+      "asr_raw": "One of the world's biggest problems is the growth of the human population.",
+      "sim": 0.880744218826294
+    }
+  ],
+  "evaluator_sha256": "55f291ef5aa2b989c4443d05c09073b32c6404c7dd9fa697af34bfab9c98b9b5"
+}

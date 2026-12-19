@@ -1,0 +1,121 @@
+{
+  "decode64": {
+    "commit": "9ae4449a09200793ff3d4e8f5c634d47151efa26",
+    "patches": [],
+    "c64": {
+      "mean_audio_rtf": 1.6933636227829454,
+      "request_throughput": 10.360307366251694,
+      "mean_audio_ttfp_ms": 753.1887637187538,
+      "p95_audio_ttfp_ms": 2024.2669609957375,
+      "mean_ttft_ms": 264.0182536019893,
+      "mean_e2el_ms": 6031.531721007468,
+      "wer": 0.011951885940856529,
+      "sim": 0.8001964194700122
+    },
+    "c16": {
+      "mean_audio_rtf": 0.5982087955080935,
+      "request_throughput": 7.657140584718889,
+      "mean_audio_ttfp_ms": 314.1555862648602,
+      "p95_audio_ttfp_ms": 633.1736855208874,
+      "mean_ttft_ms": 138.31107986425195,
+      "mean_e2el_ms": 2047.2218724698905,
+      "wer": 0.013507708590429178,
+      "sim": 0.8037116676568985
+    }
+  },
+  "prefill384": {
+    "commit": "9ae4449a09200793ff3d4e8f5c634d47151efa26",
+    "patches": [
+      "prefill.patch"
+    ],
+    "c64": {
+      "mean_audio_rtf": 1.4152477450624805,
+      "request_throughput": 12.77901728769281,
+      "mean_audio_ttfp_ms": 1632.9768557334319,
+      "p95_audio_ttfp_ms": 2055.021544068586,
+      "mean_ttft_ms": 354.5737997051219,
+      "mean_e2el_ms": 4867.2494395864305,
+      "wer": 0.033017647436305524,
+      "sim": 0.8032498597167432
+    },
+    "c16": {
+      "mean_audio_rtf": 0.5673725717659059,
+      "request_throughput": 8.080807694592693,
+      "mean_audio_ttfp_ms": 284.8190434024218,
+      "p95_audio_ttfp_ms": 524.6456543100066,
+      "mean_ttft_ms": 143.28705669686315,
+      "mean_e2el_ms": 1934.2944553836787,
+      "wer": 0.014217935863156452,
+      "sim": 0.8028021198697388
+    }
+  },
+  "grouped": {
+    "commit": "9ae4449a09200793ff3d4e8f5c634d47151efa26",
+    "patches": [
+      "prefill.patch",
+      "group.patch"
+    ],
+    "c64": {
+      "mean_audio_rtf": 1.1610464523520125,
+      "request_throughput": 15.176663888202441,
+      "mean_audio_ttfp_ms": 694.857105929259,
+      "p95_audio_ttfp_ms": 1825.1400790759362,
+      "mean_ttft_ms": 334.2445782154755,
+      "mean_e2el_ms": 4066.4340698331216,
+      "wer": 0.014339681458247634,
+      "sim": 0.8028092768508941
+    },
+    "c16": {
+      "mean_audio_rtf": 0.5598235018810186,
+      "request_throughput": 8.208421706277663,
+      "mean_audio_ttfp_ms": 282.22665863813745,
+      "p95_audio_ttfp_ms": 532.7458633109927,
+      "mean_ttft_ms": 144.93611087982572,
+      "mean_e2el_ms": 1907.5349414069933,
+      "wer": 0.014217935863156452,
+      "sim": 0.8032482117414474
+    }
+  },
+  "early-upstream": {
+    "commit": "608da02ed0ddb6d28fb640fd4603034b8751bb87",
+    "patches": [],
+    "c64": {
+      "mean_audio_rtf": 3.6505948583741112,
+      "request_throughput": 4.716096683935805,
+      "mean_audio_ttfp_ms": 1031.6450566106141,
+      "p95_audio_ttfp_ms": 1909.6652826061472,
+      "mean_ttft_ms": 357.90721875673626,
+      "mean_e2el_ms": 13074.72245044255,
+      "wer": 0.019848004579162668,
+      "sim": 0.8028256138786674
+    }
+  },
+  "early-decode16": {
+    "commit": "e47ec7b053f3ee0e9393e21c6d6af69f005b4056",
+    "patches": [],
+    "c64": {
+      "mean_audio_rtf": 3.44972987825677,
+      "request_throughput": 4.998370321463931,
+      "mean_audio_ttfp_ms": 963.9228382034162,
+      "p95_audio_ttfp_ms": 2312.9937210003845,
+      "mean_ttft_ms": 237.58177291529137,
+      "mean_e2el_ms": 12370.641703427737,
+      "wer": 0.011866785900503005,
+      "sim": 0.802462543360889
+    }
+  },
+  "early-decode64": {
+    "commit": "9ae4449a09200793ff3d4e8f5c634d47151efa26",
+    "patches": [],
+    "c64": {
+      "mean_audio_rtf": 1.8257767140560874,
+      "request_throughput": 9.670628805026197,
+      "mean_audio_ttfp_ms": 967.3422608962028,
+      "p95_audio_ttfp_ms": 2278.849476226605,
+      "mean_ttft_ms": 360.75842656964596,
+      "mean_e2el_ms": 6469.633116354089,
+      "wer": 0.015700502775410862,
+      "sim": 0.8024179157800972
+    }
+  }
+}

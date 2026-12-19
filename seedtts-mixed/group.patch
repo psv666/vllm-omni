@@ -1,0 +1,58 @@
+--- a/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni_code2wav.py
++++ b/vllm_omni/model_executor/models/qwen3_omni/qwen3_omni_code2wav.py
+@@ -647,7 +647,13 @@
+         batch, width = int(codes.shape[0]), int(codes.shape[-1])
+         graphs = self._cudagraph_wrapper if self._cudagraph_enabled else None
+         batch_sizes = getattr(self, "_streaming_batch_sizes", None)
+-        if graphs is not None and batch_sizes and batch > 1:
++        if batch > 1 and getattr(graphs, "_targets", None):
++            from vllm_omni.platforms.npu.models.group_by_window import group_by_window
++
++            groups = group_by_window(code_seq_lens, width, graphs._targets)
++            if len(groups) > 1:
++                logger.info_once("Code2Wav grouped mixed windows active")
++        elif graphs is not None and batch_sizes and batch > 1:
+             groups = plan_decode_groups(
+                 code_seq_lens, graphs._get_padded_size, lambda size: batch_sizes.get(size, (1,))
+             )
+--- /dev/null
++++ b/vllm_omni/platforms/npu/models/group_by_window.py
+@@ -0,0 +1,38 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++"""Exploratory planner for causal right-padded NPU audio graphs."""
++
++
++def group_by_window(lengths, width, targets, overhead=70):
++    """Minimize padded frames plus a fixed per-replay cost.
++
++    The cheapest plan for a shorter sorted prefix never costs more, since
++    deleting its last row cannot make a captured shape ineligible. For each
++    possible last bucket it therefore suffices to fill that bucket first.
++    """
++    count = len(lengths)
++    direct = [(list(range(count)), width)]
++    if count < 2 or not targets or min(lengths) < 1 or max(lengths) != width:
++        return direct
++    order = sorted(range(count), key=lengths.__getitem__)
++    best = [(0, 0, 0)]
++    for end in range(1, count + 1):
++        limit = lengths[order[end - 1]]
++        choices = []
++        for rows, frames in targets:
++            if frames >= limit:
++                start = max(0, end - rows)
++                cost, calls, _ = best[start]
++                choices.append((cost + rows * frames + overhead, calls + 1, start))
++        if not choices:
++            return direct
++        best.append(min(choices))
++    if best[count][1] == 1:
++        return direct
++    groups = []
++    end = count
++    while end:
++        start = best[end][2]
++        groups.append((order[start:end], lengths[order[end - 1]]))
++        end = start
++    return list(reversed(groups))
