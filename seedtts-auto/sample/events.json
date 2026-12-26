@@ -1,0 +1,475 @@
+[
+  {
+    "t": 0.20191166317090392,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null
+        }
+      ],
+      "prompt_token_ids": null,
+      "prompt_text": null,
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.2019855952821672,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": "Get"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.22714184504002333,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " the"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.24523720610886812,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " trust"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.2635535141453147,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " fund"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.28212487837299705,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " to"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.30631396220996976,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " the"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.324120176024735,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " bank"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.3416186822578311,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": " early"
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.36009068321436644,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": "."
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": {},
+      "modality": "text"
+    }
+  },
+  {
+    "t": 0.3803730132058263,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null
+        }
+      ],
+      "metrics": null,
+      "modality": "text"
+    }
+  },
+  {
+    "t": 1.0576279079541564,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 1365,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.075491962954402,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 3840,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.0945318401791155,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 7680,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.1125430492684245,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 15360,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.1342267962172627,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": null,
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 30720,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.1658532982692122,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [
+        {
+          "index": 0,
+          "delta": {
+            "role": "assistant",
+            "content": ""
+          },
+          "logprobs": null,
+          "finish_reason": "stop",
+          "stop_reason": null,
+          "token_ids": null,
+          "audio_metadata": {
+            "format": "wav",
+            "sample_rate_hz": 24000,
+            "frame_count": 5760,
+            "channels": 1
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 129,
+        "completion_tokens": 0
+      },
+      "metrics": null,
+      "modality": "audio"
+    }
+  },
+  {
+    "t": 1.1668610353954136,
+    "payload": {
+      "id": "chatcmpl-941e7b0e1301b589",
+      "object": "chat.completion.chunk",
+      "created": 1798250215,
+      "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+      "choices": [],
+      "usage": {
+        "prompt_tokens": 129,
+        "total_tokens": 139,
+        "completion_tokens": 10
+      }
+    }
+  },
+  {
+    "done": true,
+    "t": 1.1670537102036178
+  }
+]
