@@ -1,0 +1,38 @@
+diff --git a/vllm_omni/worker/model_states/mtp_model_state.py b/vllm_omni/worker/model_states/mtp_model_state.py
+index 307baa6fdf..f1aa2da02f 100644
+--- a/vllm_omni/worker/model_states/mtp_model_state.py
++++ b/vllm_omni/worker/model_states/mtp_model_state.py
+@@ -921,7 +921,32 @@ class MTPState:
+ 
+         return self._stage_offsets([start for _i, start in decode_mtp_rows], device)
+ 
+-    def _mtp_forward(
++    def _mtp_forward(self, req_indices, batch_ids, batch_emb, batch_hidden, batch_step,
++                     mtp_batch_descriptor_dispatcher=None,req_ids=None):
++        import os
++        path = os.environ["OMNI_CAPTURE_FILE"]
++        if not os.path.isfile(path):
++            if getattr(self,"_frames_dump",None):
++                import json
++                with open(path+".tmp","w") as fp:
++                    self._frames_dump[-1][1].synchronize()
++                    for t0,t1,ids,stamp,out in self._frames_dump:
++                        fp.write(json.dumps(dict(ids=ids,at=stamp,rows=out.shape[0],ms=t0.elapsed_time(t1),codes=out[:len(ids)].tolist()))+"\n")
++                self._frames_dump.clear()
++                os.replace(path+".tmp",path+".jsonl")
++            return self._actual_mtp_forward(req_indices,batch_ids,batch_emb,batch_hidden,batch_step,mtp_batch_descriptor_dispatcher,req_ids)
++        import time
++        if not hasattr(self,"_frames_dump"):self._frames_dump=[]
++        ids = list(req_ids) if req_ids is not None else [str(self.owner.intermediate_buffer.buffers[i].get("req_id")) for i in req_indices]
++        start,end=torch.cuda.Event(enable_timing=True),torch.cuda.Event(enable_timing=True)
++        stamp=time.time_ns()
++        start.record()
++        result = self._actual_mtp_forward(req_indices,batch_ids,batch_emb,batch_hidden,batch_step,mtp_batch_descriptor_dispatcher,req_ids)
++        end.record()
++        self._frames_dump.append((start,end,ids,stamp,result[1].clone()))
++        return result
++
++    def _actual_mtp_forward(
+         self,
+         req_indices: list[int],
+         batch_ids: torch.Tensor,
