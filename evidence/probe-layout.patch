@@ -1,0 +1,105 @@
+diff --git a/vllm_omni/model_executor/models/common/qwen3_code_predictor.py b/vllm_omni/model_executor/models/common/qwen3_code_predictor.py
+index 431c365721..8da7d5dd81 100644
+--- a/vllm_omni/model_executor/models/common/qwen3_code_predictor.py
++++ b/vllm_omni/model_executor/models/common/qwen3_code_predictor.py
+@@ -954,6 +954,9 @@ class CodePredictorWrapper(nn.Module):
+         # Cache model parameter dtype so forward() doesn't need to query it
+         # on every call.  Also ensures warmup buffers match model precision
+         # even when upstream modules produce a different dtype (#2385).
++        global live_predictor
++        live_predictor=self
++        self._probe_logits=torch.empty((64,15,2048),device=next(self.model.parameters()).device,dtype=torch.float32)
+         self._model_dtype = next(self.model.parameters()).dtype
+         self._lm_heads_list = list(self.lm_head)
+         self._codec_embeds_list = list(self.model.codec_embedding)
+@@ -1005,6 +1008,10 @@ class CodePredictorWrapper(nn.Module):
+         )
+         for layer in self.model.layers:
+             layer.self_attn.use_short_kv_attention = self._short_kv_enabled
++            if self._short_kv_enabled:
++                weight = layer.self_attn.o_proj.weight
++                with torch.no_grad():
++                    weight.set_(weight.T.contiguous().T)
+         if self._kv_cache_enabled:
+             self._compiled_kv_fwd = torch.compile(
+                 self.model.forward_cached,
+@@ -1541,6 +1548,7 @@ class CodePredictorWrapper(nn.Module):
+
+                 step_uniforms = sample_uniforms[:, step - 1, :] if sample_uniforms is not None else None
+                 uniforms = self._sampling_uniforms(logits, sample_generator, step_uniforms)
++                self._probe_logits[:bsz,step-1].copy_(logits)
+                 code = sample_top_k_top_p_gumbel(logits, uniforms, top_k=s_top_k, top_p=s_top_p)
+             elif stored_mode:
+                 # "stored" mode: top-k -> top-p -> Gumbel-max
+diff --git a/vllm_omni/worker/model_states/mtp_model_state.py b/vllm_omni/worker/model_states/mtp_model_state.py
+index 307baa6fdf..8361528238 100644
+--- a/vllm_omni/worker/model_states/mtp_model_state.py
++++ b/vllm_omni/worker/model_states/mtp_model_state.py
+@@ -921,7 +921,66 @@ class MTPState:
+
+         return self._stage_offsets([start for _i, start in decode_mtp_rows], device)
+
+-    def _mtp_forward(
++    def _mtp_forward(self, req_indices, batch_ids, batch_emb, batch_hidden, batch_step,
++                     mtp_batch_descriptor_dispatcher=None,req_ids=None):
++        import os
++        path = os.environ["OMNI_CAPTURE_FILE"]
++        if not os.path.isfile(path):
++            if getattr(self,"_frames_dump",None):
++                import json
++                with open(path+".tmp","w") as fp:
++                    self._frames_dump[-1][1].synchronize()
++                    for t0,t1,ids,stamp,out in self._frames_dump:
++                        fp.write(json.dumps(dict(ids=ids,at=stamp,rows=out.shape[0],ms=t0.elapsed_time(t1),codes=out[:len(ids)].tolist()))+"\n")
++                from vllm_omni.model_executor.models.common.qwen3_code_predictor import live_predictor as pred
++                dump_path=os.environ['PROBE_OUT']
++                torch.save(self._selected_frames,dump_path+"/inputs.pt")
++                torch.save(dict(params=pred.state_dict(),rotary=dict(pred.model.rotary_emb.named_buffers()),
++                    cfg=pred.config.to_dict(),shape=list(pred._kv_buf.shape),topk=pred._top_k,topp=pred._top_p,
++                    strides=[list(layer.self_attn.o_proj.weight.stride()) for layer in pred.model.layers]),dump_path+"/state.pt")
++                try:
++                    from torch._inductor.codecache import PyCodeCache
++                    knobs=[]
++                    for module in PyCodeCache.modules:
++                        for name,fn in list(vars(module).items()):
++                            if name.startswith("triton_per") and hasattr(fn,"launchers"):
++                                knobs.append([getattr(module,"__file__","none").split("/")[-1],name,[str(x.config) for x in fn.launchers]])
++                    with open(dump_path+"/knobs.json","w") as f:
++                        json.dump(knobs,f)
++                except Exception as e:
++                    print("knob log unavailable",repr(e))
++                self._frames_dump.clear()
++                os.replace(path+".tmp",path+".jsonl")
++            return self._actual_mtp_forward(req_indices,batch_ids,batch_emb,batch_hidden,batch_step,mtp_batch_descriptor_dispatcher,req_ids)
++        import time
++        if not hasattr(self,"_frames_dump"):self._frames_dump=[]
++        ids = list(req_ids) if req_ids is not None else [str(self.owner.intermediate_buffer.buffers[i].get("req_id")) for i in req_indices]
++        start,end=torch.cuda.Event(enable_timing=True),torch.cuda.Event(enable_timing=True)
++        stamp=time.time_ns()
++        start.record()
++        result = self._actual_mtp_forward(req_indices,batch_ids,batch_emb,batch_hidden,batch_step,mtp_batch_descriptor_dispatcher,req_ids)
++        end.record()
++        self._frames_dump.append((start,end,ids,stamp,result[1].clone()))
++        if not hasattr(self,"_selected_frames"):
++            import json
++            self._selected_frames=[]
++            self._seen={}
++            with open(os.environ['PROBE_OUT']+"/targets.json") as f:
++                self._targets=json.load(f)
++        for row,rid in enumerate(ids):
++            self._seen[rid]=self._seen.get(rid,0)+1
++            for token,(group,idx,frame,step) in self._targets.items():
++                if token in rid and self._seen[rid]==frame:
++                    from vllm_omni.model_executor.models.common.qwen3_code_predictor import live_predictor as pred
++                    n=result[1].shape[0]
++                    assert pred._short_kv_enabled and pred._fused_sampling_enabled
++                    self._selected_frames.append(dict(mode=group,i=idx,frame=frame,step=step,row=row,rows=n,
++                        u=self._mtp_sample_uniforms[:n].clone(),codes=result[1].clone(),z=pred._probe_logits[:n].clone(),
++                        kv=pred._kv_buf[:,:,:n].clone(),x=pred._proj_buf[:n].clone()))
++                    break
++        return result
++
++    def _actual_mtp_forward(
+         self,
+         req_indices: list[int],
+         batch_ids: torch.Tensor,

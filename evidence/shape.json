@@ -1,0 +1,62 @@
+{
+  "original_c4_vs_transposed_c4": {
+    "graph_rows": [
+      4,
+      1
+    ],
+    "slots": [
+      2,
+      0
+    ],
+    "tokens": [
+      790,
+      1309
+    ],
+    "unequal_elements": {
+      "inputs": 0,
+      "uniforms": 0,
+      "prior_kv": 20060,
+      "logits": 1032
+    }
+  },
+  "original_trace_vs_transposed_c4": {
+    "graph_rows": [
+      1,
+      1
+    ],
+    "slots": [
+      0,
+      0
+    ],
+    "tokens": [
+      1309,
+      1309
+    ],
+    "unequal_elements": {
+      "inputs": 0,
+      "uniforms": 0,
+      "prior_kv": 0,
+      "logits": 0
+    }
+  },
+  "original_c4_vs_original_trace": {
+    "graph_rows": [
+      4,
+      1
+    ],
+    "slots": [
+      2,
+      0
+    ],
+    "tokens": [
+      790,
+      1309
+    ],
+    "unequal_elements": {
+      "inputs": 0,
+      "uniforms": 0,
+      "prior_kv": 20060,
+      "logits": 1032
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "base": {
+    "aa95351c": {
+      "XBLOCK": 8,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "5f1edb8c": {
+      "XBLOCK": 1,
+      "num_warps": 2,
+      "num_stages": 1
+    }
+  },
+  "sampler": {
+    "aa95351c": {
+      "XBLOCK": 8,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "5f1edb8c": {
+      "XBLOCK": 8,
+      "num_warps": 2,
+      "num_stages": 1
+    }
+  },
+  "layout": {
+    "aa95351c": {
+      "XBLOCK": 1,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "5f1edb8c": {
+      "XBLOCK": 8,
+      "num_warps": 2,
+      "num_stages": 1
+    }
+  },
+  "both": {
+    "aa95351c": {
+      "XBLOCK": 1,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "5f1edb8c": {
+      "XBLOCK": 8,
+      "num_warps": 2,
+      "num_stages": 1
+    }
+  }
+}

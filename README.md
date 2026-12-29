@@ -1,5 +1,6 @@
 # Qwen3-Omni speech benchmarks for [PR 13096](https://github.com/vllm-project/vllm-omni/pull/13096)
 
+- [Repeated cold starts, compiler controls and fixed-input replays](evidence/README.md) with [paired scores](evidence/pairs.csv) and [generated audio](audio)
 - [Reproduction steps and field definitions](bundle/README.md)
 - [Per-utterance changes relative to Base](bundle/details.csv)
 - [Request metrics and packet timings](bundle/serving) for the original comparison including C1, C32 and C64
